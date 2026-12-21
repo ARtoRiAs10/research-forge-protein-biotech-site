@@ -1,0 +1,391 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>From DMPs to DMRs: CMEnt, Characterization of Methylation through positional ENTanglement · Research Forge — Protein &amp; Biotech</title>
+  <meta name="description" content="From DMPs to DMRs: CMEnt, Characterization of Methylation through positional ENTanglement — Motivation: DNA methylation changes often affect neighboring CpGs. Regional analysis requires methods that can assemble independently selected differentially m…">
+  <meta name="color-scheme" content="light dark">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400..700&family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..600&display=swap">
+  <meta name="rf-base" content="/research-forge-protein-biotech-site">
+  <link rel="stylesheet" href="/research-forge-protein-biotech-site/assets/site.css">
+  <link rel="describedby" href="/research-forge-protein-biotech-site/llms.txt" type="text/plain" title="Site index for AI (llms.txt)">
+  <link rel="alternate" type="application/rss+xml" title="Weekly Letter (RSS)" href="/research-forge-protein-biotech-site/feed.xml">
+  <link rel="alternate" type="text/markdown" href="/research-forge-protein-biotech-site/papers/10-64898-2026-12-17-774797/index.md" title="This page as Markdown">
+  <link rel="icon" href="/research-forge-protein-biotech-site/assets/logos/protein-biotech.svg" type="image/svg+xml">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="mh">
+  <div class="w">
+    <a class="brand" href="/research-forge-protein-biotech-site/" aria-label="Research Forge — Protein &amp; Biotech home">
+      <img class="mark" src="/research-forge-protein-biotech-site/assets/logos/protein-biotech.svg" alt="" width="28" height="28">
+      <span>Research Forge — Protein &amp; Biotech</span>
+    </a>
+    <nav class="pn" aria-label="Site">
+      <a href="/research-forge-protein-biotech-site/papers/">Papers</a><a href="/research-forge-protein-biotech-site/topics/">Topics</a><a href="/research-forge-protein-biotech-site/radar/">Radar</a><a href="/research-forge-protein-biotech-site/prototypes/">Prototypes</a><a href="/research-forge-protein-biotech-site/library/">Library</a><a href="/research-forge-protein-biotech-site/issues/">Weekly Letter</a><a href="/research-forge-protein-biotech-site/about/">About</a>
+    </nav>
+    <button class="sbtn js-only" id="openSearch" type="button" aria-label="Search (press /)">
+      <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>
+      <span>Search</span><kbd>/</kbd>
+    </button>
+    <button class="icon js-only" id="themeToggle" type="button" aria-label="Toggle dark theme" aria-pressed="false">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 3.8a8.2 8.2 0 0 1 0 16.4z" fill="currentColor"/></svg>
+    </button>
+    <a class="btn pri subtop" href="/research-forge-protein-biotech-site/llms.txt">For AI</a>
+    <details class="mnu">
+      <summary class="icon" aria-label="Menu">
+        <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </summary>
+      <nav aria-label="Menu">
+        <a href="/research-forge-protein-biotech-site/papers/">Papers</a><a href="/research-forge-protein-biotech-site/topics/">Topics</a><a href="/research-forge-protein-biotech-site/radar/">Radar</a><a href="/research-forge-protein-biotech-site/prototypes/">Prototypes</a><a href="/research-forge-protein-biotech-site/library/">Library</a><a href="/research-forge-protein-biotech-site/issues/">Weekly Letter</a><a href="/research-forge-protein-biotech-site/about/">About</a>
+        <a href="/research-forge-protein-biotech-site/llms.txt">llms.txt</a><a href="/research-forge-protein-biotech-site/api/v1/index.json">JSON API</a><a href="/research-forge-protein-biotech-site/feed.xml">RSS</a>
+      </nav>
+    </details>
+  </div>
+</header>
+
+<dialog class="pal" id="searchDialog" aria-label="Search this site">
+  <div class="pal-box">
+    <div class="pal-head">
+      <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>
+      <input id="searchInput" type="search" placeholder="Search papers, topics, prototypes…" autocomplete="off" aria-label="Search papers, topics and prototypes">
+      <button class="icon" id="closeSearch" type="button" aria-label="Close search">✕</button>
+    </div>
+    <div class="pal-results" id="searchResults"><p class="pal-hint">Type to search the library. Press <kbd>Esc</kbd> to close.</p></div>
+    <div class="pal-foot"><span><kbd>↑</kbd><kbd>↓</kbd> navigate</span><span><kbd>Enter</kbd> open</span><span><kbd>Esc</kbd> close</span></div>
+  </div>
+</dialog>
+
+<main id="main">
+
+<section class="mast pmast w">
+  <nav class="crumbs"><a href="/research-forge-protein-biotech-site/">Home</a><span aria-hidden="true">/</span><a href="/research-forge-protein-biotech-site/papers/">Papers</a><span aria-hidden="true">/</span><span>10-64898-2026-12-17-774797</span></nav>
+  <p class="kicker"><span class="vtag" data-v="biorxiv">biorxiv</span><a href="/research-forge-protein-biotech-site/topics/genomics/">Genomics</a><span>Rank #2</span></p>
+  <h1>From DMPs to DMRs: CMEnt, Characterization of Methylation through positional ENTanglement</h1>
+  <p class="dek">Simulations showed competitive recovery of injected DMRs, with the highest mean base-pair F1-score and intersection over union in the ONT benchmark.</p>
+  <p class="authors">Lemonidis, V., Op de Beeck, K., Vandamme, T., Vermeesch, J. R., Van Camp, G., Ibrahim, J.</p>
+  <div class="mast-foot">
+    <div class="kit">
+      <a class="btn pri" href="https://www.biorxiv.org/content/10.64898/2026.12.17.774797v1" rel="noopener">Read the paper ↗</a>
+      
+      <a class="btn" href="/research-forge-protein-biotech-site/papers/10-64898-2026-12-17-774797/index.md">View as Markdown</a>
+      <a class="btn" href="/research-forge-protein-biotech-site/llms.txt">Site index for AI</a>
+    </div>
+  </div>
+  <p class="receipt">Featured in week 2026-W52 · rank #2 · score 0.4289 · 0 citations · 0 influential</p>
+</section>
+
+<div class="w twocol">
+  <div>
+    <article class="prose">
+      <h2 id="abstract">Abstract</h2>
+      <p class="abstract">Motivation: DNA methylation changes often affect neighboring CpGs. Regional analysis requires methods that can assemble independently selected differentially methylated positions (DMPs) while retaining links to their supporting evidence. Results: We present CMEnt (Characterization of Methylation through positional Entanglement), an R/Bioconductor package that assembles differentially methylated regions (DMRs) from user-defined seeds using within-group methylation correlations. CMEnt supports methylation arrays and sequencing data, including disk-backed Oxford Nanopore Technologies (ONT) datasets. Simulations showed competitive recovery of injected DMRs, with the highest mean base-pair F1-score and intersection over union in the ONT benchmark. Applications to acute myeloid leukemia and pancreatic ductal adenocarcinoma demonstrated regional summarization and functional annotation of differential methylation. In a whole-genome ONT dataset, CMEnt assembled 61,187 DMRs from 6.57 million retained seeds in approximately three hours. Availability and implementation: https://github.com/CMG-UA/CMEnt.</p>
+      <p class="muted small" style="font-size:12.5px;color:var(--muted)">License: cc_by_nc_nd</p>
+
+      
+      
+      <h2>Structured summary</h2>
+      <div class="warnbox">Generated by the pipeline from the abstract with model <code>mock-summarizer-v1</code> · confidence 0.908 · original wording · every key number carries a source link. <strong>1 claim(s) flagged for weak support.</strong></div>
+      <dl class="kv">
+        <dt>Problem</dt><dd>Motivation: DNA methylation changes often affect neighboring CpGs.</dd>
+        <dt>Method</dt><dd>Results: We present CMEnt (Characterization of Methylation through positional Entanglement), an R/Bioconductor package that assembles differentially methylated regions (DMRs) from user-defined seeds using within-group methylation correlations.</dd>
+        <dt>Key result</dt><dd>Simulations showed competitive recovery of injected DMRs, with the highest mean base-pair F1-score and intersection over union in the ONT benchmark.</dd>
+        <dt>Claimed novelty</dt><dd>Novelty is not explicitly claimed in the abstract.</dd>
+        <dt>Assumptions</dt><dd><ul><li>Not explicitly stated in the abstract.</li></ul></dd>
+        <dt>Limitations</dt><dd><ul><li>Not explicitly stated in the abstract.</li></ul></dd>
+        <dt>Datasets</dt><dd>ONT</dd>
+        
+      </dl>
+      
+      <h3>Key numbers</h3>
+      <div class="tablewrap"><table class="tbl">
+        <thead><tr><th>Value</th><th>Metric</th><th>Context</th><th>Source</th></tr></thead>
+        <tbody><tr><td><b>61</b></td><td>reported value</td><td>In a whole-genome ONT dataset, CMEnt assembled 61,187 DMRs from 6.57 million retained seeds in approximately three hours.</td><td><a href="https://www.biorxiv.org/content/10.64898/2026.12.17.774797v1" rel="noopener">source ↗</a></td></tr><tr><td><b>187</b></td><td>reported value</td><td>In a whole-genome ONT dataset, CMEnt assembled 61,187 DMRs from 6.57 million retained seeds in approximately three hours.</td><td><a href="https://www.biorxiv.org/content/10.64898/2026.12.17.774797v1" rel="noopener">source ↗</a></td></tr><tr><td><b>6.57</b></td><td>reported value</td><td>In a whole-genome ONT dataset, CMEnt assembled 61,187 DMRs from 6.57 million retained seeds in approximately three hours.</td><td><a href="https://www.biorxiv.org/content/10.64898/2026.12.17.774797v1" rel="noopener">source ↗</a></td></tr></tbody>
+      </table></div>
+      
+      <h3>Flagged unsupported claims</h3><ul><li>claimed_novelty: little lexical support in abstract</li></ul>
+      
+
+      
+      <h2 id="implementation">Implementation</h2>
+      <p style="font-size:14.5px;color:var(--muted)">A runnable, property-tested prototype was generated for this paper by the pipeline. Source code, tests, benchmark and the audited reproduction report are shown below and on the prototype page.</p>
+      <div class="impl-meta">
+        <span class="tag">md_toy</span>
+        <span class="status st-not_attempted">not_attempted</span>
+        <span class="chip">5 verification tests</span><span class="chip">verdict: NOT ATTEMPTED</span>
+      </div>
+      
+      <details class="codebox" open>
+        <summary><span>Core implementation · <code>src/method.py</code></span><button class="copy-btn" type="button" data-copy>Copy</button></summary>
+        <pre class="code"><code>&quot;&quot;&quot;Velocity-Verlet integration of a toy Lennard-Jones particle system (dimensionless units).
+Educational physics simulation — BIOSAFETY: no biological protocols.
+&quot;&quot;&quot;
+from __future__ import annotations
+import numpy as np
+
+EPSILON = 1.0
+SIGMA = 1.0
+MASS = 1.0
+
+
+def lj_potential(r):
+    sr6 = (SIGMA / r) ** 6
+    return 4.0 * EPSILON * (sr6 * sr6 - sr6)
+
+
+def lj_force_magnitude(r):
+    &quot;&quot;&quot;Radial force magnitude F(r) = -dV/dr (positive = repulsive).&quot;&quot;&quot;
+    sr6 = (SIGMA / r) ** 6
+    return 24.0 * EPSILON / r * (2.0 * sr6 * sr6 - sr6)
+
+
+def total_energy(pos, vel):
+    pe = 0.0
+    n = len(pos)
+    for i in range(n):
+        for j in range(i + 1, n):
+            r = float(np.linalg.norm(pos[i] - pos[j]))
+            pe += lj_potential(r)
+    ke = 0.5 * MASS * float(np.sum(vel * vel))
+    return ke + pe, ke, pe
+
+
+def forces(pos):
+    f = np.zeros_like(pos)
+    n = len(pos)
+    for i in range(n):
+        for j in range(n):
+            if i == j:
+                continue
+            d = pos[i] - pos[j]
+            r = float(np.linalg.norm(d))
+            fmag = lj_force_magnitude(r)
+            f[i] += fmag * d / r
+    return f
+
+
+def velocity_verlet(pos, vel, dt=0.002, steps=500):
+    pos = np.asarray(pos, dtype=float).copy()
+    vel = np.asarray(vel, dtype=float).copy()
+    f = forces(pos)
+    energies = [total_energy(pos, vel)[0]]
+    for _ in range(steps):
+        vel = vel + 0.5 * dt * f / MASS
+        pos = pos + dt * vel
+        f = forces(pos)
+        vel = vel + 0.5 * dt * f / MASS
+        energies.append(total_energy(pos, vel)[0])
+    return pos, vel, np.array(energies)
+
+
+def dimer_initial(separation=1.12):
+    pos = np.array([[0.0, 0.0, 0.0], [separation, 0.0, 0.0]])
+    vel = np.array([[0.0, 0.0, 0.0], [0.0, 0.0, 0.0]])
+    return pos, vel
+</code></pre>
+      </details>
+      
+      
+      <details class="codebox">
+        <summary><span>Verification tests · <code>tests/test_method.py</code></span><button class="copy-btn" type="button" data-copy>Copy</button></summary>
+        <pre class="code"><code>import sys
+from pathlib import Path
+import numpy as np
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / &quot;src&quot;))
+import method
+
+
+def test_equilibrium_separation_zero_force():
+    &quot;&quot;&quot;Lennard-Jones force is zero at r = 2^(1/6) sigma (potential minimum)&quot;&quot;&quot;
+    r_eq = 2.0 ** (1.0 / 6.0)
+    assert abs(method.lj_force_magnitude(r_eq)) &lt; 1e-9
+    assert method.lj_potential(r_eq) &lt; -0.99
+    assert abs(method.lj_potential(1.0)) &lt; 1e-12
+
+
+def test_force_is_negative_potential_gradient():
+    &quot;&quot;&quot;Numerical -dV/dr matches the analytic Lennard-Jones force&quot;&quot;&quot;
+    r = 1.3
+    h = 1e-6
+    numeric = -(method.lj_potential(r + h) - method.lj_potential(r - h)) / (2 * h)
+    assert abs(numeric - method.lj_force_magnitude(r)) &lt; 1e-5
+
+
+def test_energy_conservation_velocity_verlet():
+    &quot;&quot;&quot;Total energy drift is small over 500 steps of velocity-Verlet&quot;&quot;&quot;
+    pos, vel = method.dimer_initial(separation=1.2)
+    # give them relative velocity to oscillate
+    vel[0] = [0.0, 0.3, 0.0]; vel[1] = [0.0, -0.3, 0.0]
+    _p, _v, energies = method.velocity_verlet(pos, vel, dt=0.001, steps=1000)
+    drift = abs(energies[-1] - energies[0]) / max(abs(energies[0]), 1e-9)
+    assert drift &lt; 1e-3
+
+
+def test_forces_are_newton_third_law():
+    &quot;&quot;&quot;Forces on two particles are equal and opposite&quot;&quot;&quot;
+    f = method.forces(method.dimer_initial(1.3)[0])
+    assert np.allclose(f[0], -f[1])
+</code></pre>
+      </details>
+      
+      
+      <details class="codebox">
+        <summary><span>Benchmark · <code>benchmark.py</code></span><button class="copy-btn" type="button" data-copy>Copy</button></summary>
+        <pre class="code"><code>import argparse, json, sys
+from pathlib import Path
+import numpy as np
+sys.path.insert(0, &quot;src&quot;)
+import method
+
+def main():
+    ap = argparse.ArgumentParser(); ap.add_argument(&quot;--seeds&quot;, type=int, default=5); ap.add_argument(&quot;--out&quot;, default=&quot;results/measurements.json&quot;)
+    a = ap.parse_args()
+    pos, vel = method.dimer_initial(1.2)
+    vel[0] = [0.0, 0.3, 0.0]; vel[1] = [0.0, -0.3, 0.0]
+    _p, _v, energies = method.velocity_verlet(pos, vel, dt=0.001, steps=1000)
+    drift = abs(energies[-1] - energies[0]) / max(abs(energies[0]), 1e-9)
+    r_eq = 2.0 ** (1.0 / 6.0)
+    out = {&quot;deterministic&quot;: True, &quot;seeds&quot;: list(range(a.seeds)),
+           &quot;measurements&quot;: {
+               &quot;relative_energy_drift&quot;: {&quot;mean&quot;: float(drift), &quot;std&quot;: 0.0, &quot;n&quot;: 1, &quot;deterministic&quot;: True, &quot;aliases&quot;: [&quot;energy drift&quot;, &quot;drift&quot;], &quot;evidence&quot;: &quot;results/measurements.json&quot;},
+               &quot;equilibrium_distance&quot;: {&quot;mean&quot;: float(r_eq), &quot;std&quot;: 0.0, &quot;n&quot;: 1, &quot;deterministic&quot;: True, &quot;aliases&quot;: [&quot;equilibrium separation&quot;], &quot;evidence&quot;: &quot;results/measurements.json&quot;}},
+           &quot;properties&quot;: [{&quot;name&quot;: &quot;energy_conservation&quot;, &quot;passed&quot;: bool(drift &lt; 1e-3)}]}
+    Path(a.out).parent.mkdir(parents=True, exist_ok=True)
+    Path(a.out).write_text(json.dumps(out, indent=2))
+if __name__ == &quot;__main__&quot;:
+    main()
+</code></pre>
+      </details>
+      
+      <div class="runrow"><strong>Run it</strong><code>cd 10-64898-2026-12-17-774797 &amp;&amp; PYTHONPATH=src python -m pytest tests -q &amp;&amp; PYTHONPATH=src python benchmark.py --out results/measurements.json</code></div>
+      <p><a class="btn pri" href="/prototypes/10-64898-2026-12-17-774797/">Open full prototype &amp; reproduction report →</a></p>
+      
+
+      
+      
+      <h2>Buildability analysis</h2>
+      <div class="ratings">
+        <div class="rating"><span class="big">1/5</span><strong>Reproducibility difficulty</strong><p>baseline: method requires re-implementation from the abstract; -1: code link found in metadata; -1: matches a domain prototype template (md_toy)</p></div>
+        <div class="rating"><span class="big">5/5</span><strong>Application potential</strong><p>baseline: potential for adaptation is plausible but unverified; +1: named datasets found; +1: existing code lowers adoption cost; +1: aligned with a practical prototype template (md_toy); +1: practical cues: benchmark, application</p></div>
+      </div>
+      <dl class="kv">
+        <dt>Method family</dt><dd>md_toy</dd>
+        <dt>Algorithm steps</dt><dd><ol><li>Results: We present CMEnt (Characterization of Methylation through positional Entanglement), an R/Bioconductor package that assembles differentially methylated regions (DMRs) from user-defined seeds using within-group me</li></ol></dd>
+        <dt>Inputs</dt><dd>paper abstract and metadata; dataset: ONT; toy/synthetic inputs per template md_toy</dd>
+        <dt>Outputs</dt><dd>measured properties / benchmark results; REPRODUCTION_REPORT.md</dd>
+        <dt>Compute needs</dt><dd>CPU-sufficient prototype; original compute not fully specified in the abstract.</dd>
+        <dt>Datasets</dt><dd>ONT</dd>
+        <dt>Existing code</dt><dd><a href="https://github.com/CMG-UA/CMEnt" rel="noopener">https://github.com/CMG-UA/CMEnt</a></dd>
+        <dt>Reported results</dt><dd><ul><li>reported value: <b>61</b> on ONT — <a href="https://www.biorxiv.org/content/10.64898/2026.12.17.774797v1" rel="noopener">source ↗</a></li><li>reported value: <b>187</b> on ONT — <a href="https://www.biorxiv.org/content/10.64898/2026.12.17.774797v1" rel="noopener">source ↗</a></li><li>reported value: <b>6.57</b> on ONT — <a href="https://www.biorxiv.org/content/10.64898/2026.12.17.774797v1" rel="noopener">source ↗</a></li></ul></dd>
+      </dl>
+      
+    </article>
+  </div>
+
+  <aside class="side">
+    <div class="card">
+      <h3>Facts</h3>
+      <dl class="facts" style="border-top:0;margin-bottom:0">
+        <div><dt>Released</dt><dd>2026-12-18</dd></div>
+        <div><dt>Rank</dt><dd>#2 · 0.4289</dd></div>
+        <div><dt>Citations</dt><dd class="n">0</dd></div>
+        <div><dt>Influential</dt><dd>0</dd></div>
+        <div><dt>Venue</dt><dd>Not listed</dd></div>
+        <div><dt>Source</dt><dd>biorxiv</dd></div>
+      </dl>
+    </div>
+    <div class="card">
+      <h3>Score breakdown</h3>
+      <ul class="factors">
+        
+        <li>
+          <div class="frow"><span>recency</span><b>0.239</b></div>
+          <div class="bar"><i style="width: 23.9%"></i></div>
+          <p class="muted" style="font-size:11.5px;margin:4px 0 0">age 3d, half-life 45d</p>
+        </li>
+        
+        <li>
+          <div class="frow"><span>citation velocity</span><b>0.000</b></div>
+          <div class="bar"><i style="width: 0%"></i></div>
+          <p class="muted" style="font-size:11.5px;margin:4px 0 0">0.0 cites/yr, 0 total</p>
+        </li>
+        
+        <li>
+          <div class="frow"><span>author signal</span><b>0.000</b></div>
+          <div class="bar"><i style="width: 0%"></i></div>
+          <p class="muted" style="font-size:11.5px;margin:4px 0 0">0% match to configured author signals</p>
+        </li>
+        
+        <li>
+          <div class="frow"><span>venue signal</span><b>0.000</b></div>
+          <div class="bar"><i style="width: 0%"></i></div>
+          <p class="muted" style="font-size:11.5px;margin:4px 0 0">venue=unknown</p>
+        </li>
+        
+        <li>
+          <div class="frow"><span>code data</span><b>0.150</b></div>
+          <div class="bar"><i style="width: 15%"></i></div>
+          <p class="muted" style="font-size:11.5px;margin:4px 0 0">code=True, datasets=1</p>
+        </li>
+        
+        <li>
+          <div class="frow"><span>domain relevance</span><b>0.040</b></div>
+          <div class="bar"><i style="width: 4%"></i></div>
+          <p class="muted" style="font-size:11.5px;margin:4px 0 0">0 keyword hits, embedding similarity to 12 seeds</p>
+        </li>
+        
+      </ul>
+    </div>
+    
+    <div class="card">
+      <h3>Topics</h3>
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:7px"><a class="tag" href="/research-forge-protein-biotech-site/topics/genomics/">Genomics</a><span style="font:600 11px var(--mono);color:var(--muted)">0.636</span></div><div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:7px"><a class="tag" href="/research-forge-protein-biotech-site/topics/molecular-dynamics/">Molecular Dynamics</a><span style="font:600 11px var(--mono);color:var(--muted)">0.214</span></div>
+    </div>
+    
+    
+    <div class="card">
+      <h3>Prototype &amp; report</h3>
+      <p style="font-size:13px;color:var(--muted)">Template <code>md_toy</code></p>
+      <p><span class="status st-not_attempted">not_attempted</span></p>
+      <a class="btn" href="/research-forge-protein-biotech-site/prototypes/10-64898-2026-12-17-774797/">Open prototype &amp; reproduction report →</a>
+    </div>
+    
+    <div class="card">
+      <h3>Citation tracking</h3>
+      <p style="font-size:13px;color:var(--muted)">0 citations (0 influential), 0 cites/yr. Source: Semantic Scholar metadata (cached).</p>
+      <p style="font-size:13px;margin:0"><a href="https://www.biorxiv.org/content/10.64898/2026.12.17.774797v1" rel="noopener">Original paper ↗</a></p>
+    </div>
+  </aside>
+</div>
+
+</main>
+
+<footer class="foot">
+  <div class="w">
+    <div class="foot-main">
+      <div>
+        <a class="brand" href="/research-forge-protein-biotech-site/">
+          <img class="mark" src="/research-forge-protein-biotech-site/assets/logos/protein-biotech.svg" alt="" width="28" height="28">
+          <span>Research Forge — Protein &amp; Biotech</span>
+        </a>
+        <p>Protein science and biotechnology: structure prediction, protein language models, protein design, docking and drug discovery, genomics, molecular dynamics, synthetic biology, single-cell analysis and lab automation.</p>
+        <p class="muted">Week 2026-W52 · 90 papers · 9 topics · 4 prototypes · 11 repos</p>
+      </div>
+      <div class="foot-cols">
+        <div><h4>Browse</h4><a href="/research-forge-protein-biotech-site/papers/">Papers</a><a href="/research-forge-protein-biotech-site/topics/">Topics</a><a href="/research-forge-protein-biotech-site/radar/">Code Radar</a><a href="/research-forge-protein-biotech-site/prototypes/">Prototypes</a></div>
+        <div><h4>Library</h4><a href="/research-forge-protein-biotech-site/library/">Datasets &amp; tools</a><a href="/research-forge-protein-biotech-site/issues/">Weekly Letter</a><a href="/research-forge-protein-biotech-site/about/">About</a></div>
+        <div><h4>For machines</h4><a href="/research-forge-protein-biotech-site/llms.txt">llms.txt</a><a href="/research-forge-protein-biotech-site/llms-full.txt">llms-full.txt</a><a href="/research-forge-protein-biotech-site/api/v1/index.json">JSON API</a><a href="/research-forge-protein-biotech-site/feed.xml">RSS</a><a href="/research-forge-protein-biotech-site/sitemap.xml">Sitemap</a></div>
+      </div>
+    </div>
+    <div class="fineprint">
+      <span>Metadata and abstracts only; originals are linked and no PDFs are redistributed. Summaries are original pipeline wording. Every page has a Markdown twin: append <code>index.md</code> to any route.</span>
+      <span>Generated by research-forge · config-driven · deterministic mock LLM · $0</span>
+    </div>
+  </div>
+</footer>
+<script src="/research-forge-protein-biotech-site/assets/site.js" defer></script>
+</body>
+</html>

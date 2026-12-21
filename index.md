@@ -2,15 +2,15 @@
 
 > Protein science and biotechnology: structure prediction, protein language models, protein design, docking and drug discovery, genomics, molecular dynamics, synthetic biology, single-cell analysis and lab automation.
 
-Week: 2026-W52 · Papers: 22 · Prototypes: 5 · Topics: 9
+Week: 2026-W52 · Papers: 90 · Prototypes: 4 · Topics: 9
 
 ## Top picks
 
-- [1. Metalic: Meta-Learning In-Context with Protein Language Models](/research-forge-protein-biotech-site/papers/2410-08355/index.md) — score 0.278
-- [2. mdRNAcat: A Molecular Dynamics RNA Catalog of REST2 Conformational Ensembles](/research-forge-protein-biotech-site/papers/2610-35204/index.md) — score 0.208
-- [3. Structure-Informed Protein Language Model](/research-forge-protein-biotech-site/papers/2402-05856/index.md) — score 0.186
-- [4. Distinguishing Cell Phenotype Using Cell Epigenotype](/research-forge-protein-biotech-site/papers/2003-09432/index.md) — score 0.145
-- [5. Nucleosome positioning: resources and tools online](/research-forge-protein-biotech-site/papers/1508-06916/index.md) — score 0.143
+- [1. Modeling Unseen Data with Structural Curvature Decomposition Generates Accurate Predictions of Gene Expression in Diverse Contexts](/research-forge-protein-biotech-site/papers/2612-31348/index.md) — score 0.489
+- [2. From DMPs to DMRs: CMEnt, Characterization of Methylation through positional ENTanglement](/research-forge-protein-biotech-site/papers/10-64898-2026-12-17-774797/index.md) — score 0.429
+- [3. Walking and Running on Yielding and Fluidizing Ground](/research-forge-protein-biotech-site/papers/2612-31180/index.md) — score 0.416
+- [4. Syxplain: A language-model agent system for interpretable equation discovery with symbolic regression](/research-forge-protein-biotech-site/papers/2612-31030/index.md) — score 0.397
+- [5. Paper2ALE: Synthesizing Verifiable Long-Horizon Agents' Last Exam-Style Tasks from Research Papers](/research-forge-protein-biotech-site/papers/2612-31191/index.md) — score 0.389
 
 ## Pages
 

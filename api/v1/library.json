@@ -3,7 +3,27 @@
   "library": {
     "datasets": [
       {
-        "name": "The",
+        "name": "MATH",
+        "count": 3
+      },
+      {
+        "name": "CIFAR-10",
+        "count": 1
+      },
+      {
+        "name": "FI-2010",
+        "count": 1
+      },
+      {
+        "name": "ImageNet",
+        "count": 1
+      },
+      {
+        "name": "ONT",
+        "count": 1
+      },
+      {
+        "name": "Penn Treebank",
         "count": 1
       }
     ],

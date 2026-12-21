@@ -2,8 +2,14 @@
 
 PLMs, sequence embeddings, mutation effect prediction.
 
-- [ATOM3D: Tasks On Molecules in Three Dimensions](/research-forge-protein-biotech-site/papers/2012-04035/index.md) — score 0.036
-- [Graph Representation Learning in Biomedicine](/research-forge-protein-biotech-site/papers/2104-04883/index.md) — score 0.044
-- [Integrating Chemical Language and Molecular Graph in Multimodal Fused Deep Learning for Drug Property Prediction](/research-forge-protein-biotech-site/papers/2312-17495/index.md) — score 0.089
-- [Structure-Informed Protein Language Model](/research-forge-protein-biotech-site/papers/2402-05856/index.md) — score 0.186
-- [Metalic: Meta-Learning In-Context with Protein Language Models](/research-forge-protein-biotech-site/papers/2410-08355/index.md) — score 0.278
+- [SPA: A Structured Preference Attribution Framework for LLM-Based Explainable Recommendation](/research-forge-protein-biotech-site/papers/2612-30909/index.md) — score 0.272
+- [Toward LLM-PROMs: Reconstructing Standardized Vision Health Questionnaire Scores from Open-Ended Human-AI Dialogues](/research-forge-protein-biotech-site/papers/2612-30914/index.md) — score 0.279
+- [Role-GAD: Role-Aware Graph Anomaly Detection via Dual-Codebook Vector Quantization](/research-forge-protein-biotech-site/papers/2612-30929/index.md) — score 0.274
+- [3-Colorability of Graphs of Diameter 2 in Quasi-Polynomial Time via PAC List Learning](/research-forge-protein-biotech-site/papers/2612-30951/index.md) — score 0.273
+- [Beyond Weight Reconstruction: Layer-Wise Compression Sensitivity in Large Language Models](/research-forge-protein-biotech-site/papers/2612-30995/index.md) — score 0.330
+- [State-Space, Attention or Hybrid? PRIMA: A Family of Foundation Models for Protein-Protein Interactions](/research-forge-protein-biotech-site/papers/2612-31051/index.md) — score 0.293
+- [Fast INR Training by NTK Preconditioning without the NTK](/research-forge-protein-biotech-site/papers/2612-31098/index.md) — score 0.275
+- [Learning EEG Structure in Its Native Coordinates: Operator-Preconditioned Multi-View Pretraining](/research-forge-protein-biotech-site/papers/2612-31108/index.md) — score 0.376
+- [Content or Position? How Task Sharing Changes State Tracking Inside Language Models](/research-forge-protein-biotech-site/papers/2612-31118/index.md) — score 0.274
+- [Beyond DeepLOB: Novel Deep Learning Architectures for Mid-Price Prediction of Limit Order Book](/research-forge-protein-biotech-site/papers/2612-31148/index.md) — score 0.311
+- [Thaw: A Continuous-Time World for Cooperative AI Research](/research-forge-protein-biotech-site/papers/2612-31169/index.md) — score 0.382

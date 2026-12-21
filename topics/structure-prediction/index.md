@@ -2,14 +2,16 @@
 
 Protein/RNA structure prediction, folding, complex modelling.
 
-- [Statistical-mechanical lattice models for protein-DNA binding in chromatin](/research-forge-protein-biotech-site/papers/1004-5514/index.md) — score 0.055
-- [Rules for biological regulation based on error minimization](/research-forge-protein-biotech-site/papers/1007-4521/index.md) — score 0.010
-- [Opportunities for artificial intelligence in advancing precision medicine](/research-forge-protein-biotech-site/papers/1911-07125/index.md) — score 0.056
-- [ATOM3D: Tasks On Molecules in Three Dimensions](/research-forge-protein-biotech-site/papers/2012-04035/index.md) — score 0.036
-- [Graph Representation Learning in Biomedicine](/research-forge-protein-biotech-site/papers/2104-04883/index.md) — score 0.044
-- [Deep learning models for predicting RNA degradation via dual crowdsourcing](/research-forge-protein-biotech-site/papers/2110-07531/index.md) — score 0.048
-- [Biased Hypothesis Formation From Projection Pursuit](/research-forge-protein-biotech-site/papers/2201-00889/index.md) — score 0.047
-- [Integrating Chemical Language and Molecular Graph in Multimodal Fused Deep Learning for Drug Property Prediction](/research-forge-protein-biotech-site/papers/2312-17495/index.md) — score 0.089
-- [Structure-Informed Protein Language Model](/research-forge-protein-biotech-site/papers/2402-05856/index.md) — score 0.186
-- [Missing-Modality-Aware Graph Neural Network for Cancer Classification](/research-forge-protein-biotech-site/papers/2506-22901/index.md) — score 0.125
-- [Epigenetic state encodes locus-specific chromatin mechanics](/research-forge-protein-biotech-site/papers/2512-22820/index.md) — score 0.029
+- [Comparative Phylogenomics of Human-Associated Glutamate Metabolic Enzymes, Transporters, and Receptors Across 89 Eukaryotic Proteomes](/research-forge-protein-biotech-site/papers/10-64898-2026-09-05-749567/index.md) — score 0.279
+- [Behavioral and neuroimaging methods reveal improved brain and communication function with novel hearing aid noise management](/research-forge-protein-biotech-site/papers/10-64898-2026-12-16-774668/index.md) — score 0.281
+- [The last mile problem in antibody design: benchmarking inverse folding and de novo generative models against computed binding free energies.](/research-forge-protein-biotech-site/papers/10-64898-2026-12-16-774716/index.md) — score 0.322
+- [Ion-specific interfacial organisation and conformational dynamics of fibrinogen: insights from full-length atomistic modelling and experiments](/research-forge-protein-biotech-site/papers/10-64898-2026-12-17-774773/index.md) — score 0.295
+- [Iterative Structure-Guided Design of Small Molecules That Disrupt a Pathogenic RNA-Protein Interaction](/research-forge-protein-biotech-site/papers/10-64898-2026-12-17-774848/index.md) — score 0.304
+- [The α4 helix of the membrane protein chaperone PEX19 promotes substrate solubility and complex stability](/research-forge-protein-biotech-site/papers/10-64898-2026-12-17-774979/index.md) — score 0.276
+- [iPFN: Prior-Fitted Networks for Individualized and Average Causal Effect Estimation under Network Interference](/research-forge-protein-biotech-site/papers/2612-30997/index.md) — score 0.278
+- [State-Space, Attention or Hybrid? PRIMA: A Family of Foundation Models for Protein-Protein Interactions](/research-forge-protein-biotech-site/papers/2612-31051/index.md) — score 0.293
+- [Decentralized Agent Swarms: How Do Agents Communicate and Coordinate?](/research-forge-protein-biotech-site/papers/2612-31265/index.md) — score 0.281
+- [Polynomial-Time Handovers from Strict and Degenerate Saddles to Local Polyak-Lojasiewicz Basins in Deep Learning](/research-forge-protein-biotech-site/papers/2612-31290/index.md) — score 0.274
+- [A comprehensive benchmark for water with foundation machine learned interatomic potentials](/research-forge-protein-biotech-site/papers/2612-31292/index.md) — score 0.276
+- [IoTAuth: A Secure and Scalable Framework for Decentralized IoT Authentication](/research-forge-protein-biotech-site/papers/2612-31308/index.md) — score 0.281
+- [Can Misalignment Spiral out of Control in AI Agent Teams?](/research-forge-protein-biotech-site/papers/2612-31309/index.md) — score 0.273

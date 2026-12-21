@@ -2,8 +2,8 @@
 
 scRNA-seq, clustering, cell type annotation, trajectory inference.
 
-- [Nucleosome positioning: resources and tools online](/research-forge-protein-biotech-site/papers/1508-06916/index.md) — score 0.143
-- [Opportunities for artificial intelligence in advancing precision medicine](/research-forge-protein-biotech-site/papers/1911-07125/index.md) — score 0.056
-- [Distinguishing Cell Phenotype Using Cell Epigenotype](/research-forge-protein-biotech-site/papers/2003-09432/index.md) — score 0.145
-- [Multiscale Topology in Interactomic Network: From Transcriptome to Antiaddiction Drug Repurposing](/research-forge-protein-biotech-site/papers/2312-01272/index.md) — score 0.078
-- [$Γ$-VAE: Curvature regularized variational autoencoders for uncovering emergent low dimensional geometric structure in high dimensional data](/research-forge-protein-biotech-site/papers/2403-01078/index.md) — score 0.055
+- [CCIDeconv: Hierarchical model for deconvolution of subcellular cell-cell interactions in single-cell data](/research-forge-protein-biotech-site/papers/10-64898-2026-03-26-714643/index.md) — score 0.330
+- [Propagation-Aware Roll-in Training for Long-Horizon World Model Prediction](/research-forge-protein-biotech-site/papers/2612-30937/index.md) — score 0.272
+- [CLASP: Elastic Shape Clustering of Closed Curves](/research-forge-protein-biotech-site/papers/2612-31135/index.md) — score 0.372
+- [Modeling Unseen Data with Structural Curvature Decomposition Generates Accurate Predictions of Gene Expression in Diverse Contexts](/research-forge-protein-biotech-site/papers/2612-31348/index.md) — score 0.489
+- [CaRP: Confidence and Reliability in Parsing](/research-forge-protein-biotech-site/papers/2612-31361/index.md) — score 0.284

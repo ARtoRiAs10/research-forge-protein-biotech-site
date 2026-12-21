@@ -2,14 +2,14 @@
 
 Molecular docking, virtual screening, ADMET, ligand properties.
 
-- [Statistical-mechanical lattice models for protein-DNA binding in chromatin](/research-forge-protein-biotech-site/papers/1004-5514/index.md) — score 0.055
-- [ATOM3D: Tasks On Molecules in Three Dimensions](/research-forge-protein-biotech-site/papers/2012-04035/index.md) — score 0.036
-- [Analysis of training and seed bias in small molecules generated with a conditional graph-based variational autoencoder -- Insights for practical AI-driven molecule generation](/research-forge-protein-biotech-site/papers/2107-08987/index.md) — score 0.041
-- [Deep learning models for predicting RNA degradation via dual crowdsourcing](/research-forge-protein-biotech-site/papers/2110-07531/index.md) — score 0.048
-- [Biased Hypothesis Formation From Projection Pursuit](/research-forge-protein-biotech-site/papers/2201-00889/index.md) — score 0.047
-- [Recent Developments in Structure-Based Virtual Screening Approaches](/research-forge-protein-biotech-site/papers/2211-03208/index.md) — score 0.037
-- [Multiscale Topology in Interactomic Network: From Transcriptome to Antiaddiction Drug Repurposing](/research-forge-protein-biotech-site/papers/2312-01272/index.md) — score 0.078
-- [Integrating Chemical Language and Molecular Graph in Multimodal Fused Deep Learning for Drug Property Prediction](/research-forge-protein-biotech-site/papers/2312-17495/index.md) — score 0.089
-- [Data-driven Discovery of Biophysical T Cell Receptor Co-specificity Rules](/research-forge-protein-biotech-site/papers/2412-13722/index.md) — score 0.063
-- [Foundation Models for AI-Enabled Biological Design](/research-forge-protein-biotech-site/papers/2505-11610/index.md) — score 0.047
-- [In vitro binding energies capture Klf4 occupancy across the human genome](/research-forge-protein-biotech-site/papers/2601-16151/index.md) — score 0.025
+- [Time-series foundation models for monthly lake water-quality forecasting](/research-forge-protein-biotech-site/papers/10-64898-2026-09-13-751332/index.md) — score 0.289
+- [Exploiting Triazoles as Amide Mimetics to Improve VHL Engagement of Small-Molecule Ligands and PROTACs](/research-forge-protein-biotech-site/papers/10-64898-2026-12-16-774631/index.md) — score 0.296
+- [The last mile problem in antibody design: benchmarking inverse folding and de novo generative models against computed binding free energies.](/research-forge-protein-biotech-site/papers/10-64898-2026-12-16-774716/index.md) — score 0.322
+- [Ion-specific interfacial organisation and conformational dynamics of fibrinogen: insights from full-length atomistic modelling and experiments](/research-forge-protein-biotech-site/papers/10-64898-2026-12-17-774773/index.md) — score 0.295
+- [Iterative Structure-Guided Design of Small Molecules That Disrupt a Pathogenic RNA-Protein Interaction](/research-forge-protein-biotech-site/papers/10-64898-2026-12-17-774848/index.md) — score 0.304
+- [When Molecular Handedness Rewrites Enzyme Selectivity](/research-forge-protein-biotech-site/papers/10-64898-2026-12-17-774941/index.md) — score 0.289
+- [Easy Scaling with Batched Transformers](/research-forge-protein-biotech-site/papers/2612-31170/index.md) — score 0.273
+- [Same Explanations, Opposite Effects: How Data Construction Shapes WebPRM Judgment](/research-forge-protein-biotech-site/papers/2612-31173/index.md) — score 0.384
+- [Learned wait predictions at battery swap stations: online updating helps riders while nightly retraining harms them](/research-forge-protein-biotech-site/papers/2612-31238/index.md) — score 0.284
+- [FireWatch: Dense Spatiotemporal Survival Prediction of Wildfires](/research-forge-protein-biotech-site/papers/2612-31316/index.md) — score 0.276
+- [One Bond Away: In Silico Training Spectra Turn De Novo Structure Elucidation Into Analog Recall](/research-forge-protein-biotech-site/papers/2612-31335/index.md) — score 0.370

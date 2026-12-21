@@ -1,0 +1,26 @@
+{
+  "name": "Research Forge — Protein & Biotech",
+  "domain": "protein-biotech",
+  "description": "Protein science and biotechnology: structure prediction, protein language models, protein design, docking and drug discovery, genomics, molecular dynamics, synthetic biology, single-cell analysis and lab automation.",
+  "updated": "2026-12-21",
+  "build": "2026-12-21T10:36:21.175352+00:00",
+  "counts": {
+    "papers": 22,
+    "topics": 9,
+    "prototypes": 5,
+    "issues": 1,
+    "repos": 3
+  },
+  "endpoints": {
+    "papers": "/research-forge-protein-biotech-site/api/v1/papers.json",
+    "topics": "/research-forge-protein-biotech-site/api/v1/topics.json",
+    "prototypes": "/research-forge-protein-biotech-site/api/v1/prototypes.json",
+    "issues": "/research-forge-protein-biotech-site/api/v1/issues.json",
+    "search": "/research-forge-protein-biotech-site/api/v1/search.json",
+    "library": "/research-forge-protein-biotech-site/api/v1/library.json"
+  },
+  "llms": "/research-forge-protein-biotech-site/llms.txt",
+  "rss": "/research-forge-protein-biotech-site/feed.xml",
+  "sitemap": "/research-forge-protein-biotech-site/sitemap.xml",
+  "markdown_convention": "Append index.md to any page route for the Markdown twin."
+}

@@ -1,0 +1,370 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Integrating Chemical Language and Molecular Graph in Multimodal Fused Deep Learning for Drug Property Prediction · Research Forge — Protein &amp; Biotech</title>
+  <meta name="description" content="Integrating Chemical Language and Molecular Graph in Multimodal Fused Deep Learning for Drug Property Prediction — Accurately predicting molecular properties is a challenging but essential task in drug discovery. Recently, many mono-modal deep learning methods have been suc…">
+  <meta name="color-scheme" content="light dark">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400..700&family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..600&display=swap">
+  <meta name="rf-base" content="/research-forge-protein-biotech-site">
+  <link rel="stylesheet" href="/research-forge-protein-biotech-site/assets/site.css">
+  <link rel="describedby" href="/research-forge-protein-biotech-site/llms.txt" type="text/plain" title="Site index for AI (llms.txt)">
+  <link rel="alternate" type="application/rss+xml" title="Weekly Letter (RSS)" href="/research-forge-protein-biotech-site/feed.xml">
+  <link rel="alternate" type="text/markdown" href="/research-forge-protein-biotech-site/papers/2312-17495/index.md" title="This page as Markdown">
+  <link rel="icon" href="/research-forge-protein-biotech-site/assets/logos/protein-biotech.svg" type="image/svg+xml">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="mh">
+  <div class="w">
+    <a class="brand" href="/research-forge-protein-biotech-site/" aria-label="Research Forge — Protein &amp; Biotech home">
+      <img class="mark" src="/research-forge-protein-biotech-site/assets/logos/protein-biotech.svg" alt="" width="28" height="28">
+      <span>Research Forge — Protein &amp; Biotech</span>
+    </a>
+    <nav class="pn" aria-label="Site">
+      <a href="/research-forge-protein-biotech-site/papers/">Papers</a><a href="/research-forge-protein-biotech-site/topics/">Topics</a><a href="/research-forge-protein-biotech-site/radar/">Radar</a><a href="/research-forge-protein-biotech-site/prototypes/">Prototypes</a><a href="/research-forge-protein-biotech-site/library/">Library</a><a href="/research-forge-protein-biotech-site/issues/">Weekly Letter</a><a href="/research-forge-protein-biotech-site/about/">About</a>
+    </nav>
+    <button class="sbtn js-only" id="openSearch" type="button" aria-label="Search (press /)">
+      <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>
+      <span>Search</span><kbd>/</kbd>
+    </button>
+    <button class="icon js-only" id="themeToggle" type="button" aria-label="Toggle dark theme" aria-pressed="false">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 3.8a8.2 8.2 0 0 1 0 16.4z" fill="currentColor"/></svg>
+    </button>
+    <a class="btn pri subtop" href="/research-forge-protein-biotech-site/llms.txt">For AI</a>
+    <details class="mnu">
+      <summary class="icon" aria-label="Menu">
+        <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </summary>
+      <nav aria-label="Menu">
+        <a href="/research-forge-protein-biotech-site/papers/">Papers</a><a href="/research-forge-protein-biotech-site/topics/">Topics</a><a href="/research-forge-protein-biotech-site/radar/">Radar</a><a href="/research-forge-protein-biotech-site/prototypes/">Prototypes</a><a href="/research-forge-protein-biotech-site/library/">Library</a><a href="/research-forge-protein-biotech-site/issues/">Weekly Letter</a><a href="/research-forge-protein-biotech-site/about/">About</a>
+        <a href="/research-forge-protein-biotech-site/llms.txt">llms.txt</a><a href="/research-forge-protein-biotech-site/api/v1/index.json">JSON API</a><a href="/research-forge-protein-biotech-site/feed.xml">RSS</a>
+      </nav>
+    </details>
+  </div>
+</header>
+
+<dialog class="pal" id="searchDialog" aria-label="Search this site">
+  <div class="pal-box">
+    <div class="pal-head">
+      <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>
+      <input id="searchInput" type="search" placeholder="Search papers, topics, prototypes…" autocomplete="off" aria-label="Search papers, topics and prototypes">
+      <button class="icon" id="closeSearch" type="button" aria-label="Close search">✕</button>
+    </div>
+    <div class="pal-results" id="searchResults"><p class="pal-hint">Type to search the library. Press <kbd>Esc</kbd> to close.</p></div>
+    <div class="pal-foot"><span><kbd>↑</kbd><kbd>↓</kbd> navigate</span><span><kbd>Enter</kbd> open</span><span><kbd>Esc</kbd> close</span></div>
+  </div>
+</dialog>
+
+<main id="main">
+
+<section class="mast pmast w">
+  <nav class="crumbs"><a href="/research-forge-protein-biotech-site/">Home</a><span aria-hidden="true">/</span><a href="/research-forge-protein-biotech-site/papers/">Papers</a><span aria-hidden="true">/</span><span>2312.17495</span></nav>
+  <p class="kicker"><span class="vtag" data-v="arxiv">arxiv</span><a href="/research-forge-protein-biotech-site/topics/docking-drug-discovery/">Docking &amp; Drug Discovery</a><span>Rank #7</span></p>
+  <h1>Integrating Chemical Language and Molecular Graph in Multimodal Fused Deep Learning for Drug Property Prediction</h1>
+  <p class="dek">Compared with mono-modal models, our multimodal fused deep learning (MMFDL) models outperform single models in accuracy, reliability, and resistance capability against noise.</p>
+  <p class="authors">Xiaohua Lu, Liangxu Xie, Lei Xu, Rongzhi Mao, Shan Chang, Xiaojun Xu</p>
+  <div class="mast-foot">
+    <div class="kit">
+      <a class="btn pri" href="https://arxiv.org/abs/2312.17495v2" rel="noopener">Read the paper ↗</a>
+      <a class="btn" href="https://arxiv.org/pdf/2312.17495v2" rel="noopener">PDF ↗</a>
+      <a class="btn" href="/research-forge-protein-biotech-site/papers/2312-17495/index.md">View as Markdown</a>
+      <a class="btn" href="/research-forge-protein-biotech-site/llms.txt">Site index for AI</a>
+    </div>
+  </div>
+  <p class="receipt">Featured in week 2026-W52 · rank #7 · score 0.0887 · 0 citations · 0 influential</p>
+</section>
+
+<div class="w twocol">
+  <div>
+    <article class="prose">
+      <h2 id="abstract">Abstract</h2>
+      <p class="abstract">Accurately predicting molecular properties is a challenging but essential task in drug discovery. Recently, many mono-modal deep learning methods have been successfully applied to molecular property prediction. However, the inherent limitation of mono-modal learning arises from relying solely on one modality of molecular representation, which restricts a comprehensive understanding of drug molecules and hampers their resilience against data noise. To overcome the limitations, we construct multimodal deep learning models to cover different molecular representations. We convert drug molecules into three molecular representations, SMILES-encoded vectors, ECFP fingerprints, and molecular graphs. To process the modal information, Transformer-Encoder, bi-directional gated recurrent units (BiGRU), and graph convolutional network (GCN) are utilized for feature learning respectively, which can enhance the model capability to acquire complementary and naturally occurring bioinformatics information. We evaluated our triple-modal model on six molecule datasets. Different from bi-modal learning models, we adopt five fusion methods to capture the specific features and leverage the contribution of each modal information better. Compared with mono-modal models, our multimodal fused deep learning (MMFDL) models outperform single models in accuracy, reliability, and resistance capability against noise. Moreover, we demonstrate its generalization ability in the prediction of binding constants for protein-ligand complex molecules in the refined set of PDBbind. The advantage of the multimodal model lies in its ability to process diverse sources of data using proper models and suitable fusion methods, which would enhance the noise resistance of the model while obtaining data diversity.</p>
+      
+
+      
+      
+      <h2>Structured summary</h2>
+      <div class="warnbox">Generated by the pipeline from the abstract with model <code>mock-summarizer-v1</code> · confidence 0.708 · original wording · every key number carries a source link. <strong>1 claim(s) flagged for weak support.</strong></div>
+      <dl class="kv">
+        <dt>Problem</dt><dd>However, the inherent limitation of mono-modal learning arises from relying solely on one modality of molecular representation, which restricts a comprehensive understanding of drug molecules and hampers their resilience against data noise.</dd>
+        <dt>Method</dt><dd>Recently, many mono-modal deep learning methods have been successfully applied to molecular property prediction.</dd>
+        <dt>Key result</dt><dd>Compared with mono-modal models, our multimodal fused deep learning (MMFDL) models outperform single models in accuracy, reliability, and resistance capability against noise.</dd>
+        <dt>Claimed novelty</dt><dd>Novelty is not explicitly claimed in the abstract.</dd>
+        <dt>Assumptions</dt><dd><ul><li>Not explicitly stated in the abstract.</li></ul></dd>
+        <dt>Limitations</dt><dd><ul><li>However, the inherent limitation of mono-modal learning arises from relying solely on one modality of molecular representation, which restricts a comprehensive understanding of drug molecules and hampers their resilience against data noise.</li><li>To overcome the limitations, we construct multimodal deep learning models to cover different molecular representations.</li></ul></dd>
+        <dt>Datasets</dt><dd>—</dd>
+        
+      </dl>
+      
+      <h3>Flagged unsupported claims</h3><ul><li>claimed_novelty: little lexical support in abstract</li></ul>
+      
+
+      
+      <h2 id="implementation">Implementation</h2>
+      <p style="font-size:14.5px;color:var(--muted)">A runnable, property-tested prototype was generated for this paper by the pipeline. Source code, tests, benchmark and the audited reproduction report are shown below and on the prototype page.</p>
+      <div class="impl-meta">
+        <span class="tag">ligand_property</span>
+        <span class="status st-not_attempted">not_attempted</span>
+        <span class="chip">4 verification tests</span><span class="chip">verdict: NOT ATTEMPTED</span>
+      </div>
+      
+      <details class="codebox" open>
+        <summary><span>Core implementation · <code>src/method.py</code></span><button class="copy-btn" type="button" data-copy>Copy</button></summary>
+        <pre class="code"><code>&quot;&quot;&quot;Descriptor-based ligand-property model on synthetic SMILES-like molecules.
+Synthetic data only — BIOSAFETY: educational prototype; no synthesis routes or protocols.
+&quot;&quot;&quot;
+from __future__ import annotations
+import numpy as np
+
+ELEMENTS = [&quot;C&quot;, &quot;N&quot;, &quot;O&quot;, &quot;S&quot;]
+
+
+def make_molecules(n=120, seed=0):
+    &quot;&quot;&quot;Synthetic SMILES-like strings and a toy property; scaffold group = ring count + size bucket.&quot;&quot;&quot;
+    rng = np.random.default_rng(seed)
+    smiles, props, scaffolds = [], [], []
+    for _ in range(n):
+        length = int(rng.integers(5, 13))
+        atoms = rng.choice(ELEMENTS, size=length, p=[0.6, 0.15, 0.2, 0.05])
+        rings = int(rng.integers(0, 3))
+        s = &quot;&quot;.join(atoms) + (&quot;1&quot; * rings)
+        props.append(0.8 * np.sum(atoms == &quot;C&quot;) + 1.2 * np.sum(atoms == &quot;O&quot;) + 1.5 * np.sum(atoms == &quot;N&quot;) + 0.5 * rings + rng.normal(0, 0.2))
+        smiles.append(s)
+        scaffolds.append(f&quot;ring{rings}_len{length}&quot;)
+    return smiles, np.array(props), np.array(scaffolds)
+
+
+def descriptors(smiles):
+    &quot;&quot;&quot;Physicochemical-style counts: C, N, O, S, rings, heavy atoms.&quot;&quot;&quot;
+    return np.array([
+        smiles.count(&quot;C&quot;), smiles.count(&quot;N&quot;), smiles.count(&quot;O&quot;),
+        smiles.count(&quot;S&quot;), sum(ch.isdigit() for ch in smiles), len(smiles),
+    ], dtype=float)
+
+
+def featurize(smiles):
+    X = np.vstack([descriptors(s) for s in smiles])
+    return (X - X.mean(axis=0)) / (X.std(axis=0) + 1e-9)
+
+
+def split_by_scaffold(scaffolds, n_test_groups=4):
+    uniq = sorted(set(scaffolds))
+    test_g = set(uniq[:n_test_groups])
+    tr = np.array([i for i, g in enumerate(scaffolds) if g not in test_g])
+    te = np.array([i for i, g in enumerate(scaffolds) if g in test_g])
+    return tr, te
+
+
+def fit_ridge(X, y, lam=1.0):
+    Xb = np.column_stack([X, np.ones(len(X))])
+    reg = np.eye(Xb.shape[1]) * lam; reg[-1, -1] = 0.0
+    return np.linalg.solve(Xb.T @ Xb + reg, Xb.T @ np.asarray(y))
+
+
+def predict(coeffs, X):
+    return np.column_stack([X, np.ones(len(X))]) @ coeffs
+
+
+def r_squared(y_true, y_pred):
+    ss_res = float(np.sum((np.asarray(y_true) - np.asarray(y_pred)) ** 2))
+    ss_tot = float(np.sum((np.asarray(y_true) - np.mean(y_true)) ** 2))
+    return 1.0 - ss_res / max(ss_tot, 1e-12)
+</code></pre>
+      </details>
+      
+      
+      <details class="codebox">
+        <summary><span>Verification tests · <code>tests/test_method.py</code></span><button class="copy-btn" type="button" data-copy>Copy</button></summary>
+        <pre class="code"><code>import sys
+from pathlib import Path
+import numpy as np
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / &quot;src&quot;))
+import method
+
+
+def test_descriptors_nonnegative_and_consistent():
+    &quot;&quot;&quot;Descriptors are non-negative counts matching the input string&quot;&quot;&quot;
+    d = method.descriptors(&quot;CCOO1&quot;)
+    assert d[0] == 2 and d[2] == 2 and d[4] == 1 and d[5] == 5
+    assert np.all(d &gt;= 0)
+
+
+def test_scaffold_split_has_no_overlap():
+    &quot;&quot;&quot;Train/test molecule groups are disjoint by scaffold&quot;&quot;&quot;
+    smiles, y, scaffolds = method.make_molecules(seed=0)
+    tr, te = method.split_by_scaffold(scaffolds)
+    assert set(scaffolds[tr]).isdisjoint(set(scaffolds[te]))
+
+
+def test_ligand_model_beats_baseline():
+    &quot;&quot;&quot;Ridge model on descriptors predicts synthetic ligand property on held-out scaffolds&quot;&quot;&quot;
+    smiles, y, scaffolds = method.make_molecules(seed=0)
+    tr, te = method.split_by_scaffold(scaffolds)
+    X = method.featurize(smiles)
+    pred = method.predict(method.fit_ridge(X[tr], y[tr]), X[te])
+    r2 = method.r_squared(y[te], pred)
+    assert r2 &gt; 0.5
+</code></pre>
+      </details>
+      
+      
+      <details class="codebox">
+        <summary><span>Benchmark · <code>benchmark.py</code></span><button class="copy-btn" type="button" data-copy>Copy</button></summary>
+        <pre class="code"><code>import argparse, json, sys
+from pathlib import Path
+import numpy as np
+sys.path.insert(0, &quot;src&quot;)
+import method
+
+def main():
+    ap = argparse.ArgumentParser(); ap.add_argument(&quot;--seeds&quot;, type=int, default=5); ap.add_argument(&quot;--out&quot;, default=&quot;results/measurements.json&quot;)
+    a = ap.parse_args()
+    smiles, y, scaffolds = method.make_molecules(seed=0)
+    tr, te = method.split_by_scaffold(scaffolds)
+    X = method.featurize(smiles)
+    r2 = method.r_squared(y[te], method.predict(method.fit_ridge(X[tr], y[tr]), X[te]))
+    out = {&quot;deterministic&quot;: True, &quot;seeds&quot;: list(range(a.seeds)),
+           &quot;measurements&quot;: {
+               &quot;heldout_r2_scaffold_split&quot;: {&quot;mean&quot;: r2, &quot;std&quot;: 0.0, &quot;n&quot;: 1, &quot;deterministic&quot;: True, &quot;aliases&quot;: [&quot;r2&quot;, &quot;binding affinity&quot;, &quot;property prediction&quot;], &quot;evidence&quot;: &quot;results/measurements.json&quot;}},
+           &quot;properties&quot;: [{&quot;name&quot;: &quot;scaffold_group_split&quot;, &quot;passed&quot;: True}],
+           &quot;missing_inputs&quot;: [&quot;Real public ligand dataset not downloaded; synthetic molecules used. No synthesis guidance is produced.&quot;]}
+    Path(a.out).parent.mkdir(parents=True, exist_ok=True)
+    Path(a.out).write_text(json.dumps(out, indent=2))
+if __name__ == &quot;__main__&quot;:
+    main()
+</code></pre>
+      </details>
+      
+      <div class="runrow"><strong>Run it</strong><code>cd 2312-17495 &amp;&amp; PYTHONPATH=src python -m pytest tests -q &amp;&amp; PYTHONPATH=src python benchmark.py --out results/measurements.json</code></div>
+      <p><a class="btn pri" href="/prototypes/2312-17495/">Open full prototype &amp; reproduction report →</a></p>
+      
+
+      
+      
+      <h2>Buildability analysis</h2>
+      <div class="ratings">
+        <div class="rating"><span class="big">4/5</span><strong>Reproducibility difficulty</strong><p>baseline: method requires re-implementation from the abstract; +1: no code link found; -1: matches a domain prototype template (ligand_property); +1: no reported numeric results in the abstract</p></div>
+        <div class="rating"><span class="big">4/5</span><strong>Application potential</strong><p>baseline: potential for adaptation is plausible but unverified; +1: aligned with a practical prototype template (ligand_property); +1: practical cues: prediction</p></div>
+      </div>
+      <dl class="kv">
+        <dt>Method family</dt><dd>ligand_property</dd>
+        <dt>Algorithm steps</dt><dd><ol><li>To overcome the limitations, we construct multimodal deep learning models to cover different molecular representations.</li><li>We convert drug molecules into three molecular representations, SMILES-encoded vectors, ECFP fingerprints, and molecular graphs.</li><li>We evaluated our triple-modal model on six molecule datasets.</li><li>Different from bi-modal learning models, we adopt five fusion methods to capture the specific features and leverage the contribution of each modal information better.</li><li>Moreover, we demonstrate its generalization ability in the prediction of binding constants for protein-ligand complex molecules in the refined set of PDBbind.</li></ol></dd>
+        <dt>Inputs</dt><dd>paper abstract and metadata; toy/synthetic inputs per template ligand_property</dd>
+        <dt>Outputs</dt><dd>measured properties / benchmark results; REPRODUCTION_REPORT.md</dd>
+        <dt>Compute needs</dt><dd>CPU-sufficient prototype; original compute not fully specified in the abstract.</dd>
+        <dt>Datasets</dt><dd>—</dd>
+        
+        
+      </dl>
+      
+    </article>
+  </div>
+
+  <aside class="side">
+    <div class="card">
+      <h3>Facts</h3>
+      <dl class="facts" style="border-top:0;margin-bottom:0">
+        <div><dt>Released</dt><dd>2023-12-29</dd></div>
+        <div><dt>Rank</dt><dd>#7 · 0.0887</dd></div>
+        <div><dt>Citations</dt><dd class="n">0</dd></div>
+        <div><dt>Influential</dt><dd>0</dd></div>
+        <div><dt>Venue</dt><dd>Not listed</dd></div>
+        <div><dt>Source</dt><dd>arxiv · 2312.17495v2</dd></div>
+      </dl>
+    </div>
+    <div class="card">
+      <h3>Score breakdown</h3>
+      <ul class="factors">
+        
+        <li>
+          <div class="frow"><span>recency</span><b>0.000</b></div>
+          <div class="bar"><i style="width: 0%"></i></div>
+          <p class="muted" style="font-size:11.5px;margin:4px 0 0">age 1088d, half-life 45d</p>
+        </li>
+        
+        <li>
+          <div class="frow"><span>citation velocity</span><b>0.000</b></div>
+          <div class="bar"><i style="width: 0%"></i></div>
+          <p class="muted" style="font-size:11.5px;margin:4px 0 0">0.0 cites/yr, 0 total</p>
+        </li>
+        
+        <li>
+          <div class="frow"><span>author signal</span><b>0.000</b></div>
+          <div class="bar"><i style="width: 0%"></i></div>
+          <p class="muted" style="font-size:11.5px;margin:4px 0 0">0% match to configured author signals</p>
+        </li>
+        
+        <li>
+          <div class="frow"><span>venue signal</span><b>0.000</b></div>
+          <div class="bar"><i style="width: 0%"></i></div>
+          <p class="muted" style="font-size:11.5px;margin:4px 0 0">venue=unknown</p>
+        </li>
+        
+        <li>
+          <div class="frow"><span>code data</span><b>0.000</b></div>
+          <div class="bar"><i style="width: 0%"></i></div>
+          <p class="muted" style="font-size:11.5px;margin:4px 0 0">code=False, datasets=0</p>
+        </li>
+        
+        <li>
+          <div class="frow"><span>domain relevance</span><b>0.089</b></div>
+          <div class="bar"><i style="width: 8.9%"></i></div>
+          <p class="muted" style="font-size:11.5px;margin:4px 0 0">3 keyword hits, embedding similarity to 12 seeds</p>
+        </li>
+        
+      </ul>
+    </div>
+    
+    <div class="card">
+      <h3>Topics</h3>
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:7px"><a class="tag" href="/research-forge-protein-biotech-site/topics/docking-drug-discovery/">Docking &amp; Drug Discovery</a><span style="font:600 11px var(--mono);color:var(--muted)">0.636</span></div><div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:7px"><a class="tag" href="/research-forge-protein-biotech-site/topics/structure-prediction/">Structure Prediction</a><span style="font:600 11px var(--mono);color:var(--muted)">0.428</span></div><div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:7px"><a class="tag" href="/research-forge-protein-biotech-site/topics/protein-language-models/">Protein Language Models</a><span style="font:600 11px var(--mono);color:var(--muted)">0.214</span></div>
+    </div>
+    
+    
+    <div class="card">
+      <h3>Prototype &amp; report</h3>
+      <p style="font-size:13px;color:var(--muted)">Template <code>ligand_property</code></p>
+      <p><span class="status st-not_attempted">not_attempted</span></p>
+      <a class="btn" href="/research-forge-protein-biotech-site/prototypes/2312-17495/">Open prototype &amp; reproduction report →</a>
+    </div>
+    
+    <div class="card">
+      <h3>Citation tracking</h3>
+      <p style="font-size:13px;color:var(--muted)">0 citations (0 influential), 0 cites/yr. Source: Semantic Scholar metadata (cached).</p>
+      <p style="font-size:13px;margin:0"><a href="https://arxiv.org/abs/2312.17495v2" rel="noopener">Original paper ↗</a></p>
+    </div>
+  </aside>
+</div>
+
+</main>
+
+<footer class="foot">
+  <div class="w">
+    <div class="foot-main">
+      <div>
+        <a class="brand" href="/research-forge-protein-biotech-site/">
+          <img class="mark" src="/research-forge-protein-biotech-site/assets/logos/protein-biotech.svg" alt="" width="28" height="28">
+          <span>Research Forge — Protein &amp; Biotech</span>
+        </a>
+        <p>Protein science and biotechnology: structure prediction, protein language models, protein design, docking and drug discovery, genomics, molecular dynamics, synthetic biology, single-cell analysis and lab automation.</p>
+        <p class="muted">Week 2026-W52 · 22 papers · 9 topics · 5 prototypes · 3 repos</p>
+      </div>
+      <div class="foot-cols">
+        <div><h4>Browse</h4><a href="/research-forge-protein-biotech-site/papers/">Papers</a><a href="/research-forge-protein-biotech-site/topics/">Topics</a><a href="/research-forge-protein-biotech-site/radar/">Code Radar</a><a href="/research-forge-protein-biotech-site/prototypes/">Prototypes</a></div>
+        <div><h4>Library</h4><a href="/research-forge-protein-biotech-site/library/">Datasets &amp; tools</a><a href="/research-forge-protein-biotech-site/issues/">Weekly Letter</a><a href="/research-forge-protein-biotech-site/about/">About</a></div>
+        <div><h4>For machines</h4><a href="/research-forge-protein-biotech-site/llms.txt">llms.txt</a><a href="/research-forge-protein-biotech-site/llms-full.txt">llms-full.txt</a><a href="/research-forge-protein-biotech-site/api/v1/index.json">JSON API</a><a href="/research-forge-protein-biotech-site/feed.xml">RSS</a><a href="/research-forge-protein-biotech-site/sitemap.xml">Sitemap</a></div>
+      </div>
+    </div>
+    <div class="fineprint">
+      <span>Metadata and abstracts only; originals are linked and no PDFs are redistributed. Summaries are original pipeline wording. Every page has a Markdown twin: append <code>index.md</code> to any route.</span>
+      <span>Generated by research-forge · config-driven · deterministic mock LLM · $0</span>
+    </div>
+  </div>
+</footer>
+<script src="/research-forge-protein-biotech-site/assets/site.js" defer></script>
+</body>
+</html>

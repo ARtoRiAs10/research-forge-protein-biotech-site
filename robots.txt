@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: /research-forge-protein-biotech-site/sitemap.xml

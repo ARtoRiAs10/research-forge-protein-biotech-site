@@ -4,37 +4,39 @@
 
 Weekly screened research for the Protein & Biotech domain. Every page has a Markdown twin (append `index.md` to the route). JSON for everything: `/research-forge-protein-biotech-site/api/v1/index.json`.
 
-Counts: 90 papers, 9 topics, 4 prototypes, 11 repositories, 1 issue(s).
+Counts: 180 papers, 9 topics, 6 prototypes, 22 repositories, 1 issue(s).
 
 ## This week
 
-- [Weekly Letter — 2026-W52](/research-forge-protein-biotech-site/issues/2026-W52/index.md): Weekly Letter 2026-W52: 50 papers ranked. Top picks: #1 Modeling Unseen Data with Structural Curvature Decomposition Generates Accurate Predictions of Gene Expression in Diverse Contexts; #2 From DMPs to DMRs: CMEnt, Characterization of Methylation through positional ENTanglement; #3 Walking and Running on Yielding and Fluidizing Ground. Active topics: genomics (20), structure-prediction (11), docking-drug-discovery (10), molecular-dynamics (9), lab-automation (8).
+- [Weekly Letter — 2026-W52](/research-forge-protein-biotech-site/issues/2026-W52/index.md): Weekly Letter 2026-W52: 50 papers ranked. Top picks: #1 Modeling Unseen Data with Structural Curvature Decomposition Generates Accurate Predictions of Gene Expression in Diverse Contexts; #2 When the Model Holds the Scalpel: Breaking and Locking LLM Alignment in Weight Space; #3 On Validation-Guided Control of Activation-Aware Iterative Unstructured Pruning: An Empirical Study. Active topics: genomics (22), molecular-dynamics (9), docking-drug-discovery (9), lab-automation (9), structure-prediction (8).
 
 ## Topics
 
-- [Structure Prediction](/research-forge-protein-biotech-site/topics/structure-prediction/index.md): 13 papers. Protein/RNA structure prediction, folding, complex modelling.
-- [Protein Language Models](/research-forge-protein-biotech-site/topics/protein-language-models/index.md): 11 papers. PLMs, sequence embeddings, mutation effect prediction.
-- [Protein Design](/research-forge-protein-biotech-site/topics/protein-design/index.md): 2 papers. De novo design, optimization, binder and enzyme design.
-- [Docking & Drug Discovery](/research-forge-protein-biotech-site/topics/docking-drug-discovery/index.md): 11 papers. Molecular docking, virtual screening, ADMET, ligand properties.
-- [Genomics](/research-forge-protein-biotech-site/topics/genomics/index.md): 30 papers. Sequence analysis, variant calling, gene regulation, omics.
-- [Molecular Dynamics](/research-forge-protein-biotech-site/topics/molecular-dynamics/index.md): 12 papers. MD simulation methods, force fields, enhanced sampling.
-- [Synthetic Biology](/research-forge-protein-biotech-site/topics/synthetic-biology/index.md): 5 papers. Gene circuits, metabolic engineering, cell-free systems.
-- [Single-Cell Analysis](/research-forge-protein-biotech-site/topics/single-cell-analysis/index.md): 5 papers. scRNA-seq, clustering, cell type annotation, trajectory inference.
-- [Lab Automation](/research-forge-protein-biotech-site/topics/lab-automation/index.md): 8 papers. Robotic labs, high-throughput screening, protocols.
+- [Structure Prediction](/research-forge-protein-biotech-site/topics/structure-prediction/index.md): 18 papers. Protein/RNA structure prediction, folding, complex modelling.
+- [Protein Language Models](/research-forge-protein-biotech-site/topics/protein-language-models/index.md): 14 papers. PLMs, sequence embeddings, mutation effect prediction.
+- [Protein Design](/research-forge-protein-biotech-site/topics/protein-design/index.md): 3 papers. De novo design, optimization, binder and enzyme design.
+- [Docking & Drug Discovery](/research-forge-protein-biotech-site/topics/docking-drug-discovery/index.md): 14 papers. Molecular docking, virtual screening, ADMET, ligand properties.
+- [Genomics](/research-forge-protein-biotech-site/topics/genomics/index.md): 42 papers. Sequence analysis, variant calling, gene regulation, omics.
+- [Molecular Dynamics](/research-forge-protein-biotech-site/topics/molecular-dynamics/index.md): 17 papers. MD simulation methods, force fields, enhanced sampling.
+- [Synthetic Biology](/research-forge-protein-biotech-site/topics/synthetic-biology/index.md): 6 papers. Gene circuits, metabolic engineering, cell-free systems.
+- [Single-Cell Analysis](/research-forge-protein-biotech-site/topics/single-cell-analysis/index.md): 9 papers. scRNA-seq, clustering, cell type annotation, trajectory inference.
+- [Lab Automation](/research-forge-protein-biotech-site/topics/lab-automation/index.md): 12 papers. Robotic labs, high-throughput screening, protocols.
 
 ## Top papers
 
-- [Modeling Unseen Data with Structural Curvature Decomposition Generates Accurate Predictions of Gene Expression in Diverse Contexts](/research-forge-protein-biotech-site/papers/2612-31348/index.md) — score 0.489, 0 citations
-- [From DMPs to DMRs: CMEnt, Characterization of Methylation through positional ENTanglement](/research-forge-protein-biotech-site/papers/10-64898-2026-12-17-774797/index.md) — score 0.429, 0 citations
-- [Walking and Running on Yielding and Fluidizing Ground](/research-forge-protein-biotech-site/papers/2612-31180/index.md) — score 0.416, 7 citations
-- [Syxplain: A language-model agent system for interpretable equation discovery with symbolic regression](/research-forge-protein-biotech-site/papers/2612-31030/index.md) — score 0.397, 0 citations
-- [Paper2ALE: Synthesizing Verifiable Long-Horizon Agents' Last Exam-Style Tasks from Research Papers](/research-forge-protein-biotech-site/papers/2612-31191/index.md) — score 0.389, 0 citations
+- [Modeling Unseen Data with Structural Curvature Decomposition Generates Accurate Predictions of Gene Expression in Diverse Contexts](/research-forge-protein-biotech-site/papers/2612-31348/index.md) — score 0.485, 0 citations
+- [When the Model Holds the Scalpel: Breaking and Locking LLM Alignment in Weight Space](/research-forge-protein-biotech-site/papers/2612-35476/index.md) — score 0.433, 0 citations
+- [On Validation-Guided Control of Activation-Aware Iterative Unstructured Pruning: An Empirical Study](/research-forge-protein-biotech-site/papers/2612-35161/index.md) — score 0.431, 0 citations
+- [Weight-Space Programming Doesn't Replace Thinking, But It Can Decide When to Think: Steerable Activation Nudge Decoding](/research-forge-protein-biotech-site/papers/2612-35187/index.md) — score 0.428, 0 citations
+- [From DMPs to DMRs: CMEnt, Characterization of Methylation through positional ENTanglement](/research-forge-protein-biotech-site/papers/10-64898-2026-12-17-774797/index.md) — score 0.425, 0 citations
 
 ## Prototypes
 
 - [Modeling Unseen Data with Structural Curvature Decomposition Generates Accurate Predictions of Gene Expression in Diverse Contexts](/research-forge-protein-biotech-site/prototypes/2612-31348/index.md): template `scrna_clustering`, status not_attempted
 - [From DMPs to DMRs: CMEnt, Characterization of Methylation through positional ENTanglement](/research-forge-protein-biotech-site/prototypes/10-64898-2026-12-17-774797/index.md): template `md_toy`, status not_attempted
 - [Walking and Running on Yielding and Fluidizing Ground](/research-forge-protein-biotech-site/prototypes/2612-31180/index.md): template `md_toy`, status not_attempted
+- [Program Search Optimizes the Evaluator: Benchmark Scores Must Be Proper Before They Serve as Rewards](/research-forge-protein-biotech-site/prototypes/2612-35195/index.md): template `scrna_clustering`, status not_attempted
+- [RFviewJS: an all-in-one library for RNA secondary structure interactive drawing with chemical probing and covariation annotations](/research-forge-protein-biotech-site/prototypes/10-64898-2026-12-15-773945/index.md): template `secondary_structure`, status not_attempted
 - [CCIDeconv: Hierarchical model for deconvolution of subcellular cell-cell interactions in single-cell data](/research-forge-protein-biotech-site/prototypes/10-64898-2026-03-26-714643/index.md): template `scrna_clustering`, status not_attempted
 
 ## Pages

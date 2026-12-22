@@ -4,7 +4,7 @@
 - Authors: Hallatt, A. J., Matute, J., Krols, S., Salerno, A., Urbina, A., Krummhaar, M., Prieto-Diaz, R., Liu, X., Shi, G., Mutter, N., Read, K. D., Alessi, D., Ciulli, A.
 - Published: 2026-12-18 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #21 · Score: 0.2963
+- Rank: #45 · Score: 0.2927
 - Topics: Docking & Drug Discovery
 
 ## Abstract

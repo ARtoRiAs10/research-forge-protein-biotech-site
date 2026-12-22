@@ -4,7 +4,7 @@
 - Authors: Karol Musielinski, Fanurs Chi-En Teh, Artur Dubrawski
 - Published: 2026-12-18 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #11 · Score: 0.3705
+- Rank: #22 · Score: 0.3668
 - Topics: Protein Design, Docking & Drug Discovery
 
 ## Abstract

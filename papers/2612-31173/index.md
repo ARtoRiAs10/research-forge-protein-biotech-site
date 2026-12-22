@@ -4,7 +4,7 @@
 - Authors: Dingyang Lin, Chenglong Wang, Yingfeng Luo, Tong Xiao, Jingbo Zhu
 - Published: 2026-12-18 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #6 · Score: 0.3845
+- Rank: #15 · Score: 0.3808
 - Topics: Docking & Drug Discovery
 
 ## Abstract

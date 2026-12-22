@@ -2,15 +2,15 @@
 
 > Protein science and biotechnology: structure prediction, protein language models, protein design, docking and drug discovery, genomics, molecular dynamics, synthetic biology, single-cell analysis and lab automation.
 
-Week: 2026-W52 · Papers: 90 · Prototypes: 4 · Topics: 9
+Week: 2026-W52 · Papers: 180 · Prototypes: 6 · Topics: 9
 
 ## Top picks
 
-- [1. Modeling Unseen Data with Structural Curvature Decomposition Generates Accurate Predictions of Gene Expression in Diverse Contexts](/research-forge-protein-biotech-site/papers/2612-31348/index.md) — score 0.489
-- [2. From DMPs to DMRs: CMEnt, Characterization of Methylation through positional ENTanglement](/research-forge-protein-biotech-site/papers/10-64898-2026-12-17-774797/index.md) — score 0.429
-- [3. Walking and Running on Yielding and Fluidizing Ground](/research-forge-protein-biotech-site/papers/2612-31180/index.md) — score 0.416
-- [4. Syxplain: A language-model agent system for interpretable equation discovery with symbolic regression](/research-forge-protein-biotech-site/papers/2612-31030/index.md) — score 0.397
-- [5. Paper2ALE: Synthesizing Verifiable Long-Horizon Agents' Last Exam-Style Tasks from Research Papers](/research-forge-protein-biotech-site/papers/2612-31191/index.md) — score 0.389
+- [1. Modeling Unseen Data with Structural Curvature Decomposition Generates Accurate Predictions of Gene Expression in Diverse Contexts](/research-forge-protein-biotech-site/papers/2612-31348/index.md) — score 0.485
+- [2. When the Model Holds the Scalpel: Breaking and Locking LLM Alignment in Weight Space](/research-forge-protein-biotech-site/papers/2612-35476/index.md) — score 0.433
+- [3. On Validation-Guided Control of Activation-Aware Iterative Unstructured Pruning: An Empirical Study](/research-forge-protein-biotech-site/papers/2612-35161/index.md) — score 0.431
+- [4. Weight-Space Programming Doesn't Replace Thinking, But It Can Decide When to Think: Steerable Activation Nudge Decoding](/research-forge-protein-biotech-site/papers/2612-35187/index.md) — score 0.428
+- [5. From DMPs to DMRs: CMEnt, Characterization of Methylation through positional ENTanglement](/research-forge-protein-biotech-site/papers/10-64898-2026-12-17-774797/index.md) — score 0.425
 
 ## Pages
 

@@ -4,7 +4,7 @@
 - Authors: Jeffrey Kent, Robert Ronan, Gerasimos Lampouras
 - Published: 2026-12-18 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #17 · Score: 0.3780
+- Rank: #30 · Score: 0.3745
 - Topics: Protein Language Models
 
 ## Abstract

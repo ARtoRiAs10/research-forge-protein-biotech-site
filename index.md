@@ -2,15 +2,15 @@
 
 > Protein science and biotechnology: structure prediction, protein language models, protein design, docking and drug discovery, genomics, molecular dynamics, synthetic biology, single-cell analysis and lab automation.
 
-Week: 2026-W52 · Papers: 180 · Prototypes: 6 · Topics: 9
+Week: 2026-W52 · Papers: 270 · Prototypes: 8 · Topics: 9
 
 ## Top picks
 
-- [1. Modeling Unseen Data with Structural Curvature Decomposition Generates Accurate Predictions of Gene Expression in Diverse Contexts](/research-forge-protein-biotech-site/papers/2612-31348/index.md) — score 0.485
-- [2. When the Model Holds the Scalpel: Breaking and Locking LLM Alignment in Weight Space](/research-forge-protein-biotech-site/papers/2612-35476/index.md) — score 0.433
-- [3. On Validation-Guided Control of Activation-Aware Iterative Unstructured Pruning: An Empirical Study](/research-forge-protein-biotech-site/papers/2612-35161/index.md) — score 0.431
-- [4. Weight-Space Programming Doesn't Replace Thinking, But It Can Decide When to Think: Steerable Activation Nudge Decoding](/research-forge-protein-biotech-site/papers/2612-35187/index.md) — score 0.428
-- [5. From DMPs to DMRs: CMEnt, Characterization of Methylation through positional ENTanglement](/research-forge-protein-biotech-site/papers/10-64898-2026-12-17-774797/index.md) — score 0.425
+- [1. Modeling Unseen Data with Structural Curvature Decomposition Generates Accurate Predictions of Gene Expression in Diverse Contexts](/research-forge-protein-biotech-site/papers/2612-31348/index.md) — score 0.482
+- [2. AttuneKV: Receiver-Aware KV-Cache Handoff for Efficient Multi-Agent Inference](/research-forge-protein-biotech-site/papers/2612-37607/index.md) — score 0.438
+- [3. When the Model Holds the Scalpel: Breaking and Locking LLM Alignment in Weight Space](/research-forge-protein-biotech-site/papers/2612-35476/index.md) — score 0.430
+- [4. Evidence Grounding Without the Global Caution Shortcut](/research-forge-protein-biotech-site/papers/2612-37616/index.md) — score 0.429
+- [5. On Validation-Guided Control of Activation-Aware Iterative Unstructured Pruning: An Empirical Study](/research-forge-protein-biotech-site/papers/2612-35161/index.md) — score 0.427
 
 ## Pages
 

@@ -1,0 +1,16 @@
+# Computing Each Sequence Context Once: Content-Addressed Convolution for Cohort-Scale Genomic Sequence Models
+
+- Paper: [2612.37554](https://arxiv.org/abs/2612.37554v1)
+- Authors: Taolue Yang, Youyuan Liu, Bo Jiang, Qi Chen, Miao Yin, Xinghua Mindy Shi, Sian Jin
+- Published: 2026-12-22 · Venue: unknown
+- Citations: 0 (0 influential)
+- Rank: #0 · Score: 0.0000
+- Topics: none
+
+## Abstract
+
+Sequence-to-function models in genomics are now applied to whole cohorts, one haplotype at a time, although the haplotypes at a locus differ at only a few positions. We describe ContextOnce, an exact execution scheme for the convolutional layers of such models. A planning pass labels every activation with an integer that identifies the input sequence inside its receptive field; an execution pass then evaluates each label once per layer, no matter how many windows, haplotypes or offsets carry it. Each layer becomes a gather followed by a matrix product over distinct inputs, and a per-layer rule decides when to split the product by kernel tap. The plan is a function of sequence only, so one plan serves every model with the same layer geometry, and its size can be predicted from a VCF before any model is run (within 0.6% on SNV data). Attention layers and output heads are evaluated once per distinct window, which keeps hybrid models exact. For ChromBPNet on the 6,404 haplotypes of 1000 Genomes chromosome 6, the scheme runs 15.6x faster than compiled whole-window deduplication and 2.5-3.4x faster than an idealised form of per-window reuse against the reference, and agrees with the dense model to fp32 rounding. It needs no variant coordinates or alignment, and therefore applies unchanged to pangenome graph paths. The advantage persists at reduced precision and widens with cohort size. All 1.09 billion haplotype windows of the chromosome are scored in 6.4 minutes on two GPUs. Over 15 published convolutional and hybrid models, the gain against compiled baselines ranges from parity to 25x, with 1.7-7.9x for the hybrids Enformer, Borzoi and AlphaGenome.
+
+## Summary (pipeline, original wording)
+
+_No summary generated._

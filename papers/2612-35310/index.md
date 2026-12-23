@@ -4,7 +4,7 @@
 - Authors: Giovanni Scodeller, Dario Lazzaro, Emanuele Ledda, Antonio Emanuele Cinà, Battista Biggio, Giorgio Fumera, Davide Anguita, Fabio Roli, Luca Oneto
 - Published: 2026-12-21 · Venue: Lecture Notes in Computer Science
 - Citations: 0 (0 influential)
-- Rank: #24 · Score: 0.3590
+- Rank: #38 · Score: 0.3553
 - Topics: Lab Automation
 
 ## Abstract

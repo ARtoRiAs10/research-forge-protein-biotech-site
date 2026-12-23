@@ -6,13 +6,18 @@ PLMs, sequence embeddings, mutation effect prediction.
 - [Toward LLM-PROMs: Reconstructing Standardized Vision Health Questionnaire Scores from Open-Ended Human-AI Dialogues](/research-forge-protein-biotech-site/papers/2612-30914/index.md) — score 0.279
 - [Role-GAD: Role-Aware Graph Anomaly Detection via Dual-Codebook Vector Quantization](/research-forge-protein-biotech-site/papers/2612-30929/index.md) — score 0.274
 - [3-Colorability of Graphs of Diameter 2 in Quasi-Polynomial Time via PAC List Learning](/research-forge-protein-biotech-site/papers/2612-30951/index.md) — score 0.273
-- [Beyond Weight Reconstruction: Layer-Wise Compression Sensitivity in Large Language Models](/research-forge-protein-biotech-site/papers/2612-30995/index.md) — score 0.326
+- [Beyond Weight Reconstruction: Layer-Wise Compression Sensitivity in Large Language Models](/research-forge-protein-biotech-site/papers/2612-30995/index.md) — score 0.322
 - [State-Space, Attention or Hybrid? PRIMA: A Family of Foundation Models for Protein-Protein Interactions](/research-forge-protein-biotech-site/papers/2612-31051/index.md) — score 0.293
 - [Fast INR Training by NTK Preconditioning without the NTK](/research-forge-protein-biotech-site/papers/2612-31098/index.md) — score 0.275
-- [Learning EEG Structure in Its Native Coordinates: Operator-Preconditioned Multi-View Pretraining](/research-forge-protein-biotech-site/papers/2612-31108/index.md) — score 0.373
+- [Learning EEG Structure in Its Native Coordinates: Operator-Preconditioned Multi-View Pretraining](/research-forge-protein-biotech-site/papers/2612-31108/index.md) — score 0.369
 - [Content or Position? How Task Sharing Changes State Tracking Inside Language Models](/research-forge-protein-biotech-site/papers/2612-31118/index.md) — score 0.274
 - [Beyond DeepLOB: Novel Deep Learning Architectures for Mid-Price Prediction of Limit Order Book](/research-forge-protein-biotech-site/papers/2612-31148/index.md) — score 0.307
-- [Thaw: A Continuous-Time World for Cooperative AI Research](/research-forge-protein-biotech-site/papers/2612-31169/index.md) — score 0.378
-- [Spherical Möbius-Poisson Density Networks: Native Probability-Density Representations, Hyperbolic Group Evolution, and Multi-Sphere Factorization](/research-forge-protein-biotech-site/papers/2612-35132/index.md) — score 0.327
-- [Portable In-Context Sets for Tabular Foundation Models via Derivative-Free Evolutionary Prototype Generation](/research-forge-protein-biotech-site/papers/2612-35368/index.md) — score 0.378
+- [Thaw: A Continuous-Time World for Cooperative AI Research](/research-forge-protein-biotech-site/papers/2612-31169/index.md) — score 0.374
+- [Spherical Möbius-Poisson Density Networks: Native Probability-Density Representations, Hyperbolic Group Evolution, and Multi-Sphere Factorization](/research-forge-protein-biotech-site/papers/2612-35132/index.md) — score 0.323
+- [Portable In-Context Sets for Tabular Foundation Models via Derivative-Free Evolutionary Prototype Generation](/research-forge-protein-biotech-site/papers/2612-35368/index.md) — score 0.374
 - [Ordinal Axes in the Geometry of Ordered Categorical Knowledge in LLMs](/research-forge-protein-biotech-site/papers/2612-35440/index.md) — score 0.293
+- [What Transformer FFNs Never See: Theory, Diagnosis, and Lightweight Remediation](/research-forge-protein-biotech-site/papers/2612-37213/index.md) — score 0.330
+- [AlphaSurf: On-the-Fly Surface Computations for Protein Representation Learning](/research-forge-protein-biotech-site/papers/2612-37254/index.md) — score 0.403
+- [Which Weights Should Change, and by How Much? Machine Unlearning with Language Agents](/research-forge-protein-biotech-site/papers/2612-37502/index.md) — score 0.359
+- [Wasserstein-Barycenter Parts for Robust Visual Retrieval](/research-forge-protein-biotech-site/papers/2612-37547/index.md) — score 0.388
+- [OTLA: Weighted Layer Alignment via Optimal Transport for Model Transfer Across Depths](/research-forge-protein-biotech-site/papers/2612-37670/index.md) — score 0.378

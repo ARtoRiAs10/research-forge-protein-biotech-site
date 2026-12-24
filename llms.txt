@@ -4,41 +4,43 @@
 
 Weekly screened research for the Protein & Biotech domain. Every page has a Markdown twin (append `index.md` to the route). JSON for everything: `/research-forge-protein-biotech-site/api/v1/index.json`.
 
-Counts: 270 papers, 9 topics, 8 prototypes, 36 repositories, 1 issue(s).
+Counts: 330 papers, 9 topics, 10 prototypes, 47 repositories, 1 issue(s).
 
 ## This week
 
-- [Weekly Letter — 2026-W52](/research-forge-protein-biotech-site/issues/2026-W52/index.md): Weekly Letter 2026-W52: 50 papers ranked. Top picks: #1 Modeling Unseen Data with Structural Curvature Decomposition Generates Accurate Predictions of Gene Expression in Diverse Contexts; #2 AttuneKV: Receiver-Aware KV-Cache Handoff for Efficient Multi-Agent Inference; #3 When the Model Holds the Scalpel: Breaking and Locking LLM Alignment in Weight Space. Active topics: genomics (18), single-cell-analysis (11), protein-language-models (10), molecular-dynamics (8), lab-automation (7).
+- [Weekly Letter — 2026-W52](/research-forge-protein-biotech-site/issues/2026-W52/index.md): Weekly Letter 2026-W52: 50 papers ranked. Top picks: #1 Modeling Unseen Data with Structural Curvature Decomposition Generates Accurate Predictions of Gene Expression in Diverse Contexts; #2 AttuneKV: Receiver-Aware KV-Cache Handoff for Efficient Multi-Agent Inference; #3 When the Model Holds the Scalpel: Breaking and Locking LLM Alignment in Weight Space. Active topics: genomics (15), protein-language-models (12), molecular-dynamics (11), single-cell-analysis (9), structure-prediction (8).
 
 ## Topics
 
-- [Structure Prediction](/research-forge-protein-biotech-site/topics/structure-prediction/index.md): 21 papers. Protein/RNA structure prediction, folding, complex modelling.
-- [Protein Language Models](/research-forge-protein-biotech-site/topics/protein-language-models/index.md): 19 papers. PLMs, sequence embeddings, mutation effect prediction.
+- [Structure Prediction](/research-forge-protein-biotech-site/topics/structure-prediction/index.md): 23 papers. Protein/RNA structure prediction, folding, complex modelling.
+- [Protein Language Models](/research-forge-protein-biotech-site/topics/protein-language-models/index.md): 24 papers. PLMs, sequence embeddings, mutation effect prediction.
 - [Protein Design](/research-forge-protein-biotech-site/topics/protein-design/index.md): 3 papers. De novo design, optimization, binder and enzyme design.
 - [Docking & Drug Discovery](/research-forge-protein-biotech-site/topics/docking-drug-discovery/index.md): 16 papers. Molecular docking, virtual screening, ADMET, ligand properties.
-- [Genomics](/research-forge-protein-biotech-site/topics/genomics/index.md): 47 papers. Sequence analysis, variant calling, gene regulation, omics.
-- [Molecular Dynamics](/research-forge-protein-biotech-site/topics/molecular-dynamics/index.md): 21 papers. MD simulation methods, force fields, enhanced sampling.
+- [Genomics](/research-forge-protein-biotech-site/topics/genomics/index.md): 50 papers. Sequence analysis, variant calling, gene regulation, omics.
+- [Molecular Dynamics](/research-forge-protein-biotech-site/topics/molecular-dynamics/index.md): 24 papers. MD simulation methods, force fields, enhanced sampling.
 - [Synthetic Biology](/research-forge-protein-biotech-site/topics/synthetic-biology/index.md): 6 papers. Gene circuits, metabolic engineering, cell-free systems.
 - [Single-Cell Analysis](/research-forge-protein-biotech-site/topics/single-cell-analysis/index.md): 14 papers. scRNA-seq, clustering, cell type annotation, trajectory inference.
-- [Lab Automation](/research-forge-protein-biotech-site/topics/lab-automation/index.md): 16 papers. Robotic labs, high-throughput screening, protocols.
+- [Lab Automation](/research-forge-protein-biotech-site/topics/lab-automation/index.md): 17 papers. Robotic labs, high-throughput screening, protocols.
 
 ## Top papers
 
-- [Modeling Unseen Data with Structural Curvature Decomposition Generates Accurate Predictions of Gene Expression in Diverse Contexts](/research-forge-protein-biotech-site/papers/2612-31348/index.md) — score 0.482, 0 citations
-- [AttuneKV: Receiver-Aware KV-Cache Handoff for Efficient Multi-Agent Inference](/research-forge-protein-biotech-site/papers/2612-37607/index.md) — score 0.438, 0 citations
-- [When the Model Holds the Scalpel: Breaking and Locking LLM Alignment in Weight Space](/research-forge-protein-biotech-site/papers/2612-35476/index.md) — score 0.430, 0 citations
-- [Evidence Grounding Without the Global Caution Shortcut](/research-forge-protein-biotech-site/papers/2612-37616/index.md) — score 0.429, 0 citations
-- [On Validation-Guided Control of Activation-Aware Iterative Unstructured Pruning: An Empirical Study](/research-forge-protein-biotech-site/papers/2612-35161/index.md) — score 0.427, 0 citations
+- [Modeling Unseen Data with Structural Curvature Decomposition Generates Accurate Predictions of Gene Expression in Diverse Contexts](/research-forge-protein-biotech-site/papers/2612-31348/index.md) — score 0.478, 0 citations
+- [AttuneKV: Receiver-Aware KV-Cache Handoff for Efficient Multi-Agent Inference](/research-forge-protein-biotech-site/papers/2612-37607/index.md) — score 0.434, 0 citations
+- [When the Model Holds the Scalpel: Breaking and Locking LLM Alignment in Weight Space](/research-forge-protein-biotech-site/papers/2612-35476/index.md) — score 0.426, 0 citations
+- [Evidence Grounding Without the Global Caution Shortcut](/research-forge-protein-biotech-site/papers/2612-37616/index.md) — score 0.425, 0 citations
+- [What Does Domain Knowledge Add to a Small Protein Language Model?](/research-forge-protein-biotech-site/papers/2612-39698/index.md) — score 0.424, 0 citations
 
 ## Prototypes
 
 - [Modeling Unseen Data with Structural Curvature Decomposition Generates Accurate Predictions of Gene Expression in Diverse Contexts](/research-forge-protein-biotech-site/prototypes/2612-31348/index.md): template `scrna_clustering`, status not_attempted
+- [What Does Domain Knowledge Add to a Small Protein Language Model?](/research-forge-protein-biotech-site/prototypes/2612-39698/index.md): template `sequence_embedding_property`, status not_attempted
 - [From DMPs to DMRs: CMEnt, Characterization of Methylation through positional ENTanglement](/research-forge-protein-biotech-site/prototypes/10-64898-2026-12-17-774797/index.md): template `md_toy`, status not_attempted
 - [Walking and Running on Yielding and Fluidizing Ground](/research-forge-protein-biotech-site/prototypes/2612-31180/index.md): template `md_toy`, status not_attempted
 - [Program Search Optimizes the Evaluator: Benchmark Scores Must Be Proper Before They Serve as Rewards](/research-forge-protein-biotech-site/prototypes/2612-35195/index.md): template `scrna_clustering`, status not_attempted
 - [AlphaSurf: On-the-Fly Surface Computations for Protein Representation Learning](/research-forge-protein-biotech-site/prototypes/2612-37254/index.md): template `md_toy`, status not_attempted
 - [RFviewJS: an all-in-one library for RNA secondary structure interactive drawing with chemical probing and covariation annotations](/research-forge-protein-biotech-site/prototypes/10-64898-2026-12-15-773945/index.md): template `secondary_structure`, status not_attempted
 - [Scalable Supervised Optimal Transport of Gaussian Mixture Models](/research-forge-protein-biotech-site/prototypes/2612-37146/index.md): template `scrna_clustering`, status not_attempted
+- [Deriving communication, navigation, and surveillance requirements from a loss-of-separation target: mixed-variable level-set estimation for decentralised UAV separation assurance](/research-forge-protein-biotech-site/prototypes/2612-39707/index.md): template `md_toy`, status not_attempted
 - [CCIDeconv: Hierarchical model for deconvolution of subcellular cell-cell interactions in single-cell data](/research-forge-protein-biotech-site/prototypes/10-64898-2026-03-26-714643/index.md): template `scrna_clustering`, status not_attempted
 
 ## Pages

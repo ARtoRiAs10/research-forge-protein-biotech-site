@@ -5,7 +5,7 @@
       "id": "structure-prediction",
       "name": "Structure Prediction",
       "description": "Protein/RNA structure prediction, folding, complex modelling.",
-      "count": 21,
+      "count": 23,
       "paper_ids": [
         "10-64898-2026-09-05-749567",
         "10-64898-2026-12-14-773791",
@@ -27,14 +27,16 @@
         "2612.35076",
         "2612.37237",
         "2612.37254",
-        "2612.37501"
+        "2612.37501",
+        "2612.39698",
+        "2612.39725"
       ]
     },
     {
       "id": "protein-language-models",
       "name": "Protein Language Models",
       "description": "PLMs, sequence embeddings, mutation effect prediction.",
-      "count": 19,
+      "count": 24,
       "paper_ids": [
         "2612.30909",
         "2612.30914",
@@ -54,7 +56,12 @@
         "2612.37254",
         "2612.37502",
         "2612.37547",
-        "2612.37670"
+        "2612.37670",
+        "2612.39371",
+        "2612.39698",
+        "2612.39699",
+        "2612.39702",
+        "2612.39741"
       ]
     },
     {
@@ -96,7 +103,7 @@
       "id": "genomics",
       "name": "Genomics",
       "description": "Sequence analysis, variant calling, gene regulation, omics.",
-      "count": 47,
+      "count": 50,
       "paper_ids": [
         "10-64898-2026-02-23-707511",
         "10-64898-2026-03-26-714643",
@@ -144,14 +151,17 @@
         "2612.37342",
         "2612.37641",
         "2612.37670",
-        "2612.37744"
+        "2612.37744",
+        "2612.39367",
+        "2612.39455",
+        "2612.39637"
       ]
     },
     {
       "id": "molecular-dynamics",
       "name": "Molecular Dynamics",
       "description": "MD simulation methods, force fields, enhanced sampling.",
-      "count": 21,
+      "count": 24,
       "paper_ids": [
         "10-64898-2026-12-16-774716",
         "10-64898-2026-12-17-774773",
@@ -173,7 +183,10 @@
         "2612.37206",
         "2612.37254",
         "2612.37417",
-        "2612.37570"
+        "2612.37570",
+        "2612.39524",
+        "2612.39526",
+        "2612.39707"
       ]
     },
     {
@@ -216,7 +229,7 @@
       "id": "lab-automation",
       "name": "Lab Automation",
       "description": "Robotic labs, high-throughput screening, protocols.",
-      "count": 16,
+      "count": 17,
       "paper_ids": [
         "10-64898-2026-12-15-774363",
         "10-64898-2026-12-16-774617",
@@ -233,7 +246,8 @@
         "2612.37173",
         "2612.37237",
         "2612.37392",
-        "2612.37545"
+        "2612.37545",
+        "2612.39371"
       ]
     }
   ]

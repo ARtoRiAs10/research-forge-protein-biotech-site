@@ -4,7 +4,7 @@
 - Authors: Lio, P.
 - Published: 2026-12-19 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #29 · Score: 0.3753
+- Rank: #41 · Score: 0.3718
 - Topics: Structure Prediction, Genomics, Synthetic Biology
 
 ## Abstract

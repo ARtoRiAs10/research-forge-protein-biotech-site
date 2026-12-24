@@ -3,8 +3,8 @@
 Protein/RNA structure prediction, folding, complex modelling.
 
 - [Comparative Phylogenomics of Human-Associated Glutamate Metabolic Enzymes, Transporters, and Receptors Across 89 Eukaryotic Proteomes](/research-forge-protein-biotech-site/papers/10-64898-2026-09-05-749567/index.md) — score 0.279
-- [Protein Complex Jigsaw: exact counting and evidence-based weighting of protein complex assembly pathways](/research-forge-protein-biotech-site/papers/10-64898-2026-12-14-773791/index.md) — score 0.375
-- [RFviewJS: an all-in-one library for RNA secondary structure interactive drawing with chemical probing and covariation annotations](/research-forge-protein-biotech-site/papers/10-64898-2026-12-15-773945/index.md) — score 0.399
+- [Protein Complex Jigsaw: exact counting and evidence-based weighting of protein complex assembly pathways](/research-forge-protein-biotech-site/papers/10-64898-2026-12-14-773791/index.md) — score 0.372
+- [RFviewJS: an all-in-one library for RNA secondary structure interactive drawing with chemical probing and covariation annotations](/research-forge-protein-biotech-site/papers/10-64898-2026-12-15-773945/index.md) — score 0.395
 - [Behavioral and neuroimaging methods reveal improved brain and communication function with novel hearing aid noise management](/research-forge-protein-biotech-site/papers/10-64898-2026-12-16-774668/index.md) — score 0.281
 - [The last mile problem in antibody design: benchmarking inverse folding and de novo generative models against computed binding free energies.](/research-forge-protein-biotech-site/papers/10-64898-2026-12-16-774716/index.md) — score 0.318
 - [Ion-specific interfacial organisation and conformational dynamics of fibrinogen: insights from full-length atomistic modelling and experiments](/research-forge-protein-biotech-site/papers/10-64898-2026-12-17-774773/index.md) — score 0.292
@@ -19,7 +19,9 @@ Protein/RNA structure prediction, folding, complex modelling.
 - [IoTAuth: A Secure and Scalable Framework for Decentralized IoT Authentication](/research-forge-protein-biotech-site/papers/2612-31308/index.md) — score 0.281
 - [Can Misalignment Spiral out of Control in AI Agent Teams?](/research-forge-protein-biotech-site/papers/2612-31309/index.md) — score 0.273
 - [Decentralized Free-Support Wasserstein Barycenter](/research-forge-protein-biotech-site/papers/2612-35021/index.md) — score 0.291
-- [Tunnel-Taught: Mirroring Frontier Rankings in a Wind Tunnel, Then Matching Them for $5.82](/research-forge-protein-biotech-site/papers/2612-35076/index.md) — score 0.383
-- [Exploring Simple Emergent Intelligence through Organic Learning](/research-forge-protein-biotech-site/papers/2612-37237/index.md) — score 0.390
-- [AlphaSurf: On-the-Fly Surface Computations for Protein Representation Learning](/research-forge-protein-biotech-site/papers/2612-37254/index.md) — score 0.403
-- [Sequential Data Assimilation using Rolling Diffusion Models with Editable History](/research-forge-protein-biotech-site/papers/2612-37501/index.md) — score 0.391
+- [Tunnel-Taught: Mirroring Frontier Rankings in a Wind Tunnel, Then Matching Them for $5.82](/research-forge-protein-biotech-site/papers/2612-35076/index.md) — score 0.380
+- [Exploring Simple Emergent Intelligence through Organic Learning](/research-forge-protein-biotech-site/papers/2612-37237/index.md) — score 0.386
+- [AlphaSurf: On-the-Fly Surface Computations for Protein Representation Learning](/research-forge-protein-biotech-site/papers/2612-37254/index.md) — score 0.400
+- [Sequential Data Assimilation using Rolling Diffusion Models with Editable History](/research-forge-protein-biotech-site/papers/2612-37501/index.md) — score 0.388
+- [What Does Domain Knowledge Add to a Small Protein Language Model?](/research-forge-protein-biotech-site/papers/2612-39698/index.md) — score 0.424
+- [Axisymmetry-informed Neural Operators](/research-forge-protein-biotech-site/papers/2612-39725/index.md) — score 0.378

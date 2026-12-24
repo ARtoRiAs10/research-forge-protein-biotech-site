@@ -4,7 +4,7 @@
 - Authors: Zuhal Karadavut, Yücel Numan Karadavut
 - Published: 2026-12-21 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #23 · Score: 0.3833
+- Rank: #31 · Score: 0.3796
 - Topics: Structure Prediction
 
 ## Abstract

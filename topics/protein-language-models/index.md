@@ -9,15 +9,20 @@ PLMs, sequence embeddings, mutation effect prediction.
 - [Beyond Weight Reconstruction: Layer-Wise Compression Sensitivity in Large Language Models](/research-forge-protein-biotech-site/papers/2612-30995/index.md) — score 0.322
 - [State-Space, Attention or Hybrid? PRIMA: A Family of Foundation Models for Protein-Protein Interactions](/research-forge-protein-biotech-site/papers/2612-31051/index.md) — score 0.293
 - [Fast INR Training by NTK Preconditioning without the NTK](/research-forge-protein-biotech-site/papers/2612-31098/index.md) — score 0.275
-- [Learning EEG Structure in Its Native Coordinates: Operator-Preconditioned Multi-View Pretraining](/research-forge-protein-biotech-site/papers/2612-31108/index.md) — score 0.369
+- [Learning EEG Structure in Its Native Coordinates: Operator-Preconditioned Multi-View Pretraining](/research-forge-protein-biotech-site/papers/2612-31108/index.md) — score 0.366
 - [Content or Position? How Task Sharing Changes State Tracking Inside Language Models](/research-forge-protein-biotech-site/papers/2612-31118/index.md) — score 0.274
 - [Beyond DeepLOB: Novel Deep Learning Architectures for Mid-Price Prediction of Limit Order Book](/research-forge-protein-biotech-site/papers/2612-31148/index.md) — score 0.307
-- [Thaw: A Continuous-Time World for Cooperative AI Research](/research-forge-protein-biotech-site/papers/2612-31169/index.md) — score 0.374
+- [Thaw: A Continuous-Time World for Cooperative AI Research](/research-forge-protein-biotech-site/papers/2612-31169/index.md) — score 0.371
 - [Spherical Möbius-Poisson Density Networks: Native Probability-Density Representations, Hyperbolic Group Evolution, and Multi-Sphere Factorization](/research-forge-protein-biotech-site/papers/2612-35132/index.md) — score 0.323
-- [Portable In-Context Sets for Tabular Foundation Models via Derivative-Free Evolutionary Prototype Generation](/research-forge-protein-biotech-site/papers/2612-35368/index.md) — score 0.374
+- [Portable In-Context Sets for Tabular Foundation Models via Derivative-Free Evolutionary Prototype Generation](/research-forge-protein-biotech-site/papers/2612-35368/index.md) — score 0.370
 - [Ordinal Axes in the Geometry of Ordered Categorical Knowledge in LLMs](/research-forge-protein-biotech-site/papers/2612-35440/index.md) — score 0.293
 - [What Transformer FFNs Never See: Theory, Diagnosis, and Lightweight Remediation](/research-forge-protein-biotech-site/papers/2612-37213/index.md) — score 0.330
-- [AlphaSurf: On-the-Fly Surface Computations for Protein Representation Learning](/research-forge-protein-biotech-site/papers/2612-37254/index.md) — score 0.403
-- [Which Weights Should Change, and by How Much? Machine Unlearning with Language Agents](/research-forge-protein-biotech-site/papers/2612-37502/index.md) — score 0.359
-- [Wasserstein-Barycenter Parts for Robust Visual Retrieval](/research-forge-protein-biotech-site/papers/2612-37547/index.md) — score 0.388
-- [OTLA: Weighted Layer Alignment via Optimal Transport for Model Transfer Across Depths](/research-forge-protein-biotech-site/papers/2612-37670/index.md) — score 0.378
+- [AlphaSurf: On-the-Fly Surface Computations for Protein Representation Learning](/research-forge-protein-biotech-site/papers/2612-37254/index.md) — score 0.400
+- [Which Weights Should Change, and by How Much? Machine Unlearning with Language Agents](/research-forge-protein-biotech-site/papers/2612-37502/index.md) — score 0.355
+- [Wasserstein-Barycenter Parts for Robust Visual Retrieval](/research-forge-protein-biotech-site/papers/2612-37547/index.md) — score 0.384
+- [OTLA: Weighted Layer Alignment via Optimal Transport for Model Transfer Across Depths](/research-forge-protein-biotech-site/papers/2612-37670/index.md) — score 0.374
+- [M2E: Lightweight Motion-to-Emotion Inference for Edge-Oriented Micro-Expression Recognition](/research-forge-protein-biotech-site/papers/2612-39371/index.md) — score 0.388
+- [What Does Domain Knowledge Add to a Small Protein Language Model?](/research-forge-protein-biotech-site/papers/2612-39698/index.md) — score 0.424
+- [Compact Spatiotemporal Representations via Summary Tokens for Human Intracranial Recordings](/research-forge-protein-biotech-site/papers/2612-39699/index.md) — score 0.372
+- [ResearchTree: Measuring the Research Horizon of Language Models](/research-forge-protein-biotech-site/papers/2612-39702/index.md) — score 0.385
+- [DESA: Delivered-Energy Spectral Allocation for Merging Reinforced Experts](/research-forge-protein-biotech-site/papers/2612-39741/index.md) — score 0.374

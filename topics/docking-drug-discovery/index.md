@@ -10,11 +10,11 @@ Molecular docking, virtual screening, ADMET, ligand properties.
 - [Iterative Structure-Guided Design of Small Molecules That Disrupt a Pathogenic RNA-Protein Interaction](/research-forge-protein-biotech-site/papers/10-64898-2026-12-17-774848/index.md) — score 0.300
 - [When Molecular Handedness Rewrites Enzyme Selectivity](/research-forge-protein-biotech-site/papers/10-64898-2026-12-17-774941/index.md) — score 0.289
 - [Easy Scaling with Batched Transformers](/research-forge-protein-biotech-site/papers/2612-31170/index.md) — score 0.273
-- [Same Explanations, Opposite Effects: How Data Construction Shapes WebPRM Judgment](/research-forge-protein-biotech-site/papers/2612-31173/index.md) — score 0.377
+- [Same Explanations, Opposite Effects: How Data Construction Shapes WebPRM Judgment](/research-forge-protein-biotech-site/papers/2612-31173/index.md) — score 0.374
 - [Learned wait predictions at battery swap stations: online updating helps riders while nightly retraining harms them](/research-forge-protein-biotech-site/papers/2612-31238/index.md) — score 0.284
 - [FireWatch: Dense Spatiotemporal Survival Prediction of Wildfires](/research-forge-protein-biotech-site/papers/2612-31316/index.md) — score 0.276
-- [One Bond Away: In Silico Training Spectra Turn De Novo Structure Elucidation Into Analog Recall](/research-forge-protein-biotech-site/papers/2612-31335/index.md) — score 0.363
+- [One Bond Away: In Silico Training Spectra Turn De Novo Structure Elucidation Into Analog Recall](/research-forge-protein-biotech-site/papers/2612-31335/index.md) — score 0.360
 - [$χ_0$: Empirical Laws Guide Atomistic Modeling at Scale](/research-forge-protein-biotech-site/papers/2612-35451/index.md) — score 0.305
-- [StrideKV: Accelerating Batched Long-Context Decoding via Periodic Reuse of Retrieved KV Cache](/research-forge-protein-biotech-site/papers/2612-35527/index.md) — score 0.389
+- [StrideKV: Accelerating Batched Long-Context Decoding via Periodic Reuse of Retrieved KV Cache](/research-forge-protein-biotech-site/papers/2612-35527/index.md) — score 0.386
 - [When Does Blocking a Copy Repair Code in Masked Diffusion Language Models?](/research-forge-protein-biotech-site/papers/2612-37294/index.md) — score 0.327
-- [Evidence Grounding Without the Global Caution Shortcut](/research-forge-protein-biotech-site/papers/2612-37616/index.md) — score 0.429
+- [Evidence Grounding Without the Global Caution Shortcut](/research-forge-protein-biotech-site/papers/2612-37616/index.md) — score 0.425

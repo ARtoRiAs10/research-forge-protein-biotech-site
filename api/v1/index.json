@@ -2,14 +2,14 @@
   "name": "Research Forge — Protein & Biotech",
   "domain": "protein-biotech",
   "description": "Protein science and biotechnology: structure prediction, protein language models, protein design, docking and drug discovery, genomics, molecular dynamics, synthetic biology, single-cell analysis and lab automation.",
-  "updated": "2026-12-24",
-  "build": "2026-12-24T14:40:51.970305+00:00",
+  "updated": "2026-12-25",
+  "build": "2026-12-25T14:34:21.441326+00:00",
   "counts": {
-    "papers": 330,
+    "papers": 420,
     "topics": 9,
-    "prototypes": 10,
+    "prototypes": 11,
     "issues": 1,
-    "repos": 47
+    "repos": 61
   },
   "endpoints": {
     "papers": "/research-forge-protein-biotech-site/api/v1/papers.json",

@@ -4,7 +4,7 @@
 - Authors: Feifei Qian, Tingnan Zhang, Chen Li, Pierangelo Masarati, Aaron M. Hoover, Paul Birkmeyer, Andrew Pullin, Ronald S. Fearing, Daniel I. Goldman
 - Published: 2026-12-18 · Venue: Proceedings of Robotics: Science and Systems (2012), VIII
 - Citations: 7 (0 influential)
-- Rank: #9 · Score: 0.4051
+- Rank: #12 · Score: 0.4016
 - Topics: Molecular Dynamics
 
 ## Abstract

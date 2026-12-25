@@ -4,7 +4,7 @@
 - Authors: Hongbo Zhao, Fanhu Zeng, Mingkun Yang, Fei Zhu, Zhibo Yang, Shuai Bai, Gaofeng Meng, Zhaoxiang Zhang
 - Published: 2026-12-23 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #37 · Score: 0.3742
+- Rank: #50 · Score: 0.3705
 - Topics: Protein Language Models
 
 ## Abstract

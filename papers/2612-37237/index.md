@@ -4,7 +4,7 @@
 - Authors: Kristofher Sergio Muñoz Rojas, Sergio Francisco Aguilera Marinovic, Enrique Antonio Lorca Ponce
 - Published: 2026-12-22 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #19 · Score: 0.3862
+- Rank: #24 · Score: 0.3825
 - Topics: Lab Automation, Structure Prediction
 
 ## Abstract

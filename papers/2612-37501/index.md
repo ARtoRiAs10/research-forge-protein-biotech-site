@@ -4,7 +4,7 @@
 - Authors: Weibin Chen, Taos Transue, Bohan Chen, Hong Zhang, Bao Wang, So Takao
 - Published: 2026-12-22 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #18 · Score: 0.3875
+- Rank: #23 · Score: 0.3838
 - Topics: Structure Prediction
 
 ## Abstract

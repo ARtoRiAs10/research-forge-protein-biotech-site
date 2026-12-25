@@ -7,15 +7,15 @@ Robotic labs, high-throughput screening, protocols.
 - [Iterative Structure-Guided Design of Small Molecules That Disrupt a Pathogenic RNA-Protein Interaction](/research-forge-protein-biotech-site/papers/10-64898-2026-12-17-774848/index.md) — score 0.300
 - [Beyond per-plate QC: tracking assay stability and cell line health across longitudinal screening campaigns with CORAL](/research-forge-protein-biotech-site/papers/10-64898-2026-12-17-774969/index.md) — score 0.282
 - [A Competitive Mean Absolute Error Does Not Demonstrate Localization: Control Protocol and Benchmarks for Sensor-Agnostic Underwater Acoustic Localization With Prior-Data Fitted Networks](/research-forge-protein-biotech-site/papers/2612-31029/index.md) — score 0.280
-- [Syxplain: A language-model agent system for interpretable equation discovery with symbolic regression](/research-forge-protein-biotech-site/papers/2612-31030/index.md) — score 0.386
+- [Syxplain: A language-model agent system for interpretable equation discovery with symbolic regression](/research-forge-protein-biotech-site/papers/2612-31030/index.md) — score 0.382
 - [Beyond DeepLOB: Novel Deep Learning Architectures for Mid-Price Prediction of Limit Order Book](/research-forge-protein-biotech-site/papers/2612-31148/index.md) — score 0.307
-- [Paper2ALE: Synthesizing Verifiable Long-Horizon Agents' Last Exam-Style Tasks from Research Papers](/research-forge-protein-biotech-site/papers/2612-31191/index.md) — score 0.378
+- [Paper2ALE: Synthesizing Verifiable Long-Horizon Agents' Last Exam-Style Tasks from Research Papers](/research-forge-protein-biotech-site/papers/2612-31191/index.md) — score 0.374
 - [FennecLens: Open Estimation of Age, Sex, Height and Weight from CT](/research-forge-protein-biotech-site/papers/2612-31303/index.md) — score 0.325
 - [Mixture of Components (MoC): Composable Models and Efficient Serving for Long-Horizon Physical AI Inference](/research-forge-protein-biotech-site/papers/2612-35034/index.md) — score 0.294
 - [Three design choices that can undermine treatment-response GWAS](/research-forge-protein-biotech-site/papers/2612-35057/index.md) — score 0.316
 - [Instance Reweighting for Adversarial Training Helps Only Against the Training Attack](/research-forge-protein-biotech-site/papers/2612-35310/index.md) — score 0.352
-- [KV Thickets: Task Experts from Random Prefix-Cache Perturbations](/research-forge-protein-biotech-site/papers/2612-37173/index.md) — score 0.381
-- [Exploring Simple Emergent Intelligence through Organic Learning](/research-forge-protein-biotech-site/papers/2612-37237/index.md) — score 0.386
+- [KV Thickets: Task Experts from Random Prefix-Cache Perturbations](/research-forge-protein-biotech-site/papers/2612-37173/index.md) — score 0.377
+- [Exploring Simple Emergent Intelligence through Organic Learning](/research-forge-protein-biotech-site/papers/2612-37237/index.md) — score 0.382
 - [Correlation structures in English through the lens of large language models](/research-forge-protein-biotech-site/papers/2612-37392/index.md) — score 0.323
 - [Basil 1B: Building a Reasoning Diffusion Language Model with Resource-Efficient Training](/research-forge-protein-biotech-site/papers/2612-37545/index.md) — score 0.327
-- [M2E: Lightweight Motion-to-Emotion Inference for Edge-Oriented Micro-Expression Recognition](/research-forge-protein-biotech-site/papers/2612-39371/index.md) — score 0.388
+- [M2E: Lightweight Motion-to-Emotion Inference for Edge-Oriented Micro-Expression Recognition](/research-forge-protein-biotech-site/papers/2612-39371/index.md) — score 0.384

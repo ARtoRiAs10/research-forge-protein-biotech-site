@@ -17,12 +17,14 @@ PLMs, sequence embeddings, mutation effect prediction.
 - [Portable In-Context Sets for Tabular Foundation Models via Derivative-Free Evolutionary Prototype Generation](/research-forge-protein-biotech-site/papers/2612-35368/index.md) — score 0.370
 - [Ordinal Axes in the Geometry of Ordered Categorical Knowledge in LLMs](/research-forge-protein-biotech-site/papers/2612-35440/index.md) — score 0.293
 - [What Transformer FFNs Never See: Theory, Diagnosis, and Lightweight Remediation](/research-forge-protein-biotech-site/papers/2612-37213/index.md) — score 0.330
-- [AlphaSurf: On-the-Fly Surface Computations for Protein Representation Learning](/research-forge-protein-biotech-site/papers/2612-37254/index.md) — score 0.400
+- [AlphaSurf: On-the-Fly Surface Computations for Protein Representation Learning](/research-forge-protein-biotech-site/papers/2612-37254/index.md) — score 0.396
 - [Which Weights Should Change, and by How Much? Machine Unlearning with Language Agents](/research-forge-protein-biotech-site/papers/2612-37502/index.md) — score 0.355
-- [Wasserstein-Barycenter Parts for Robust Visual Retrieval](/research-forge-protein-biotech-site/papers/2612-37547/index.md) — score 0.384
+- [Wasserstein-Barycenter Parts for Robust Visual Retrieval](/research-forge-protein-biotech-site/papers/2612-37547/index.md) — score 0.380
 - [OTLA: Weighted Layer Alignment via Optimal Transport for Model Transfer Across Depths](/research-forge-protein-biotech-site/papers/2612-37670/index.md) — score 0.374
-- [M2E: Lightweight Motion-to-Emotion Inference for Edge-Oriented Micro-Expression Recognition](/research-forge-protein-biotech-site/papers/2612-39371/index.md) — score 0.388
-- [What Does Domain Knowledge Add to a Small Protein Language Model?](/research-forge-protein-biotech-site/papers/2612-39698/index.md) — score 0.424
+- [M2E: Lightweight Motion-to-Emotion Inference for Edge-Oriented Micro-Expression Recognition](/research-forge-protein-biotech-site/papers/2612-39371/index.md) — score 0.384
+- [What Does Domain Knowledge Add to a Small Protein Language Model?](/research-forge-protein-biotech-site/papers/2612-39698/index.md) — score 0.420
 - [Compact Spatiotemporal Representations via Summary Tokens for Human Intracranial Recordings](/research-forge-protein-biotech-site/papers/2612-39699/index.md) — score 0.372
-- [ResearchTree: Measuring the Research Horizon of Language Models](/research-forge-protein-biotech-site/papers/2612-39702/index.md) — score 0.385
-- [DESA: Delivered-Energy Spectral Allocation for Merging Reinforced Experts](/research-forge-protein-biotech-site/papers/2612-39741/index.md) — score 0.374
+- [ResearchTree: Measuring the Research Horizon of Language Models](/research-forge-protein-biotech-site/papers/2612-39702/index.md) — score 0.382
+- [DESA: Delivered-Energy Spectral Allocation for Merging Reinforced Experts](/research-forge-protein-biotech-site/papers/2612-39741/index.md) — score 0.370
+- [How Many Bits Does Intelligence Need? A Three-Term First-Principles Law Connecting Bit-Plane Arithmetic, Fisher Water-Filling, and Decision Flips](/research-forge-protein-biotech-site/papers/2612-40897/index.md) — score 0.413
+- [How Transformers Learn the Semantic Structure of Language: Compositionality and Invariants of Internal Representations](/research-forge-protein-biotech-site/papers/2612-41131/index.md) — score 0.388

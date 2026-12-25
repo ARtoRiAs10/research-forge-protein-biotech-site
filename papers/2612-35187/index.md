@@ -4,7 +4,7 @@
 - Authors: John T. Halloran
 - Published: 2026-12-21 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #7 · Score: 0.4205
+- Rank: #9 · Score: 0.4169
 - Topics: Molecular Dynamics
 
 ## Abstract

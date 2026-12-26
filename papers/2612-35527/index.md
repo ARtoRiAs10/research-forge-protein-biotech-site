@@ -4,7 +4,7 @@
 - Authors: Bin Xiao, Yuanhao Guo, Li Yuan, Yonghong Tian, Weihao Yu
 - Published: 2026-12-21 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #26 · Score: 0.3820
+- Rank: #26 · Score: 0.3784
 - Topics: Docking & Drug Discovery
 
 ## Abstract

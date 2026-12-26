@@ -4,7 +4,7 @@
     {
       "week": "2026-W52",
       "title": "Weekly Letter — 2026-W52",
-      "date": "2026-12-25",
+      "date": "2026-12-26",
       "paper_ids": [
         "2612.31348",
         "2612.41143",
@@ -29,8 +29,8 @@
         "2612.39637",
         "2612.39371",
         "2612.37501",
-        "2612.37237",
         "2612.31030",
+        "2612.37237",
         "2612.35527",
         "2612.39702",
         "2612.37417",
@@ -50,19 +50,19 @@
         "2612.41309",
         "2612.35149",
         "2612.41057",
-        "2612.39725",
         "2612.31191",
+        "2612.39725",
         "2612.39455",
         "2612.37744",
         "2612.40985",
-        "2612.39741"
+        "2612.31173"
       ],
       "top_picks": [
         {
           "paper_id": "2612.31348",
           "rank": 1,
           "title": "Modeling Unseen Data with Structural Curvature Decomposition Generates Accurate Predictions of Gene Expression in Diverse Contexts",
-          "score": 0.474698,
+          "score": 0.471267,
           "topics": [
             "single-cell-analysis",
             "genomics"
@@ -73,7 +73,7 @@
           "paper_id": "2612.41143",
           "rank": 2,
           "title": "Good Readers Can Be Poor Writers: KV Cache Reuse in Looped Language Models",
-          "score": 0.437623,
+          "score": 0.43386,
           "topics": [
             "single-cell-analysis"
           ],
@@ -83,7 +83,7 @@
           "paper_id": "2612.41268",
           "rank": 3,
           "title": "Beyond Full Rank: Jacobian Volume Inversion in Gaussianized JEPAs",
-          "score": 0.433033,
+          "score": 0.42927,
           "topics": [
             "structure-prediction"
           ],
@@ -109,10 +109,10 @@
         },
         {
           "topic": "protein-language-models",
-          "count": 8
+          "count": 7
         }
       ],
-      "text": "Weekly Letter 2026-W52: 50 papers ranked. Top picks: #1 Modeling Unseen Data with Structural Curvature Decomposition Generates Accurate Predictions of Gene Expression in Diverse Contexts; #2 Good Readers Can Be Poor Writers: KV Cache Reuse in Looped Language Models; #3 Beyond Full Rank: Jacobian Volume Inversion in Gaussianized JEPAs. Active topics: genomics (18), molecular-dynamics (12), single-cell-analysis (9), structure-prediction (9), protein-language-models (8).",
+      "text": "Weekly Letter 2026-W52: 50 papers ranked. Top picks: #1 Modeling Unseen Data with Structural Curvature Decomposition Generates Accurate Predictions of Gene Expression in Diverse Contexts; #2 Good Readers Can Be Poor Writers: KV Cache Reuse in Looped Language Models; #3 Beyond Full Rank: Jacobian Volume Inversion in Gaussianized JEPAs. Active topics: genomics (18), molecular-dynamics (12), single-cell-analysis (9), structure-prediction (9), protein-language-models (7).",
       "issue_number": 1
     }
   ]

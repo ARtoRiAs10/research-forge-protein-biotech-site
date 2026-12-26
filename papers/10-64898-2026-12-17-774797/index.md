@@ -4,7 +4,7 @@
 - Authors: Lemonidis, V., Op de Beeck, K., Vandamme, T., Vermeesch, J. R., Van Camp, G., Ibrahim, J.
 - Published: 2026-12-18 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #10 · Score: 0.4146
+- Rank: #10 · Score: 0.4112
 - Topics: Genomics, Molecular Dynamics
 
 ## Abstract

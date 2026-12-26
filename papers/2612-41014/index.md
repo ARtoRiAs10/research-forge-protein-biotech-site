@@ -4,7 +4,7 @@
 - Authors: Xiaoyu Li, Penghao Jiang, Bokang Zeng, Zheng Gao, Zhicheng Bao, Jiaojiao Jiang
 - Published: 2026-12-24 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #29 · Score: 0.3810
+- Rank: #29 · Score: 0.3772
 - Topics: Structure Prediction
 
 ## Abstract

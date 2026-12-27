@@ -2,15 +2,15 @@
 
 > Protein science and biotechnology: structure prediction, protein language models, protein design, docking and drug discovery, genomics, molecular dynamics, synthetic biology, single-cell analysis and lab automation.
 
-Week: 2026-W52 · Papers: 449 · Prototypes: 11 · Topics: 9
+Week: 2026-W52 · Papers: 479 · Prototypes: 11 · Topics: 9
 
 ## Top picks
 
-- [1. Modeling Unseen Data with Structural Curvature Decomposition Generates Accurate Predictions of Gene Expression in Diverse Contexts](/research-forge-protein-biotech-site/papers/2612-31348/index.md) — score 0.471
-- [2. Good Readers Can Be Poor Writers: KV Cache Reuse in Looped Language Models](/research-forge-protein-biotech-site/papers/2612-41143/index.md) — score 0.434
-- [3. Beyond Full Rank: Jacobian Volume Inversion in Gaussianized JEPAs](/research-forge-protein-biotech-site/papers/2612-41268/index.md) — score 0.429
-- [4. AttuneKV: Receiver-Aware KV-Cache Handoff for Efficient Multi-Agent Inference](/research-forge-protein-biotech-site/papers/2612-37607/index.md) — score 0.427
-- [5. When the Model Holds the Scalpel: Breaking and Locking LLM Alignment in Weight Space](/research-forge-protein-biotech-site/papers/2612-35476/index.md) — score 0.419
+- [1. Modeling Unseen Data with Structural Curvature Decomposition Generates Accurate Predictions of Gene Expression in Diverse Contexts](/research-forge-protein-biotech-site/papers/2612-31348/index.md) — score 0.468
+- [2. Good Readers Can Be Poor Writers: KV Cache Reuse in Looped Language Models](/research-forge-protein-biotech-site/papers/2612-41143/index.md) — score 0.430
+- [3. Beyond Full Rank: Jacobian Volume Inversion in Gaussianized JEPAs](/research-forge-protein-biotech-site/papers/2612-41268/index.md) — score 0.426
+- [4. AttuneKV: Receiver-Aware KV-Cache Handoff for Efficient Multi-Agent Inference](/research-forge-protein-biotech-site/papers/2612-37607/index.md) — score 0.423
+- [5. When the Model Holds the Scalpel: Breaking and Locking LLM Alignment in Weight Space](/research-forge-protein-biotech-site/papers/2612-35476/index.md) — score 0.415
 
 ## Pages
 

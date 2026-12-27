@@ -4,7 +4,7 @@
 - Authors: Julián Luengo
 - Published: 2026-12-24 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #36 · Score: 0.3750
+- Rank: #36 · Score: 0.3713
 - Topics: Molecular Dynamics
 
 ## Abstract

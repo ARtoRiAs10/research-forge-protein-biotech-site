@@ -4,7 +4,7 @@
 - Authors: Hennadii Kutomanov
 - Published: 2026-12-24 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #19 · Score: 0.3841
+- Rank: #19 · Score: 0.3804
 - Topics: Genomics, Protein Language Models
 
 ## Abstract

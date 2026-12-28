@@ -4,7 +4,7 @@
 - Authors: Yannick Limmer
 - Published: 2026-12-24 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #39 · Score: 0.3695
+- Rank: #40 · Score: 0.3659
 - Topics: Molecular Dynamics
 
 ## Abstract

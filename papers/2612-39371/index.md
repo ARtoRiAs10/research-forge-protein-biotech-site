@@ -4,7 +4,7 @@
 - Authors: Jing He, Minghui Zhang, Tingting Li, Ruiyao Lu, Junyi Lin, Shaowen Yao, Renyang Liu
 - Published: 2026-12-23 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #22 · Score: 0.3768
+- Rank: #23 · Score: 0.3732
 - Topics: Lab Automation, Protein Language Models
 
 ## Abstract

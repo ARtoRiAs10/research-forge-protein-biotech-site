@@ -4,7 +4,7 @@
 - Authors: Bastien Duboeuf, Abhiram Kidambi, Axel Kleinschmidt
 - Published: 2026-12-23 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #20 · Score: 0.3789
+- Rank: #21 · Score: 0.3753
 - Topics: Molecular Dynamics
 
 ## Abstract

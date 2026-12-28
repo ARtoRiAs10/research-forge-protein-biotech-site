@@ -4,7 +4,7 @@
 - Authors: Ruihua Luo, Yuan Guo, Jiaxuan Li, Yilong Chen, Jiani Wu, Jie Xu
 - Published: 2026-12-18 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #44 · Score: 0.3675
+- Rank: #45 · Score: 0.3641
 - Topics: Lab Automation
 
 ## Abstract

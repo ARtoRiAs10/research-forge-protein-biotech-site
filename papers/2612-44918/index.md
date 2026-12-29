@@ -1,0 +1,16 @@
+# VALUE-DFL: Communication-Limited Decentralized Learning for Concrete Crack Detection in Computational Social Systems
+
+- Paper: [2612.44918](https://arxiv.org/abs/2612.44918v1)
+- Authors: Mengkai Zhu, Mengli Wei, Yufei Huang, Zhangli Hu, Zhiqiang Ge, Wenwu Yu, Duxin Chen, Jiaping Liu
+- Published: 2026-12-28 · Venue: unknown
+- Citations: 0 (0 influential)
+- Rank: #0 · Score: 0.0000
+- Topics: none
+
+## Abstract
+
+Collaborative assessment of material deterioration in civil infrastructure is an important application of computational social systems. Inspection teams draw on evidence from multiple sites to decide which concrete surfaces warrant closer examination. Each site must screen images before current labels arrive, even as inspection conditions evolve. When sites exchange models infrequently, a small gradient at the network mean during training can mask a large gradient at the model used for screening. This paper formulates concrete crack detection as a decentralized online optimization problem with noisy function-value feedback. To address this problem, we develop VALUE-DFL, in which each site updates a table of component estimates using one-point queries and holds the graph correction fixed between peer exchanges. A Lyapunov analysis separates disagreement at deployment from the subsequent displacement of the network mean. The resulting communication schedule preserves the stationarity rate at deployment achieved by exchanging models after every local update. For $T$ local updates per site and a known upper bound $V=o(T)$ on cumulative objective variation, $O(T^{2/3}(1+V)^{1/3})$ communication rounds suffice to bound the average squared norm of the current global gradient at deployment by $O(((1+V)/T)^{1/3})$. Experiments on three real-world concrete image datasets demonstrate the effectiveness of VALUE-DFL for crack detection.
+
+## Summary (pipeline, original wording)
+
+_No summary generated._

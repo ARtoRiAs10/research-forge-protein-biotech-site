@@ -2,15 +2,15 @@
 
 > Protein science and biotechnology: structure prediction, protein language models, protein design, docking and drug discovery, genomics, molecular dynamics, synthetic biology, single-cell analysis and lab automation.
 
-Week: 2026-W53 · Papers: 507 · Prototypes: 11 · Topics: 9
+Week: 2026-W53 · Papers: 597 · Prototypes: 13 · Topics: 9
 
 ## Top picks
 
-- [1. Modeling Unseen Data with Structural Curvature Decomposition Generates Accurate Predictions of Gene Expression in Diverse Contexts](/research-forge-protein-biotech-site/papers/2612-31348/index.md) — score 0.465
-- [2. Good Readers Can Be Poor Writers: KV Cache Reuse in Looped Language Models](/research-forge-protein-biotech-site/papers/2612-41143/index.md) — score 0.427
-- [3. Beyond Full Rank: Jacobian Volume Inversion in Gaussianized JEPAs](/research-forge-protein-biotech-site/papers/2612-41268/index.md) — score 0.422
-- [4. AttuneKV: Receiver-Aware KV-Cache Handoff for Efficient Multi-Agent Inference](/research-forge-protein-biotech-site/papers/2612-37607/index.md) — score 0.420
-- [5. When the Model Holds the Scalpel: Breaking and Locking LLM Alignment in Weight Space](/research-forge-protein-biotech-site/papers/2612-35476/index.md) — score 0.412
+- [1. Modeling Unseen Data with Structural Curvature Decomposition Generates Accurate Predictions of Gene Expression in Diverse Contexts](/research-forge-protein-biotech-site/papers/2612-31348/index.md) — score 0.461
+- [2. Fuzzy Prototype Network for Unsupervised Discovery of Compact Prototypes for Minimal-Supervision Classification](/research-forge-protein-biotech-site/papers/2612-45161/index.md) — score 0.441
+- [3. Neuro-Fuzzy Kolmogorov's Network: Relation to Kolmogorov-Arnold Networks and Open-Source Code](/research-forge-protein-biotech-site/papers/2612-45126/index.md) — score 0.439
+- [4. RL Can Be Unscrambled: LLM Checkpoints Show What Was Really Rewarded](/research-forge-protein-biotech-site/papers/2612-45376/index.md) — score 0.436
+- [5. Efficient Agnostic Learning of DNFs with Queries](/research-forge-protein-biotech-site/papers/2612-45248/index.md) — score 0.426
 
 ## Pages
 

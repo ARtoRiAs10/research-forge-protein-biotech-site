@@ -4,7 +4,7 @@
 - Authors: Patrik P. Süli, Gergő Szabó, György Eigner, Nándor Fodor, Roland Hollós
 - Published: 2026-12-18 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #25 · Score: 0.3723
+- Rank: #37 · Score: 0.3690
 - Topics: Lab Automation
 
 ## Abstract

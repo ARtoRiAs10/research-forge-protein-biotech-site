@@ -4,7 +4,7 @@
 - Authors: Johannes Hertrich, Erich Kobler, Lisa Krimbacher, Sebastian Neumayer
 - Published: 2026-12-23 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #28 · Score: 0.3757
+- Rank: #38 · Score: 0.3722
 - Topics: Molecular Dynamics
 
 ## Abstract

@@ -4,7 +4,7 @@
     {
       "week": "2026-W53",
       "title": "Weekly Letter — 2026-W53",
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "paper_ids": [
         "2612.31348",
         "2612.45161",
@@ -22,47 +22,47 @@
         "2612.39698",
         "2612.35187",
         "10-64898-2026-12-17-774797",
+        "2612.46862",
         "2612.40897",
+        "2612.46933",
         "2612.45097",
+        "2612.47176",
+        "2612.47170",
+        "2612.47028",
         "2612.31180",
+        "2612.47027",
+        "2612.47039",
         "2612.45236",
         "2612.45002",
+        "2612.47173",
         "2612.35195",
+        "2612.47047",
         "2612.37254",
         "10-64898-2026-12-20-775544",
         "2612.45328",
         "10-64898-2026-12-15-773945",
+        "10-64898-2026-05-13-725009",
         "2612.40842",
         "2612.39524",
         "10-64898-2026-01-29-702677",
         "2612.37146",
         "2612.41131",
         "2612.39526",
-        "2612.45098",
         "2612.39637",
+        "2612.45098",
         "2612.39371",
         "2612.37501",
         "2612.31030",
         "2612.37237",
         "2612.35527",
-        "2612.39702",
-        "2612.37417",
-        "2612.39707",
-        "2612.41014",
-        "2612.37547",
-        "2612.37570",
-        "2612.35475",
-        "2612.41432",
-        "2612.40961",
-        "2612.40854",
-        "2612.39367"
+        "2612.39702"
       ],
       "top_picks": [
         {
           "paper_id": "2612.31348",
           "rank": 1,
           "title": "Modeling Unseen Data with Structural Curvature Decomposition Generates Accurate Predictions of Gene Expression in Diverse Contexts",
-          "score": 0.461287,
+          "score": 0.458061,
           "topics": [
             "single-cell-analysis",
             "genomics"
@@ -73,7 +73,7 @@
           "paper_id": "2612.45161",
           "rank": 2,
           "title": "Fuzzy Prototype Network for Unsupervised Discovery of Compact Prototypes for Minimal-Supervision Classification",
-          "score": 0.441435,
+          "score": 0.437672,
           "topics": [
             "single-cell-analysis"
           ],
@@ -83,7 +83,7 @@
           "paper_id": "2612.45126",
           "rank": 3,
           "title": "Neuro-Fuzzy Kolmogorov's Network: Relation to Kolmogorov-Arnold Networks and Open-Source Code",
-          "score": 0.439278,
+          "score": 0.435515,
           "topics": [
             "genomics"
           ],
@@ -93,26 +93,26 @@
       "rising_topics": [
         {
           "topic": "genomics",
-          "count": 20
+          "count": 19
         },
         {
           "topic": "molecular-dynamics",
-          "count": 14
+          "count": 11
         },
         {
-          "topic": "single-cell-analysis",
+          "topic": "protein-language-models",
           "count": 9
+        },
+        {
+          "topic": "lab-automation",
+          "count": 8
         },
         {
           "topic": "structure-prediction",
           "count": 8
-        },
-        {
-          "topic": "protein-language-models",
-          "count": 8
         }
       ],
-      "text": "Weekly Letter 2026-W53: 50 papers ranked. Top picks: #1 Modeling Unseen Data with Structural Curvature Decomposition Generates Accurate Predictions of Gene Expression in Diverse Contexts; #2 Fuzzy Prototype Network for Unsupervised Discovery of Compact Prototypes for Minimal-Supervision Classification; #3 Neuro-Fuzzy Kolmogorov's Network: Relation to Kolmogorov-Arnold Networks and Open-Source Code. Active topics: genomics (20), molecular-dynamics (14), single-cell-analysis (9), structure-prediction (8), protein-language-models (8).",
+      "text": "Weekly Letter 2026-W53: 50 papers ranked. Top picks: #1 Modeling Unseen Data with Structural Curvature Decomposition Generates Accurate Predictions of Gene Expression in Diverse Contexts; #2 Fuzzy Prototype Network for Unsupervised Discovery of Compact Prototypes for Minimal-Supervision Classification; #3 Neuro-Fuzzy Kolmogorov's Network: Relation to Kolmogorov-Arnold Networks and Open-Source Code. Active topics: genomics (19), molecular-dynamics (11), protein-language-models (9), lab-automation (8), structure-prediction (8).",
       "issue_number": 1
     },
     {

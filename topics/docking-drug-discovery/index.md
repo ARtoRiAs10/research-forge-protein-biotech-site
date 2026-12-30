@@ -15,6 +15,8 @@ Molecular docking, virtual screening, ADMET, ligand properties.
 - [FireWatch: Dense Spatiotemporal Survival Prediction of Wildfires](/research-forge-protein-biotech-site/papers/2612-31316/index.md) — score 0.276
 - [One Bond Away: In Silico Training Spectra Turn De Novo Structure Elucidation Into Analog Recall](/research-forge-protein-biotech-site/papers/2612-31335/index.md) — score 0.360
 - [$χ_0$: Empirical Laws Guide Atomistic Modeling at Scale](/research-forge-protein-biotech-site/papers/2612-35451/index.md) — score 0.305
-- [StrideKV: Accelerating Batched Long-Context Decoding via Periodic Reuse of Retrieved KV Cache](/research-forge-protein-biotech-site/papers/2612-35527/index.md) — score 0.368
+- [StrideKV: Accelerating Batched Long-Context Decoding via Periodic Reuse of Retrieved KV Cache](/research-forge-protein-biotech-site/papers/2612-35527/index.md) — score 0.365
 - [When Does Blocking a Copy Repair Code in Masked Diffusion Language Models?](/research-forge-protein-biotech-site/papers/2612-37294/index.md) — score 0.327
-- [Evidence Grounding Without the Global Caution Shortcut](/research-forge-protein-biotech-site/papers/2612-37616/index.md) — score 0.407
+- [Evidence Grounding Without the Global Caution Shortcut](/research-forge-protein-biotech-site/papers/2612-37616/index.md) — score 0.403
+- [Clew: Using Predicted Flag Effects to Reduce Code Size](/research-forge-protein-biotech-site/papers/2612-47047/index.md) — score 0.378
+- [Toner: Improving Muon and AdamW with Input Geometry](/research-forge-protein-biotech-site/papers/2612-47176/index.md) — score 0.389

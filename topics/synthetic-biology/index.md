@@ -8,3 +8,4 @@ Gene circuits, metabolic engineering, cell-free systems.
 - [Ion-specific interfacial organisation and conformational dynamics of fibrinogen: insights from full-length atomistic modelling and experiments](/research-forge-protein-biotech-site/papers/10-64898-2026-12-17-774773/index.md) — score 0.292
 - [When Molecular Handedness Rewrites Enzyme Selectivity](/research-forge-protein-biotech-site/papers/10-64898-2026-12-17-774941/index.md) — score 0.289
 - [Beyond DeepLOB: Novel Deep Learning Architectures for Mid-Price Prediction of Limit Order Book](/research-forge-protein-biotech-site/papers/2612-31148/index.md) — score 0.307
+- [Causality-Inspired Learning for Synthetic Lethality Prediction in Human Cancers via Functional Perturbation Responses](/research-forge-protein-biotech-site/papers/2612-49010/index.md) — score 0.372

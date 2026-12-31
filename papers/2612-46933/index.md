@@ -4,7 +4,7 @@
 - Authors: Mohan Liu
 - Published: 2026-12-29 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #19 · Score: 0.3904
+- Rank: #28 · Score: 0.3866
 - Topics: Genomics, Lab Automation
 
 ## Abstract

@@ -4,65 +4,65 @@
     {
       "week": "2026-W53",
       "title": "Weekly Letter — 2026-W53",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "paper_ids": [
         "2612.31348",
+        "2612.49125",
         "2612.45161",
         "2612.45126",
+        "2612.48890",
         "2612.45376",
+        "2612.48763",
         "2612.45248",
         "2612.45238",
         "2612.41143",
         "2612.41268",
         "2612.37607",
+        "2612.48764",
+        "2612.49109",
         "2612.45085",
         "2612.35476",
         "2612.37616",
+        "2612.48653",
         "2612.35161",
         "2612.39698",
         "2612.35187",
         "10-64898-2026-12-17-774797",
         "2612.46862",
+        "2612.49145",
         "2612.40897",
+        "2612.48915",
+        "2612.48995",
         "2612.46933",
         "2612.45097",
         "2612.47176",
         "2612.47170",
+        "2612.48856",
         "2612.47028",
         "2612.31180",
         "2612.47027",
         "2612.47039",
         "2612.45236",
         "2612.45002",
-        "2612.47173",
         "2612.35195",
-        "2612.47047",
+        "2612.47173",
         "2612.37254",
+        "2612.47047",
         "10-64898-2026-12-20-775544",
         "2612.45328",
+        "2612.49010",
         "10-64898-2026-12-15-773945",
         "10-64898-2026-05-13-725009",
         "2612.40842",
         "2612.39524",
-        "10-64898-2026-01-29-702677",
-        "2612.37146",
-        "2612.41131",
-        "2612.39526",
-        "2612.39637",
-        "2612.45098",
-        "2612.39371",
-        "2612.37501",
-        "2612.31030",
-        "2612.37237",
-        "2612.35527",
-        "2612.39702"
+        "2612.37146"
       ],
       "top_picks": [
         {
           "paper_id": "2612.31348",
           "rank": 1,
           "title": "Modeling Unseen Data with Structural Curvature Decomposition Generates Accurate Predictions of Gene Expression in Diverse Contexts",
-          "score": 0.458061,
+          "score": 0.454885,
           "topics": [
             "single-cell-analysis",
             "genomics"
@@ -70,49 +70,49 @@
           "one_line": "To demonstrate its utility, we apply SCD on single-cell RNA sequencing (scRNA-seq) and bulk RNA-seq datasets for development, cell differentiation, and cancer gene expression, and find that SCD outper"
         },
         {
-          "paper_id": "2612.45161",
+          "paper_id": "2612.49125",
           "rank": 2,
+          "title": "FocusBranch 2: Fast Few-Pixel Robustness Verification on GPUs",
+          "score": 0.436412,
+          "topics": [
+            "structure-prediction"
+          ],
+          "one_line": "Proving that no such perturbation exists is a combinatorial problem: even for five pixels, an MNIST image has over $10^{12}$ sets of pixels to rule out."
+        },
+        {
+          "paper_id": "2612.45161",
+          "rank": 3,
           "title": "Fuzzy Prototype Network for Unsupervised Discovery of Compact Prototypes for Minimal-Supervision Classification",
-          "score": 0.437672,
+          "score": 0.433966,
           "topics": [
             "single-cell-analysis"
           ],
           "one_line": "Additional clustering diagnostics and additional baselines show higher mean purity for FPN on MNIST and USPS, while FPN and SwAV are comparable on Fashion-MNIST."
-        },
-        {
-          "paper_id": "2612.45126",
-          "rank": 3,
-          "title": "Neuro-Fuzzy Kolmogorov's Network: Relation to Kolmogorov-Arnold Networks and Open-Source Code",
-          "score": 0.435515,
-          "topics": [
-            "genomics"
-          ],
-          "one_line": "Neuro-Fuzzy Kolmogorov's Network (NFKN), its predecessor Fuzzy Kolmogorov's Network (FKN), and their generalization, the Multilayer Spline-based Fuzzy Neural Network (MS-FNN), were developed between 2"
         }
       ],
       "rising_topics": [
         {
           "topic": "genomics",
-          "count": 19
+          "count": 18
         },
         {
           "topic": "molecular-dynamics",
-          "count": 11
+          "count": 13
         },
         {
-          "topic": "protein-language-models",
+          "topic": "single-cell-analysis",
           "count": 9
-        },
-        {
-          "topic": "lab-automation",
-          "count": 8
         },
         {
           "topic": "structure-prediction",
           "count": 8
+        },
+        {
+          "topic": "lab-automation",
+          "count": 8
         }
       ],
-      "text": "Weekly Letter 2026-W53: 50 papers ranked. Top picks: #1 Modeling Unseen Data with Structural Curvature Decomposition Generates Accurate Predictions of Gene Expression in Diverse Contexts; #2 Fuzzy Prototype Network for Unsupervised Discovery of Compact Prototypes for Minimal-Supervision Classification; #3 Neuro-Fuzzy Kolmogorov's Network: Relation to Kolmogorov-Arnold Networks and Open-Source Code. Active topics: genomics (19), molecular-dynamics (11), protein-language-models (9), lab-automation (8), structure-prediction (8).",
+      "text": "Weekly Letter 2026-W53: 50 papers ranked. Top picks: #1 Modeling Unseen Data with Structural Curvature Decomposition Generates Accurate Predictions of Gene Expression in Diverse Contexts; #2 FocusBranch 2: Fast Few-Pixel Robustness Verification on GPUs; #3 Fuzzy Prototype Network for Unsupervised Discovery of Compact Prototypes for Minimal-Supervision Classification. Active topics: genomics (18), molecular-dynamics (13), single-cell-analysis (9), structure-prediction (8), lab-automation (8).",
       "issue_number": 1
     },
     {

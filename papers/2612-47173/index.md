@@ -4,7 +4,7 @@
 - Authors: Khoi Tran, Minh-Khang Tran, Minh-Hieu Duong
 - Published: 2026-12-29 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #29 · Score: 0.3791
+- Rank: #40 · Score: 0.3754
 - Topics: Lab Automation
 
 ## Abstract

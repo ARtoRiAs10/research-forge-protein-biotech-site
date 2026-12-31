@@ -4,7 +4,7 @@
 - Authors: Leiyue Chen, Hailun Xu, Kun Xu, Kanchan Sarkar
 - Published: 2026-12-22 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #12 · Score: 0.4034
+- Rank: #17 · Score: 0.4000
 - Topics: Docking & Drug Discovery
 
 ## Abstract

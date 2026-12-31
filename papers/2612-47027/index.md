@@ -4,7 +4,7 @@
 - Authors: Dennis Rochau
 - Published: 2026-12-29 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #25 · Score: 0.3842
+- Rank: #35 · Score: 0.3804
 - Topics: Molecular Dynamics
 
 ## Abstract

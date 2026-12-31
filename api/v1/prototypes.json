@@ -466,6 +466,598 @@
       ]
     },
     {
+      "slug": "2612-48890",
+      "paper_id": "2612.48890",
+      "title": "HEP-JEPA2: Dissecting Self-supervised Latent Prediction for Collider Physics",
+      "template": "md_toy",
+      "status": "not_attempted",
+      "difficulty": 1,
+      "potential": 5,
+      "readme": "# HEP-JEPA2: Dissecting Self-supervised Latent Prediction for Collider Physics\n\n- **Paper:** [2612.48890](https://arxiv.org/abs/2612.48890v1)\n- **Prototype template:** `md_toy` — Toy Molecular Dynamics\n- **Generated:** 2026-12-31T15:07:49.314237+00:00\n\n## What\n\nVelocity-Verlet integration of a toy Lennard-Jones dimer/chain with energy-conservation checks.\n\nPipeline summary of the paper (original wording, from the abstract only):\n\n> Here we dissect this behaviour on jets and introduce HEP-JEPA2.\n\n## Why\n\nThis prototype re-implements the core mathematical or algorithmic mechanism at\ntoy / property-test scale so that its behaviour can be tested against analytic\nlimits. It is **not** a full-scale reproduction of the paper's experiments.\n\n## How\n\n```bash\nPYTHONPATH=src python -m pytest tests -q\nPYTHONPATH=src python benchmark.py --out results/measurements.json\n```\n\nOpen `demo.ipynb` for a notebook walkthrough. Results are written to\n`results/measurements.json`; verification logs to `logs/validation.log`; the\naudited report to `REPRODUCTION_REPORT.md` + `reproduction_report.json`.\n\n## Assumptions\n\n- Dimensionless Lennard-Jones units.\n- Velocity-Verlet integrator with small timestep.\n- Energy conservation checked in unit tests.\n\n\n## Tool stack (domain)\n\nBiopython, RDKit, OpenMM, PyTorch, ESM/OpenFold wrappers (optional, check licenses), scanpy\n\n## Notices\n\n- BIOSAFETY NOTICE: prototypes are educational, use synthetic/public data, and must never be used to enhance pathogen transmissibility or virulence, design toxins, or evade biosecurity screening.\n- Benchmark on public datasets with split-by-sequence-identity to avoid leakage.\n- BIOSAFETY: educational physics simulation only; no biological or chemical protocols.\n\n\n## Reproduction status\n\nSee `REPRODUCTION_REPORT.md`. Verdicts are generated only from measured artifacts\nand pre-declared tolerances; out-of-scope paper claims are marked NOT ATTEMPTED.\n",
+      "report_md": "# Reproduction Report: HEP-JEPA2: Dissecting Self-supervised Latent Prediction for Collider Physics\n\n## 0. Summary\n\nOverall verdict: NOT ATTEMPTED; confidence: Medium. No paper claim could be measured by the prototype; all scoped metrics are recorded as NOT ATTEMPTED. Biggest caveat: the prototype is toy/property-level and cannot test full-scale paper benchmarks.\n\n## 1. Metadata\n\n- Paper id: 2612.48890\n- URL: https://arxiv.org/abs/2612.48890v1\n- Version/date: 2026-12-30\n- Report date: 2026-12-31T15:07:51.684218+00:00\n- Prototype commit: c95e246\n- Generator: research-forge-reproduction/1.0\n- Report JSON: reproduction_report.json (report_version 1.0)\n\n## 2. Scope\n\nClaims in scope and out of scope (see table in section 3). \"Reproduction\" here means a toy/property-level re-implementation tested against analytic limits and, where a metric matches, the paper-reported value.\n\n- C1 [OUT OF SCOPE] reported value (%): NOT ATTEMPTED: prototype does not measure this paper metric (toy/property-level prototype; full benchmark data/compute unavailable).\n- C2 [OUT OF SCOPE] reported value (%): NOT ATTEMPTED: prototype does not measure this paper metric (toy/property-level prototype; full benchmark data/compute unavailable).\n\n## 3. Results vs Paper\n\n| Claim ID | Metric | [PAPER] value (+source) | [MEASURED] mean ± std (n runs) | Tolerance rule | Delta | Verdict | Evidence file |\n|---|---|---|---|---|---|---|---|\n| C1 | reported value (%) | [PAPER] 66.3 (https://arxiv.org/abs/2612.48890v1) | [MEASURED] NOT RUN | — | — | NOT ATTEMPTED | — |\n| C2 | reported value (%) | [PAPER] 80.2 (https://arxiv.org/abs/2612.48890v1) | [MEASURED] NOT RUN | — | — | NOT ATTEMPTED | — |\n\nNo figure is generated for a claim with no measured value.\n\n## 4. Verification Tests\n\n| Test | What it checks | Result | Command |\n|---|---|---|---|\n| test_equilibrium_separation_zero_force | Lennard-Jones force is zero at r = 2^(1/6) sigma (potential minimum) | PASS | PYTHONPATH=src python -m pytest tests -q |\n| test_force_is_negative_potential_gradient | Numerical -dV/dr matches the analytic Lennard-Jones force | PASS | PYTHONPATH=src python -m pytest tests -q |\n| test_energy_conservation_velocity_verlet | Total energy drift is small over 500 steps of velocity-Verlet | PASS | PYTHONPATH=src python -m pytest tests -q |\n| test_forces_are_newton_third_law | Forces on two particles are equal and opposite | PASS | PYTHONPATH=src python -m pytest tests -q |\n| determinism_check | Same seed and inputs produce identical measurements | PASS | python benchmark.py --out results/measurements.repeat.json |\n\n## 5. Implementation Fidelity\n\n| Item | Status | Note |\n|---|---|---|\n| Full paper text | Omitted | Abstract + structured summary only in the offline pipeline |\n| Official reference code | Not compared | No reference code was executed in this run |\n\n## 6. Deviations Log\n\n- No tuning toward target values was performed. No deviations logged beyond the toy-scale scope stated in section 2.\n\n## 7. Failure & Discrepancy Analysis\n\n- No claim is currently in a failing/inconclusive state; out-of-scope claims are listed as NOT ATTEMPTED.\n\n## 8. Experimental Environment\n\n- OS: Linux 7.0.0-1024-azure\n- Python: 3.12.16\n- Packages: numpy=2.5.5, pytest=9.2.0, pydantic=2.14.4\n- Hardware: x86_64; CPUs=4\n- Seeds: [0, 1, 2, 3, 4]\n- Total runtime: 1.824 s; approximate cost: $0.00\n\n## 9. How to Reproduce\n\n```bash\ncd /home/runner/work/research-forge-protein-biotech-site/research-forge-protein-biotech-site/source/prototypes/2612-48890\nPYTHONPATH=src python -m pytest tests -q\nPYTHONPATH=src python benchmark.py --out results/measurements.json\n```\n\nCommands were verified by execution.\n\n## 10. Limitations & Threats to Validity\n\n- This is a property-level / toy-scale prototype, not a full-scale benchmark reproduction.\n- The paper's full datasets, compute budget and proprietary details were not available.\n- The abstract is the only paper text used by the offline summarizer; full-text details may be missing.\n- Domain notice: NOTICE: BIOSAFETY NOTICE: prototypes are educational, use synthetic/public data, and must never be used to enhance pathogen transmissibility or virulence, design toxins, or evade biosecurity screening.\n- Domain notice: NOTICE: Benchmark on public datasets with split-by-sequence-identity to avoid leakage.\n\n## 11. Application Notes\n\n- [INTERPRETATION] The implementation demonstrates the core mathematical/algorithmic mechanism on toy or analytic cases.\n- [INTERPRETATION] Applicability to real systems requires higher-fidelity models, real data and domain validation.\n\n## 12. Provenance & Audit Trail\n\n- prototype_path=/home/runner/work/research-forge-protein-biotech-site/research-forge-protein-biotech-site/source/prototypes/2612-48890\n- code_commit=c95e246\n- generated_by=research-forge reproduction auditor\n- llm_provider=mock (no cost)\n- Missing input: Full paper text (PDF) was not downloaded; abstract + metadata only.\n- Missing input: Official reference code was not executed.\n- Missing input: NOTICE: BIOSAFETY NOTICE: prototypes are educational, use synthetic/public data, and must never be used to enhance pathogen transmissibility or virulence, design toxins, or evade biosecurity screening.\n- Missing input: NOTICE: Benchmark on public datasets with split-by-sequence-identity to avoid leakage.\n",
+      "report_json": {
+        "paper_id": "2612.48890",
+        "report_version": "1.0",
+        "paper_title": "HEP-JEPA2: Dissecting Self-supervised Latent Prediction for Collider Physics",
+        "paper_url": "https://arxiv.org/abs/2612.48890v1",
+        "paper_version": "2026-12-30",
+        "overall_verdict": "NOT ATTEMPTED",
+        "confidence": "Medium",
+        "confidence_reasons": [
+          "One or more paper claims are out of scope for the toy/property-level prototype."
+        ],
+        "summary": "Overall verdict: NOT ATTEMPTED; confidence: Medium. No paper claim could be measured by the prototype; all scoped metrics are recorded as NOT ATTEMPTED. Biggest caveat: the prototype is toy/property-level and cannot test full-scale paper benchmarks.",
+        "claims": [
+          {
+            "id": "C1",
+            "text": "Together, these changes raise the JetClass frozen linear probe from 66.3% to 80.2%.",
+            "metric": "reported value (%)",
+            "paper_value": "66.3",
+            "paper_source": "https://arxiv.org/abs/2612.48890v1",
+            "conditions": "dataset=unspecified",
+            "in_scope": false,
+            "out_of_scope_reason": "NOT ATTEMPTED: prototype does not measure this paper metric (toy/property-level prototype; full benchmark data/compute unavailable).",
+            "tolerance_rule": "",
+            "measured_mean": null,
+            "measured_std": null,
+            "n_runs": 0,
+            "delta": null,
+            "verdict": "NOT ATTEMPTED",
+            "evidence_paths": [],
+            "notes": ""
+          },
+          {
+            "id": "C2",
+            "text": "Together, these changes raise the JetClass frozen linear probe from 66.3% to 80.2%.",
+            "metric": "reported value (%)",
+            "paper_value": "80.2",
+            "paper_source": "https://arxiv.org/abs/2612.48890v1",
+            "conditions": "dataset=unspecified",
+            "in_scope": false,
+            "out_of_scope_reason": "NOT ATTEMPTED: prototype does not measure this paper metric (toy/property-level prototype; full benchmark data/compute unavailable).",
+            "tolerance_rule": "",
+            "measured_mean": null,
+            "measured_std": null,
+            "n_runs": 0,
+            "delta": null,
+            "verdict": "NOT ATTEMPTED",
+            "evidence_paths": [],
+            "notes": ""
+          }
+        ],
+        "deviations": [],
+        "environment": {
+          "os": "Linux 7.0.0-1024-azure",
+          "python": "3.12.16",
+          "packages": {
+            "numpy": "2.5.5",
+            "pytest": "9.2.0",
+            "pydantic": "2.14.4"
+          },
+          "hardware": "x86_64; CPUs=4",
+          "seeds": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "dataset_versions": {},
+          "total_runtime_s": 1.824,
+          "cost_usd": 0.0,
+          "lock_file_hash": "",
+          "container_image": ""
+        },
+        "tests": [
+          {
+            "name": "test_equilibrium_separation_zero_force",
+            "what_it_checks": "Lennard-Jones force is zero at r = 2^(1/6) sigma (potential minimum)",
+            "status": "PASS",
+            "command": "PYTHONPATH=src python -m pytest tests -q",
+            "evidence_paths": [
+              "logs/junit.xml",
+              "logs/validation.log"
+            ]
+          },
+          {
+            "name": "test_force_is_negative_potential_gradient",
+            "what_it_checks": "Numerical -dV/dr matches the analytic Lennard-Jones force",
+            "status": "PASS",
+            "command": "PYTHONPATH=src python -m pytest tests -q",
+            "evidence_paths": [
+              "logs/junit.xml",
+              "logs/validation.log"
+            ]
+          },
+          {
+            "name": "test_energy_conservation_velocity_verlet",
+            "what_it_checks": "Total energy drift is small over 500 steps of velocity-Verlet",
+            "status": "PASS",
+            "command": "PYTHONPATH=src python -m pytest tests -q",
+            "evidence_paths": [
+              "logs/junit.xml",
+              "logs/validation.log"
+            ]
+          },
+          {
+            "name": "test_forces_are_newton_third_law",
+            "what_it_checks": "Forces on two particles are equal and opposite",
+            "status": "PASS",
+            "command": "PYTHONPATH=src python -m pytest tests -q",
+            "evidence_paths": [
+              "logs/junit.xml",
+              "logs/validation.log"
+            ]
+          },
+          {
+            "name": "determinism_check",
+            "what_it_checks": "Same seed and inputs produce identical measurements",
+            "status": "PASS",
+            "command": "python benchmark.py --out results/measurements.repeat.json",
+            "evidence_paths": [
+              "logs/validation.log",
+              "results/measurements.json"
+            ]
+          }
+        ],
+        "missing_inputs": [
+          "Full paper text (PDF) was not downloaded; abstract + metadata only.",
+          "Official reference code was not executed.",
+          "NOTICE: BIOSAFETY NOTICE: prototypes are educational, use synthetic/public data, and must never be used to enhance pathogen transmissibility or virulence, design toxins, or evade biosecurity screening.",
+          "NOTICE: Benchmark on public datasets with split-by-sequence-identity to avoid leakage."
+        ],
+        "how_to_reproduce": [
+          "cd /home/runner/work/research-forge-protein-biotech-site/research-forge-protein-biotech-site/source/prototypes/2612-48890",
+          "PYTHONPATH=src python -m pytest tests -q",
+          "PYTHONPATH=src python benchmark.py --out results/measurements.json"
+        ],
+        "reproduction_commands_verified": true,
+        "limitations": [
+          "This is a property-level / toy-scale prototype, not a full-scale benchmark reproduction.",
+          "The paper's full datasets, compute budget and proprietary details were not available.",
+          "The abstract is the only paper text used by the offline summarizer; full-text details may be missing.",
+          "Domain notice: NOTICE: BIOSAFETY NOTICE: prototypes are educational, use synthetic/public data, and must never be used to enhance pathogen transmissibility or virulence, design toxins, or evade biosecurity screening.",
+          "Domain notice: NOTICE: Benchmark on public datasets with split-by-sequence-identity to avoid leakage."
+        ],
+        "application_notes": [
+          "[INTERPRETATION] The implementation demonstrates the core mathematical/algorithmic mechanism on toy or analytic cases.",
+          "[INTERPRETATION] Applicability to real systems requires higher-fidelity models, real data and domain validation."
+        ],
+        "provenance": [
+          "prototype_path=/home/runner/work/research-forge-protein-biotech-site/research-forge-protein-biotech-site/source/prototypes/2612-48890",
+          "code_commit=c95e246",
+          "generated_by=research-forge reproduction auditor",
+          "llm_provider=mock (no cost)"
+        ],
+        "excluded": false,
+        "exclusion_reason": "",
+        "generated_at": "2026-12-31T15:07:51.684218Z",
+        "code_commit": "c95e246",
+        "generator_version": "research-forge-reproduction/1.0"
+      },
+      "validation": {
+        "paper_id": "2612.48890",
+        "prototype_path": "/home/runner/work/research-forge-protein-biotech-site/research-forge-protein-biotech-site/source/prototypes/2612-48890",
+        "status": "not_attempted",
+        "checks": [
+          {
+            "name": "test_equilibrium_separation_zero_force",
+            "passed": true,
+            "detail": "Lennard-Jones force is zero at r = 2^(1/6) sigma (potential minimum)"
+          },
+          {
+            "name": "test_force_is_negative_potential_gradient",
+            "passed": true,
+            "detail": "Numerical -dV/dr matches the analytic Lennard-Jones force"
+          },
+          {
+            "name": "test_energy_conservation_velocity_verlet",
+            "passed": true,
+            "detail": "Total energy drift is small over 500 steps of velocity-Verlet"
+          },
+          {
+            "name": "test_forces_are_newton_third_law",
+            "passed": true,
+            "detail": "Forces on two particles are equal and opposite"
+          },
+          {
+            "name": "determinism_check",
+            "passed": true,
+            "detail": "Same seed and inputs produce identical measurements"
+          },
+          {
+            "name": "audit:evidence_paths_exist",
+            "passed": true,
+            "detail": "all evidence paths exist"
+          },
+          {
+            "name": "audit:verdict_consistency",
+            "passed": true,
+            "detail": "verdicts consistent with tolerance rules"
+          },
+          {
+            "name": "audit:no_promotional_language",
+            "passed": true,
+            "detail": "none found"
+          },
+          {
+            "name": "audit:markdown_from_json",
+            "passed": true,
+            "detail": "required sections present and claim values match JSON"
+          },
+          {
+            "name": "audit:reproduce_commands_status_stated",
+            "passed": true,
+            "detail": "stated"
+          },
+          {
+            "name": "audit:no_self_report_of_tuning",
+            "passed": true,
+            "detail": "tuning (if any) is logged and downgraded"
+          },
+          {
+            "name": "audit:sidecar_schema",
+            "passed": true,
+            "detail": "sidecar JSON validates against schema"
+          }
+        ],
+        "matched": [],
+        "not_matched": [
+          "C1: NOT ATTEMPTED",
+          "C2: NOT ATTEMPTED"
+        ],
+        "notes": "Overall verdict: NOT ATTEMPTED; confidence: Medium. No paper claim could be measured by the prototype; all scoped metrics are recorded as NOT ATTEMPTED. Biggest caveat: the prototype is toy/property-level and cannot test full-scale paper benchmarks.",
+        "seed": 0,
+        "duration_seconds": 1.824,
+        "log_path": "/home/runner/work/research-forge-protein-biotech-site/research-forge-protein-biotech-site/source/prototypes/2612-48890/logs/validation.log",
+        "ran_at": "2026-12-31T15:07:51.687078Z"
+      },
+      "files": [
+        "README.md",
+        "benchmark.py",
+        "demo.ipynb",
+        "requirements.txt",
+        "src/method.py",
+        "tests/test_method.py"
+      ],
+      "implementation_code": "\"\"\"Velocity-Verlet integration of a toy Lennard-Jones particle system (dimensionless units).\nEducational physics simulation — BIOSAFETY: no biological protocols.\n\"\"\"\nfrom __future__ import annotations\nimport numpy as np\n\nEPSILON = 1.0\nSIGMA = 1.0\nMASS = 1.0\n\n\ndef lj_potential(r):\n    sr6 = (SIGMA / r) ** 6\n    return 4.0 * EPSILON * (sr6 * sr6 - sr6)\n\n\ndef lj_force_magnitude(r):\n    \"\"\"Radial force magnitude F(r) = -dV/dr (positive = repulsive).\"\"\"\n    sr6 = (SIGMA / r) ** 6\n    return 24.0 * EPSILON / r * (2.0 * sr6 * sr6 - sr6)\n\n\ndef total_energy(pos, vel):\n    pe = 0.0\n    n = len(pos)\n    for i in range(n):\n        for j in range(i + 1, n):\n            r = float(np.linalg.norm(pos[i] - pos[j]))\n            pe += lj_potential(r)\n    ke = 0.5 * MASS * float(np.sum(vel * vel))\n    return ke + pe, ke, pe\n\n\ndef forces(pos):\n    f = np.zeros_like(pos)\n    n = len(pos)\n    for i in range(n):\n        for j in range(n):\n            if i == j:\n                continue\n            d = pos[i] - pos[j]\n            r = float(np.linalg.norm(d))\n            fmag = lj_force_magnitude(r)\n            f[i] += fmag * d / r\n    return f\n\n\ndef velocity_verlet(pos, vel, dt=0.002, steps=500):\n    pos = np.asarray(pos, dtype=float).copy()\n    vel = np.asarray(vel, dtype=float).copy()\n    f = forces(pos)\n    energies = [total_energy(pos, vel)[0]]\n    for _ in range(steps):\n        vel = vel + 0.5 * dt * f / MASS\n        pos = pos + dt * vel\n        f = forces(pos)\n        vel = vel + 0.5 * dt * f / MASS\n        energies.append(total_energy(pos, vel)[0])\n    return pos, vel, np.array(energies)\n\n\ndef dimer_initial(separation=1.12):\n    pos = np.array([[0.0, 0.0, 0.0], [separation, 0.0, 0.0]])\n    vel = np.array([[0.0, 0.0, 0.0], [0.0, 0.0, 0.0]])\n    return pos, vel\n",
+      "tests_code": "import sys\nfrom pathlib import Path\nimport numpy as np\nsys.path.insert(0, str(Path(__file__).resolve().parents[1] / \"src\"))\nimport method\n\n\ndef test_equilibrium_separation_zero_force():\n    \"\"\"Lennard-Jones force is zero at r = 2^(1/6) sigma (potential minimum)\"\"\"\n    r_eq = 2.0 ** (1.0 / 6.0)\n    assert abs(method.lj_force_magnitude(r_eq)) < 1e-9\n    assert method.lj_potential(r_eq) < -0.99\n    assert abs(method.lj_potential(1.0)) < 1e-12\n\n\ndef test_force_is_negative_potential_gradient():\n    \"\"\"Numerical -dV/dr matches the analytic Lennard-Jones force\"\"\"\n    r = 1.3\n    h = 1e-6\n    numeric = -(method.lj_potential(r + h) - method.lj_potential(r - h)) / (2 * h)\n    assert abs(numeric - method.lj_force_magnitude(r)) < 1e-5\n\n\ndef test_energy_conservation_velocity_verlet():\n    \"\"\"Total energy drift is small over 500 steps of velocity-Verlet\"\"\"\n    pos, vel = method.dimer_initial(separation=1.2)\n    # give them relative velocity to oscillate\n    vel[0] = [0.0, 0.3, 0.0]; vel[1] = [0.0, -0.3, 0.0]\n    _p, _v, energies = method.velocity_verlet(pos, vel, dt=0.001, steps=1000)\n    drift = abs(energies[-1] - energies[0]) / max(abs(energies[0]), 1e-9)\n    assert drift < 1e-3\n\n\ndef test_forces_are_newton_third_law():\n    \"\"\"Forces on two particles are equal and opposite\"\"\"\n    f = method.forces(method.dimer_initial(1.3)[0])\n    assert np.allclose(f[0], -f[1])\n",
+      "benchmark_code": "import argparse, json, sys\nfrom pathlib import Path\nimport numpy as np\nsys.path.insert(0, \"src\")\nimport method\n\ndef main():\n    ap = argparse.ArgumentParser(); ap.add_argument(\"--seeds\", type=int, default=5); ap.add_argument(\"--out\", default=\"results/measurements.json\")\n    a = ap.parse_args()\n    pos, vel = method.dimer_initial(1.2)\n    vel[0] = [0.0, 0.3, 0.0]; vel[1] = [0.0, -0.3, 0.0]\n    _p, _v, energies = method.velocity_verlet(pos, vel, dt=0.001, steps=1000)\n    drift = abs(energies[-1] - energies[0]) / max(abs(energies[0]), 1e-9)\n    r_eq = 2.0 ** (1.0 / 6.0)\n    out = {\"deterministic\": True, \"seeds\": list(range(a.seeds)),\n           \"measurements\": {\n               \"relative_energy_drift\": {\"mean\": float(drift), \"std\": 0.0, \"n\": 1, \"deterministic\": True, \"aliases\": [\"energy drift\", \"drift\"], \"evidence\": \"results/measurements.json\"},\n               \"equilibrium_distance\": {\"mean\": float(r_eq), \"std\": 0.0, \"n\": 1, \"deterministic\": True, \"aliases\": [\"equilibrium separation\"], \"evidence\": \"results/measurements.json\"}},\n           \"properties\": [{\"name\": \"energy_conservation\", \"passed\": bool(drift < 1e-3)}]}\n    Path(a.out).parent.mkdir(parents=True, exist_ok=True)\n    Path(a.out).write_text(json.dumps(out, indent=2))\nif __name__ == \"__main__\":\n    main()\n",
+      "requirements": "numpy>=2.0\npytest>=8.0\n",
+      "run_commands": [
+        "cd /home/runner/work/research-forge-protein-biotech-site/research-forge-protein-biotech-site/source/prototypes/2612-48890",
+        "PYTHONPATH=src python -m pytest tests -q",
+        "PYTHONPATH=src python benchmark.py --out results/measurements.json"
+      ]
+    },
+    {
+      "slug": "2612-48764",
+      "paper_id": "2612.48764",
+      "title": "Beyond AI structure prediction: Resolving ambiguity with an adaptive Bayesian loop of NMR experiments",
+      "template": "secondary_structure",
+      "status": "not_attempted",
+      "difficulty": 1,
+      "potential": 5,
+      "readme": "# Beyond AI structure prediction: Resolving ambiguity with an adaptive Bayesian loop of NMR experiments\n\n- **Paper:** [2612.48764](https://arxiv.org/abs/2612.48764v1)\n- **Prototype template:** `secondary_structure` — Secondary Structure Predictor\n- **Generated:** 2026-12-31T15:07:51.768879+00:00\n\n## What\n\nWindowed sequence classifier predicting synthetic H/E/C secondary-structure labels with sequence-identity-aware splits.\n\nPipeline summary of the paper (original wording, from the abstract only):\n\n> To demonstrate this principle, we simulate the chosen experiments and return their outcomes to the loop, which then selects the next experiment and repeats until one structure exceeds 99% probability.\n\n## Why\n\nThis prototype re-implements the core mathematical or algorithmic mechanism at\ntoy / property-test scale so that its behaviour can be tested against analytic\nlimits. It is **not** a full-scale reproduction of the paper's experiments.\n\n## How\n\n```bash\nPYTHONPATH=src python -m pytest tests -q\nPYTHONPATH=src python benchmark.py --out results/measurements.json\n```\n\nOpen `demo.ipynb` for a notebook walkthrough. Results are written to\n`results/measurements.json`; verification logs to `logs/validation.log`; the\naudited report to `REPRODUCTION_REPORT.md` + `reproduction_report.json`.\n\n## Assumptions\n\n- Synthetic sequence/structure data with toy labeling rule.\n- Simple windowed nearest-centroid or logistic model.\n- Split by sequence identity, not random.\n\n\n## Tool stack (domain)\n\nBiopython, RDKit, OpenMM, PyTorch, ESM/OpenFold wrappers (optional, check licenses), scanpy\n\n## Notices\n\n- BIOSAFETY NOTICE: prototypes are educational, use synthetic/public data, and must never be used to enhance pathogen transmissibility or virulence, design toxins, or evade biosecurity screening.\n- Benchmark on public datasets with split-by-sequence-identity to avoid leakage.\n- BIOSAFETY: educational prototype on synthetic data only; no pathogen, toxin, or virulence-related design.\n\n\n## Reproduction status\n\nSee `REPRODUCTION_REPORT.md`. Verdicts are generated only from measured artifacts\nand pre-declared tolerances; out-of-scope paper claims are marked NOT ATTEMPTED.\n",
+      "report_md": "# Reproduction Report: Beyond AI structure prediction: Resolving ambiguity with an adaptive Bayesian loop of NMR experiments\n\n## 0. Summary\n\nOverall verdict: NOT ATTEMPTED; confidence: Medium. No paper claim could be measured by the prototype; all scoped metrics are recorded as NOT ATTEMPTED. Biggest caveat: the prototype is toy/property-level and cannot test full-scale paper benchmarks.\n\n## 1. Metadata\n\n- Paper id: 2612.48764\n- URL: https://arxiv.org/abs/2612.48764v1\n- Version/date: 2026-12-30\n- Report date: 2026-12-31T15:07:52.542496+00:00\n- Prototype commit: c95e246\n- Generator: research-forge-reproduction/1.0\n- Report JSON: reproduction_report.json (report_version 1.0)\n\n## 2. Scope\n\nClaims in scope and out of scope (see table in section 3). \"Reproduction\" here means a toy/property-level re-implementation tested against analytic limits and, where a metric matches, the paper-reported value.\n\n- C1 [OUT OF SCOPE] reported value (%): NOT ATTEMPTED: prototype does not measure this paper metric (toy/property-level prototype; full benchmark data/compute unavailable).\n- C2 [OUT OF SCOPE] reported value: NOT ATTEMPTED: prototype does not measure this paper metric (toy/property-level prototype; full benchmark data/compute unavailable).\n- C3 [OUT OF SCOPE] reported value: NOT ATTEMPTED: prototype does not measure this paper metric (toy/property-level prototype; full benchmark data/compute unavailable).\n- C4 [OUT OF SCOPE] reported value: NOT ATTEMPTED: prototype does not measure this paper metric (toy/property-level prototype; full benchmark data/compute unavailable).\n- C5 [OUT OF SCOPE] reported value (%): NOT ATTEMPTED: prototype does not measure this paper metric (toy/property-level prototype; full benchmark data/compute unavailable).\n- C6 [OUT OF SCOPE] reported value (%): NOT ATTEMPTED: prototype does not measure this paper metric (toy/property-level prototype; full benchmark data/compute unavailable).\n\n## 3. Results vs Paper\n\n| Claim ID | Metric | [PAPER] value (+source) | [MEASURED] mean ± std (n runs) | Tolerance rule | Delta | Verdict | Evidence file |\n|---|---|---|---|---|---|---|---|\n| C1 | reported value (%) | [PAPER] 99 (https://arxiv.org/abs/2612.48764v1) | [MEASURED] NOT RUN | — | — | NOT ATTEMPTED | — |\n| C2 | reported value | [PAPER] 1000 (https://arxiv.org/abs/2612.48764v1) | [MEASURED] NOT RUN | — | — | NOT ATTEMPTED | — |\n| C3 | reported value | [PAPER] 100 (https://arxiv.org/abs/2612.48764v1) | [MEASURED] NOT RUN | — | — | NOT ATTEMPTED | — |\n| C4 | reported value | [PAPER] 30 (https://arxiv.org/abs/2612.48764v1) | [MEASURED] NOT RUN | — | — | NOT ATTEMPTED | — |\n| C5 | reported value (%) | [PAPER] 98 (https://arxiv.org/abs/2612.48764v1) | [MEASURED] NOT RUN | — | — | NOT ATTEMPTED | — |\n| C6 | reported value (%) | [PAPER] 93 (https://arxiv.org/abs/2612.48764v1) | [MEASURED] NOT RUN | — | — | NOT ATTEMPTED | — |\n\nNo figure is generated for a claim with no measured value.\n\n## 4. Verification Tests\n\n| Test | What it checks | Result | Command |\n|---|---|---|---|\n| test_identity_split_disjoint_and_bounded | Split by sequence identity keeps train/test families disjoint | PASS | PYTHONPATH=src python -m pytest tests -q |\n| test_window_feature_dimensions_and_sums | Window features have one column per residue group and sum to <= 1 | PASS | PYTHONPATH=src python -m pytest tests -q |\n| test_secondary_structure_accuracy_above_baseline | Windowed classifier beats the majority-class baseline on held-out families | PASS | PYTHONPATH=src python -m pytest tests -q |\n| determinism_check | Same seed and inputs produce identical measurements | PASS | python benchmark.py --out results/measurements.repeat.json |\n\n## 5. Implementation Fidelity\n\n| Item | Status | Note |\n|---|---|---|\n| Full paper text | Omitted | Abstract + structured summary only in the offline pipeline |\n| Official reference code | Not compared | No reference code was executed in this run |\n\n## 6. Deviations Log\n\n- No tuning toward target values was performed. No deviations logged beyond the toy-scale scope stated in section 2.\n\n## 7. Failure & Discrepancy Analysis\n\n- No claim is currently in a failing/inconclusive state; out-of-scope claims are listed as NOT ATTEMPTED.\n\n## 8. Experimental Environment\n\n- OS: Linux 7.0.0-1024-azure\n- Python: 3.12.16\n- Packages: numpy=2.5.5, pytest=9.2.0, pydantic=2.14.4\n- Hardware: x86_64; CPUs=4\n- Seeds: [0, 1, 2, 3, 4]\n- Total runtime: 0.764 s; approximate cost: $0.00\n\n## 9. How to Reproduce\n\n```bash\ncd /home/runner/work/research-forge-protein-biotech-site/research-forge-protein-biotech-site/source/prototypes/2612-48764\nPYTHONPATH=src python -m pytest tests -q\nPYTHONPATH=src python benchmark.py --out results/measurements.json\n```\n\nCommands were verified by execution.\n\n## 10. Limitations & Threats to Validity\n\n- This is a property-level / toy-scale prototype, not a full-scale benchmark reproduction.\n- The paper's full datasets, compute budget and proprietary details were not available.\n- The abstract is the only paper text used by the offline summarizer; full-text details may be missing.\n- Domain notice: NOTICE: BIOSAFETY NOTICE: prototypes are educational, use synthetic/public data, and must never be used to enhance pathogen transmissibility or virulence, design toxins, or evade biosecurity screening.\n- Domain notice: NOTICE: Benchmark on public datasets with split-by-sequence-identity to avoid leakage.\n\n## 11. Application Notes\n\n- [INTERPRETATION] The implementation demonstrates the core mathematical/algorithmic mechanism on toy or analytic cases.\n- [INTERPRETATION] Applicability to real systems requires higher-fidelity models, real data and domain validation.\n\n## 12. Provenance & Audit Trail\n\n- prototype_path=/home/runner/work/research-forge-protein-biotech-site/research-forge-protein-biotech-site/source/prototypes/2612-48764\n- code_commit=c95e246\n- generated_by=research-forge reproduction auditor\n- llm_provider=mock (no cost)\n- Missing input: Full paper text (PDF) was not downloaded; abstract + metadata only.\n- Missing input: Official reference code was not executed.\n- Missing input: Real public protein structure dataset not downloaded; synthetic data used.\n- Missing input: NOTICE: BIOSAFETY NOTICE: prototypes are educational, use synthetic/public data, and must never be used to enhance pathogen transmissibility or virulence, design toxins, or evade biosecurity screening.\n- Missing input: NOTICE: Benchmark on public datasets with split-by-sequence-identity to avoid leakage.\n",
+      "report_json": {
+        "paper_id": "2612.48764",
+        "report_version": "1.0",
+        "paper_title": "Beyond AI structure prediction: Resolving ambiguity with an adaptive Bayesian loop of NMR experiments",
+        "paper_url": "https://arxiv.org/abs/2612.48764v1",
+        "paper_version": "2026-12-30",
+        "overall_verdict": "NOT ATTEMPTED",
+        "confidence": "Medium",
+        "confidence_reasons": [
+          "One or more paper claims are out of scope for the toy/property-level prototype."
+        ],
+        "summary": "Overall verdict: NOT ATTEMPTED; confidence: Medium. No paper claim could be measured by the prototype; all scoped metrics are recorded as NOT ATTEMPTED. Biggest caveat: the prototype is toy/property-level and cannot test full-scale paper benchmarks.",
+        "claims": [
+          {
+            "id": "C1",
+            "text": "To demonstrate this principle, we simulate the chosen experiments and return their outcomes to the loop, which then selects the next experiment and repeats until one structure exceeds 99% probability.",
+            "metric": "reported value (%)",
+            "paper_value": "99",
+            "paper_source": "https://arxiv.org/abs/2612.48764v1",
+            "conditions": "dataset=unspecified",
+            "in_scope": false,
+            "out_of_scope_reason": "NOT ATTEMPTED: prototype does not measure this paper metric (toy/property-level prototype; full benchmark data/compute unavailable).",
+            "tolerance_rule": "",
+            "measured_mean": null,
+            "measured_std": null,
+            "n_runs": 0,
+            "delta": null,
+            "verdict": "NOT ATTEMPTED",
+            "evidence_paths": [],
+            "notes": ""
+          },
+          {
+            "id": "C2",
+            "text": "We tested this approach on ten ambiguous outputs of ChefNMR2, with follow-up spectra simulated at single-scan signal-to-noise ratios of 1000, 100, and 30.",
+            "metric": "reported value",
+            "paper_value": "1000",
+            "paper_source": "https://arxiv.org/abs/2612.48764v1",
+            "conditions": "dataset=unspecified",
+            "in_scope": false,
+            "out_of_scope_reason": "NOT ATTEMPTED: prototype does not measure this paper metric (toy/property-level prototype; full benchmark data/compute unavailable).",
+            "tolerance_rule": "",
+            "measured_mean": null,
+            "measured_std": null,
+            "n_runs": 0,
+            "delta": null,
+            "verdict": "NOT ATTEMPTED",
+            "evidence_paths": [],
+            "notes": ""
+          },
+          {
+            "id": "C3",
+            "text": "We tested this approach on ten ambiguous outputs of ChefNMR2, with follow-up spectra simulated at single-scan signal-to-noise ratios of 1000, 100, and 30.",
+            "metric": "reported value",
+            "paper_value": "100",
+            "paper_source": "https://arxiv.org/abs/2612.48764v1",
+            "conditions": "dataset=unspecified",
+            "in_scope": false,
+            "out_of_scope_reason": "NOT ATTEMPTED: prototype does not measure this paper metric (toy/property-level prototype; full benchmark data/compute unavailable).",
+            "tolerance_rule": "",
+            "measured_mean": null,
+            "measured_std": null,
+            "n_runs": 0,
+            "delta": null,
+            "verdict": "NOT ATTEMPTED",
+            "evidence_paths": [],
+            "notes": ""
+          },
+          {
+            "id": "C4",
+            "text": "We tested this approach on ten ambiguous outputs of ChefNMR2, with follow-up spectra simulated at single-scan signal-to-noise ratios of 1000, 100, and 30.",
+            "metric": "reported value",
+            "paper_value": "30",
+            "paper_source": "https://arxiv.org/abs/2612.48764v1",
+            "conditions": "dataset=unspecified",
+            "in_scope": false,
+            "out_of_scope_reason": "NOT ATTEMPTED: prototype does not measure this paper metric (toy/property-level prototype; full benchmark data/compute unavailable).",
+            "tolerance_rule": "",
+            "measured_mean": null,
+            "measured_std": null,
+            "n_runs": 0,
+            "delta": null,
+            "verdict": "NOT ATTEMPTED",
+            "evidence_paths": [],
+            "notes": ""
+          },
+          {
+            "id": "C5",
+            "text": "With the 1H assignment known, the loop found the correct species in 98%, 93%, and 85% of samples, in a median of about 0.7, 2, and 7 min, and a wrong one in at most 0.5%.",
+            "metric": "reported value (%)",
+            "paper_value": "98",
+            "paper_source": "https://arxiv.org/abs/2612.48764v1",
+            "conditions": "dataset=unspecified",
+            "in_scope": false,
+            "out_of_scope_reason": "NOT ATTEMPTED: prototype does not measure this paper metric (toy/property-level prototype; full benchmark data/compute unavailable).",
+            "tolerance_rule": "",
+            "measured_mean": null,
+            "measured_std": null,
+            "n_runs": 0,
+            "delta": null,
+            "verdict": "NOT ATTEMPTED",
+            "evidence_paths": [],
+            "notes": ""
+          },
+          {
+            "id": "C6",
+            "text": "With the 1H assignment known, the loop found the correct species in 98%, 93%, and 85% of samples, in a median of about 0.7, 2, and 7 min, and a wrong one in at most 0.5%.",
+            "metric": "reported value (%)",
+            "paper_value": "93",
+            "paper_source": "https://arxiv.org/abs/2612.48764v1",
+            "conditions": "dataset=unspecified",
+            "in_scope": false,
+            "out_of_scope_reason": "NOT ATTEMPTED: prototype does not measure this paper metric (toy/property-level prototype; full benchmark data/compute unavailable).",
+            "tolerance_rule": "",
+            "measured_mean": null,
+            "measured_std": null,
+            "n_runs": 0,
+            "delta": null,
+            "verdict": "NOT ATTEMPTED",
+            "evidence_paths": [],
+            "notes": ""
+          }
+        ],
+        "deviations": [],
+        "environment": {
+          "os": "Linux 7.0.0-1024-azure",
+          "python": "3.12.16",
+          "packages": {
+            "numpy": "2.5.5",
+            "pytest": "9.2.0",
+            "pydantic": "2.14.4"
+          },
+          "hardware": "x86_64; CPUs=4",
+          "seeds": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "dataset_versions": {},
+          "total_runtime_s": 0.764,
+          "cost_usd": 0.0,
+          "lock_file_hash": "",
+          "container_image": ""
+        },
+        "tests": [
+          {
+            "name": "test_identity_split_disjoint_and_bounded",
+            "what_it_checks": "Split by sequence identity keeps train/test families disjoint",
+            "status": "PASS",
+            "command": "PYTHONPATH=src python -m pytest tests -q",
+            "evidence_paths": [
+              "logs/junit.xml",
+              "logs/validation.log"
+            ]
+          },
+          {
+            "name": "test_window_feature_dimensions_and_sums",
+            "what_it_checks": "Window features have one column per residue group and sum to <= 1",
+            "status": "PASS",
+            "command": "PYTHONPATH=src python -m pytest tests -q",
+            "evidence_paths": [
+              "logs/junit.xml",
+              "logs/validation.log"
+            ]
+          },
+          {
+            "name": "test_secondary_structure_accuracy_above_baseline",
+            "what_it_checks": "Windowed classifier beats the majority-class baseline on held-out families",
+            "status": "PASS",
+            "command": "PYTHONPATH=src python -m pytest tests -q",
+            "evidence_paths": [
+              "logs/junit.xml",
+              "logs/validation.log"
+            ]
+          },
+          {
+            "name": "determinism_check",
+            "what_it_checks": "Same seed and inputs produce identical measurements",
+            "status": "PASS",
+            "command": "python benchmark.py --out results/measurements.repeat.json",
+            "evidence_paths": [
+              "logs/validation.log",
+              "results/measurements.json"
+            ]
+          }
+        ],
+        "missing_inputs": [
+          "Full paper text (PDF) was not downloaded; abstract + metadata only.",
+          "Official reference code was not executed.",
+          "Real public protein structure dataset not downloaded; synthetic data used.",
+          "NOTICE: BIOSAFETY NOTICE: prototypes are educational, use synthetic/public data, and must never be used to enhance pathogen transmissibility or virulence, design toxins, or evade biosecurity screening.",
+          "NOTICE: Benchmark on public datasets with split-by-sequence-identity to avoid leakage."
+        ],
+        "how_to_reproduce": [
+          "cd /home/runner/work/research-forge-protein-biotech-site/research-forge-protein-biotech-site/source/prototypes/2612-48764",
+          "PYTHONPATH=src python -m pytest tests -q",
+          "PYTHONPATH=src python benchmark.py --out results/measurements.json"
+        ],
+        "reproduction_commands_verified": true,
+        "limitations": [
+          "This is a property-level / toy-scale prototype, not a full-scale benchmark reproduction.",
+          "The paper's full datasets, compute budget and proprietary details were not available.",
+          "The abstract is the only paper text used by the offline summarizer; full-text details may be missing.",
+          "Domain notice: NOTICE: BIOSAFETY NOTICE: prototypes are educational, use synthetic/public data, and must never be used to enhance pathogen transmissibility or virulence, design toxins, or evade biosecurity screening.",
+          "Domain notice: NOTICE: Benchmark on public datasets with split-by-sequence-identity to avoid leakage."
+        ],
+        "application_notes": [
+          "[INTERPRETATION] The implementation demonstrates the core mathematical/algorithmic mechanism on toy or analytic cases.",
+          "[INTERPRETATION] Applicability to real systems requires higher-fidelity models, real data and domain validation."
+        ],
+        "provenance": [
+          "prototype_path=/home/runner/work/research-forge-protein-biotech-site/research-forge-protein-biotech-site/source/prototypes/2612-48764",
+          "code_commit=c95e246",
+          "generated_by=research-forge reproduction auditor",
+          "llm_provider=mock (no cost)"
+        ],
+        "excluded": false,
+        "exclusion_reason": "",
+        "generated_at": "2026-12-31T15:07:52.542496Z",
+        "code_commit": "c95e246",
+        "generator_version": "research-forge-reproduction/1.0"
+      },
+      "validation": {
+        "paper_id": "2612.48764",
+        "prototype_path": "/home/runner/work/research-forge-protein-biotech-site/research-forge-protein-biotech-site/source/prototypes/2612-48764",
+        "status": "not_attempted",
+        "checks": [
+          {
+            "name": "test_identity_split_disjoint_and_bounded",
+            "passed": true,
+            "detail": "Split by sequence identity keeps train/test families disjoint"
+          },
+          {
+            "name": "test_window_feature_dimensions_and_sums",
+            "passed": true,
+            "detail": "Window features have one column per residue group and sum to <= 1"
+          },
+          {
+            "name": "test_secondary_structure_accuracy_above_baseline",
+            "passed": true,
+            "detail": "Windowed classifier beats the majority-class baseline on held-out families"
+          },
+          {
+            "name": "determinism_check",
+            "passed": true,
+            "detail": "Same seed and inputs produce identical measurements"
+          },
+          {
+            "name": "audit:evidence_paths_exist",
+            "passed": true,
+            "detail": "all evidence paths exist"
+          },
+          {
+            "name": "audit:verdict_consistency",
+            "passed": true,
+            "detail": "verdicts consistent with tolerance rules"
+          },
+          {
+            "name": "audit:no_promotional_language",
+            "passed": true,
+            "detail": "none found"
+          },
+          {
+            "name": "audit:markdown_from_json",
+            "passed": true,
+            "detail": "required sections present and claim values match JSON"
+          },
+          {
+            "name": "audit:reproduce_commands_status_stated",
+            "passed": true,
+            "detail": "stated"
+          },
+          {
+            "name": "audit:no_self_report_of_tuning",
+            "passed": true,
+            "detail": "tuning (if any) is logged and downgraded"
+          },
+          {
+            "name": "audit:sidecar_schema",
+            "passed": true,
+            "detail": "sidecar JSON validates against schema"
+          }
+        ],
+        "matched": [],
+        "not_matched": [
+          "C1: NOT ATTEMPTED",
+          "C2: NOT ATTEMPTED",
+          "C3: NOT ATTEMPTED",
+          "C4: NOT ATTEMPTED",
+          "C5: NOT ATTEMPTED",
+          "C6: NOT ATTEMPTED"
+        ],
+        "notes": "Overall verdict: NOT ATTEMPTED; confidence: Medium. No paper claim could be measured by the prototype; all scoped metrics are recorded as NOT ATTEMPTED. Biggest caveat: the prototype is toy/property-level and cannot test full-scale paper benchmarks.",
+        "seed": 0,
+        "duration_seconds": 0.764,
+        "log_path": "/home/runner/work/research-forge-protein-biotech-site/research-forge-protein-biotech-site/source/prototypes/2612-48764/logs/validation.log",
+        "ran_at": "2026-12-31T15:07:52.545360Z"
+      },
+      "files": [
+        "README.md",
+        "benchmark.py",
+        "demo.ipynb",
+        "requirements.txt",
+        "src/method.py",
+        "tests/test_method.py"
+      ],
+      "implementation_code": "\"\"\"Windowed secondary-structure (H/E/C) classifier on synthetic sequences with\nsplit-by-sequence-identity. Synthetic data only — BIOSAFETY: educational prototype.\n\"\"\"\nfrom __future__ import annotations\nimport numpy as np\n\nGROUPS = {\n    \"hydrophobic\": set(\"AVILMFWY\"),\n    \"polar\": set(\"STNQ\"),\n    \"charged\": set(\"DEKRH\"),\n    \"turn\": set(\"GPC\"),\n}\nLABELS = [\"H\", \"E\", \"C\"]\n\n\ndef make_sequences(n_families=16, variants=5, segments=3, seg_len=6, seed=0):\n    \"\"\"Generate synthetic sequences labeled H/E/C by segment; returns (seqs, labels, fams).\"\"\"\n    rng = np.random.default_rng(seed)\n    seqs, labels, fams = [], [], []\n    for fam in range(n_families):\n        template_seq, template_lab = [], []\n        for _ in range(segments):\n            lab = LABELS[fam % 3]\n            if lab == \"H\":\n                pool = list(\"AALMKE\")\n            elif lab == \"E\":\n                pool = list(\"VVIIYY\")\n            else:\n                pool = list(\"GGPPSN\")\n            template_seq.append(\"\".join(rng.choice(pool, size=seg_len)))\n            template_lab.extend([lab] * seg_len)\n        for _ in range(variants):\n            s = list(\"\".join(template_seq))\n            for pos in rng.choice(len(s), size=max(1, len(s) // 6), replace=False):\n                s[pos] = rng.choice(list(\"ACDEFGHIKLMNPQRSTVWY\"))\n            seqs.append(\"\".join(s))\n            labels.append(list(template_lab))\n            fams.append(fam)\n    return seqs, labels, np.array(fams)\n\n\ndef sequence_identity(a, b):\n    return sum(x == y for x, y in zip(a, b, strict=True)) / max(1, len(a))\n\n\ndef max_identity_between(seqs_a, seqs_b):\n    return max((sequence_identity(a, b) for a in seqs_a for b in seqs_b), default=0.0)\n\n\ndef split_by_identity(seqs, fams, n_test_families=3):\n    uniq = sorted(set(map(int, fams)))\n    test_f = set(uniq[:n_test_families])\n    tr = np.array([i for i, f in enumerate(fams) if int(f) not in test_f])\n    te = np.array([i for i, f in enumerate(fams) if int(f) in test_f])\n    return tr, te\n\n\ndef window_features(seq, window=5):\n    pad = window // 2\n    padded = \"G\" * pad + seq + \"G\" * pad\n    feats, labs = [], []\n    for i in range(len(seq)):\n        w = padded[i:i + window]\n        feats.append([sum(ch in g for ch in w) / window for g in GROUPS.values()])\n    return np.array(feats), labs\n\n\ndef featurize(seqs, labels):\n    X, y = [], []\n    for s, labs in zip(seqs, labels, strict=True):\n        f, _ = window_features(s)\n        X.append(f)\n        y.extend(labs)\n    return np.vstack(X), np.array(y)\n\n\nclass NearestCentroid:\n    def fit(self, X, y):\n        self.classes_ = sorted(set(y))\n        self.centroids_ = {c: X[y == c].mean(axis=0) for c in self.classes_}\n        return self\n\n    def predict(self, X):\n        dists = np.stack([np.linalg.norm(X - self.centroids_[c], axis=1) for c in self.classes_], axis=1)\n        return np.array(self.classes_)[np.argmin(dists, axis=1)]\n\n\ndef accuracy(y_true, y_pred):\n    return float(np.mean(np.asarray(y_true) == np.asarray(y_pred)))\n",
+      "tests_code": "import sys\nfrom pathlib import Path\nimport numpy as np\nsys.path.insert(0, str(Path(__file__).resolve().parents[1] / \"src\"))\nimport method\n\n\ndef test_identity_split_disjoint_and_bounded():\n    \"\"\"Split by sequence identity keeps train/test families disjoint\"\"\"\n    seqs, labels, fams = method.make_sequences(seed=0)\n    tr, te = method.split_by_identity(seqs, fams)\n    assert set(fams[tr]).isdisjoint(set(fams[te]))\n    assert method.max_identity_between([seqs[i] for i in tr], [seqs[i] for i in te]) <= 0.8\n\n\ndef test_window_feature_dimensions_and_sums():\n    \"\"\"Window features have one column per residue group and sum to <= 1\"\"\"\n    seqs, labels, _ = method.make_sequences(seed=0)\n    f, _ = method.window_features(seqs[0])\n    assert f.shape == (len(seqs[0]), 4)\n    assert np.all(f >= 0) and np.all(f.sum(axis=1) <= 1.0 + 1e-9)\n\n\ndef test_secondary_structure_accuracy_above_baseline():\n    \"\"\"Windowed classifier beats the majority-class baseline on held-out families\"\"\"\n    seqs, labels, fams = method.make_sequences(seed=0)\n    tr, te = method.split_by_identity(seqs, fams)\n    Xtr, ytr = method.featurize([seqs[i] for i in tr], [labels[i] for i in tr])\n    Xte, yte = method.featurize([seqs[i] for i in te], [labels[i] for i in te])\n    clf = method.NearestCentroid().fit(Xtr, ytr)\n    acc = method.accuracy(yte, clf.predict(Xte))\n    majority = max(np.mean(yte == c) for c in set(yte))\n    assert acc > majority and acc > 0.5\n",
+      "benchmark_code": "import argparse, json, sys\nfrom pathlib import Path\nimport numpy as np\nsys.path.insert(0, \"src\")\nimport method\n\ndef main():\n    ap = argparse.ArgumentParser(); ap.add_argument(\"--seeds\", type=int, default=5); ap.add_argument(\"--out\", default=\"results/measurements.json\")\n    a = ap.parse_args()\n    seqs, labels, fams = method.make_sequences(seed=0)\n    tr, te = method.split_by_identity(seqs, fams)\n    Xtr, ytr = method.featurize([seqs[i] for i in tr], [labels[i] for i in tr])\n    Xte, yte = method.featurize([seqs[i] for i in te], [labels[i] for i in te])\n    acc = method.accuracy(yte, method.NearestCentroid().fit(Xtr, ytr).predict(Xte))\n    max_id = method.max_identity_between([seqs[i] for i in tr], [seqs[i] for i in te])\n    out = {\"deterministic\": True, \"seeds\": list(range(a.seeds)),\n           \"measurements\": {\n               \"secondary_structure_accuracy\": {\"mean\": acc, \"std\": 0.0, \"n\": 1, \"deterministic\": True, \"aliases\": [\"accuracy\", \"q3 accuracy\"], \"evidence\": \"results/measurements.json\"},\n               \"max_train_test_sequence_identity\": {\"mean\": max_id, \"std\": 0.0, \"n\": 1, \"deterministic\": True, \"aliases\": [\"sequence identity\"], \"evidence\": \"results/measurements.json\"}},\n           \"properties\": [{\"name\": \"split_by_sequence_identity\", \"passed\": max_id <= 0.8}],\n           \"missing_inputs\": [\"Real public protein structure dataset not downloaded; synthetic data used.\"]}\n    Path(a.out).parent.mkdir(parents=True, exist_ok=True)\n    Path(a.out).write_text(json.dumps(out, indent=2))\nif __name__ == \"__main__\":\n    main()\n",
+      "requirements": "numpy>=2.0\npytest>=8.0\n",
+      "run_commands": [
+        "cd /home/runner/work/research-forge-protein-biotech-site/research-forge-protein-biotech-site/source/prototypes/2612-48764",
+        "PYTHONPATH=src python -m pytest tests -q",
+        "PYTHONPATH=src python benchmark.py --out results/measurements.json"
+      ]
+    },
+    {
       "slug": "2612-39698",
       "paper_id": "2612.39698",
       "title": "What Does Domain Knowledge Add to a Small Protein Language Model?",
@@ -1953,716 +2545,6 @@
       ]
     },
     {
-      "slug": "2612-37254",
-      "paper_id": "2612.37254",
-      "title": "AlphaSurf: On-the-Fly Surface Computations for Protein Representation Learning",
-      "template": "md_toy",
-      "status": "not_attempted",
-      "difficulty": 2,
-      "potential": 4,
-      "readme": "# AlphaSurf: On-the-Fly Surface Computations for Protein Representation Learning\n\n- **Paper:** [2612.37254](https://arxiv.org/abs/2612.37254v1)\n- **Prototype template:** `md_toy` — Toy Molecular Dynamics\n- **Generated:** 2026-12-23T14:42:38.011288+00:00\n\n## What\n\nVelocity-Verlet integration of a toy Lennard-Jones dimer/chain with energy-conservation checks.\n\nPipeline summary of the paper (original wording, from the abstract only):\n\n> The code is available at https://github.com/VictorGtn/AlphaSurf\n\n## Why\n\nThis prototype re-implements the core mathematical or algorithmic mechanism at\ntoy / property-test scale so that its behaviour can be tested against analytic\nlimits. It is **not** a full-scale reproduction of the paper's experiments.\n\n## How\n\n```bash\nPYTHONPATH=src python -m pytest tests -q\nPYTHONPATH=src python benchmark.py --out results/measurements.json\n```\n\nOpen `demo.ipynb` for a notebook walkthrough. Results are written to\n`results/measurements.json`; verification logs to `logs/validation.log`; the\naudited report to `REPRODUCTION_REPORT.md` + `reproduction_report.json`.\n\n## Assumptions\n\n- Dimensionless Lennard-Jones units.\n- Velocity-Verlet integrator with small timestep.\n- Energy conservation checked in unit tests.\n\n\n## Tool stack (domain)\n\nBiopython, RDKit, OpenMM, PyTorch, ESM/OpenFold wrappers (optional, check licenses), scanpy\n\n## Notices\n\n- BIOSAFETY NOTICE: prototypes are educational, use synthetic/public data, and must never be used to enhance pathogen transmissibility or virulence, design toxins, or evade biosecurity screening.\n- Benchmark on public datasets with split-by-sequence-identity to avoid leakage.\n- BIOSAFETY: educational physics simulation only; no biological or chemical protocols.\n\n\n## Reproduction status\n\nSee `REPRODUCTION_REPORT.md`. Verdicts are generated only from measured artifacts\nand pre-declared tolerances; out-of-scope paper claims are marked NOT ATTEMPTED.\n",
-      "report_md": "# Reproduction Report: AlphaSurf: On-the-Fly Surface Computations for Protein Representation Learning\n\n## 0. Summary\n\nOverall verdict: NOT ATTEMPTED; confidence: Medium. No paper claim could be measured by the prototype; all scoped metrics are recorded as NOT ATTEMPTED. Biggest caveat: the prototype is toy/property-level and cannot test full-scale paper benchmarks.\n\n## 1. Metadata\n\n- Paper id: 2612.37254\n- URL: https://arxiv.org/abs/2612.37254v1\n- Version/date: 2026-12-22\n- Report date: 2026-12-23T14:42:39.682207+00:00\n- Prototype commit: 967e9a1\n- Generator: research-forge-reproduction/1.0\n- Report JSON: reproduction_report.json (report_version 1.0)\n\n## 2. Scope\n\nClaims in scope and out of scope (see table in section 3). \"Reproduction\" here means a toy/property-level re-implementation tested against analytic limits and, where a metric matches, the paper-reported value.\n\n- C1 [OUT OF SCOPE] qualitative result: NOT ATTEMPTED: no numeric paper claim was extractable from the abstract; prototype only verifies implementation properties.\n\n## 3. Results vs Paper\n\n| Claim ID | Metric | [PAPER] value (+source) | [MEASURED] mean ± std (n runs) | Tolerance rule | Delta | Verdict | Evidence file |\n|---|---|---|---|---|---|---|---|\n| C1 | qualitative result | [PAPER] The code is available at https://github.com/VictorGtn/AlphaSurf (https://arxiv.org/abs/2612.37254v1) | [MEASURED] NOT RUN | — | — | NOT ATTEMPTED | — |\n\nNo figure is generated for a claim with no measured value.\n\n## 4. Verification Tests\n\n| Test | What it checks | Result | Command |\n|---|---|---|---|\n| test_equilibrium_separation_zero_force | Lennard-Jones force is zero at r = 2^(1/6) sigma (potential minimum) | PASS | PYTHONPATH=src python -m pytest tests -q |\n| test_force_is_negative_potential_gradient | Numerical -dV/dr matches the analytic Lennard-Jones force | PASS | PYTHONPATH=src python -m pytest tests -q |\n| test_energy_conservation_velocity_verlet | Total energy drift is small over 500 steps of velocity-Verlet | PASS | PYTHONPATH=src python -m pytest tests -q |\n| test_forces_are_newton_third_law | Forces on two particles are equal and opposite | PASS | PYTHONPATH=src python -m pytest tests -q |\n| determinism_check | Same seed and inputs produce identical measurements | PASS | python benchmark.py --out results/measurements.repeat.json |\n\n## 5. Implementation Fidelity\n\n| Item | Status | Note |\n|---|---|---|\n| Full paper text | Omitted | Abstract + structured summary only in the offline pipeline |\n| Official reference code | Not compared | No reference code was executed in this run |\n\n## 6. Deviations Log\n\n- No tuning toward target values was performed. No deviations logged beyond the toy-scale scope stated in section 2.\n\n## 7. Failure & Discrepancy Analysis\n\n- No claim is currently in a failing/inconclusive state; out-of-scope claims are listed as NOT ATTEMPTED.\n\n## 8. Experimental Environment\n\n- OS: Linux 7.0.0-1024-azure\n- Python: 3.12.16\n- Packages: numpy=2.5.5, pytest=9.2.0, pydantic=2.14.4\n- Hardware: x86_64; CPUs=4\n- Seeds: [0, 1, 2, 3, 4]\n- Total runtime: 1.246 s; approximate cost: $0.00\n\n## 9. How to Reproduce\n\n```bash\ncd /home/runner/work/research-forge-protein-biotech-site/research-forge-protein-biotech-site/source/prototypes/2612-37254\nPYTHONPATH=src python -m pytest tests -q\nPYTHONPATH=src python benchmark.py --out results/measurements.json\n```\n\nCommands were verified by execution.\n\n## 10. Limitations & Threats to Validity\n\n- This is a property-level / toy-scale prototype, not a full-scale benchmark reproduction.\n- The paper's full datasets, compute budget and proprietary details were not available.\n- The abstract is the only paper text used by the offline summarizer; full-text details may be missing.\n- Domain notice: NOTICE: BIOSAFETY NOTICE: prototypes are educational, use synthetic/public data, and must never be used to enhance pathogen transmissibility or virulence, design toxins, or evade biosecurity screening.\n- Domain notice: NOTICE: Benchmark on public datasets with split-by-sequence-identity to avoid leakage.\n\n## 11. Application Notes\n\n- [INTERPRETATION] The implementation demonstrates the core mathematical/algorithmic mechanism on toy or analytic cases.\n- [INTERPRETATION] Applicability to real systems requires higher-fidelity models, real data and domain validation.\n\n## 12. Provenance & Audit Trail\n\n- prototype_path=/home/runner/work/research-forge-protein-biotech-site/research-forge-protein-biotech-site/source/prototypes/2612-37254\n- code_commit=967e9a1\n- generated_by=research-forge reproduction auditor\n- llm_provider=mock (no cost)\n- Missing input: Full paper text (PDF) was not downloaded; abstract + metadata only.\n- Missing input: Official reference code was not executed.\n- Missing input: NOTICE: BIOSAFETY NOTICE: prototypes are educational, use synthetic/public data, and must never be used to enhance pathogen transmissibility or virulence, design toxins, or evade biosecurity screening.\n- Missing input: NOTICE: Benchmark on public datasets with split-by-sequence-identity to avoid leakage.\n",
-      "report_json": {
-        "paper_id": "2612.37254",
-        "report_version": "1.0",
-        "paper_title": "AlphaSurf: On-the-Fly Surface Computations for Protein Representation Learning",
-        "paper_url": "https://arxiv.org/abs/2612.37254v1",
-        "paper_version": "2026-12-22",
-        "overall_verdict": "NOT ATTEMPTED",
-        "confidence": "Medium",
-        "confidence_reasons": [
-          "One or more paper claims are out of scope for the toy/property-level prototype."
-        ],
-        "summary": "Overall verdict: NOT ATTEMPTED; confidence: Medium. No paper claim could be measured by the prototype; all scoped metrics are recorded as NOT ATTEMPTED. Biggest caveat: the prototype is toy/property-level and cannot test full-scale paper benchmarks.",
-        "claims": [
-          {
-            "id": "C1",
-            "text": "The code is available at https://github.com/VictorGtn/AlphaSurf",
-            "metric": "qualitative result",
-            "paper_value": "The code is available at https://github.com/VictorGtn/AlphaSurf",
-            "paper_source": "https://arxiv.org/abs/2612.37254v1",
-            "conditions": "abstract only",
-            "in_scope": false,
-            "out_of_scope_reason": "NOT ATTEMPTED: no numeric paper claim was extractable from the abstract; prototype only verifies implementation properties.",
-            "tolerance_rule": "",
-            "measured_mean": null,
-            "measured_std": null,
-            "n_runs": 0,
-            "delta": null,
-            "verdict": "NOT ATTEMPTED",
-            "evidence_paths": [],
-            "notes": ""
-          }
-        ],
-        "deviations": [],
-        "environment": {
-          "os": "Linux 7.0.0-1024-azure",
-          "python": "3.12.16",
-          "packages": {
-            "numpy": "2.5.5",
-            "pytest": "9.2.0",
-            "pydantic": "2.14.4"
-          },
-          "hardware": "x86_64; CPUs=4",
-          "seeds": [
-            0,
-            1,
-            2,
-            3,
-            4
-          ],
-          "dataset_versions": {},
-          "total_runtime_s": 1.246,
-          "cost_usd": 0.0,
-          "lock_file_hash": "",
-          "container_image": ""
-        },
-        "tests": [
-          {
-            "name": "test_equilibrium_separation_zero_force",
-            "what_it_checks": "Lennard-Jones force is zero at r = 2^(1/6) sigma (potential minimum)",
-            "status": "PASS",
-            "command": "PYTHONPATH=src python -m pytest tests -q",
-            "evidence_paths": [
-              "logs/junit.xml",
-              "logs/validation.log"
-            ]
-          },
-          {
-            "name": "test_force_is_negative_potential_gradient",
-            "what_it_checks": "Numerical -dV/dr matches the analytic Lennard-Jones force",
-            "status": "PASS",
-            "command": "PYTHONPATH=src python -m pytest tests -q",
-            "evidence_paths": [
-              "logs/junit.xml",
-              "logs/validation.log"
-            ]
-          },
-          {
-            "name": "test_energy_conservation_velocity_verlet",
-            "what_it_checks": "Total energy drift is small over 500 steps of velocity-Verlet",
-            "status": "PASS",
-            "command": "PYTHONPATH=src python -m pytest tests -q",
-            "evidence_paths": [
-              "logs/junit.xml",
-              "logs/validation.log"
-            ]
-          },
-          {
-            "name": "test_forces_are_newton_third_law",
-            "what_it_checks": "Forces on two particles are equal and opposite",
-            "status": "PASS",
-            "command": "PYTHONPATH=src python -m pytest tests -q",
-            "evidence_paths": [
-              "logs/junit.xml",
-              "logs/validation.log"
-            ]
-          },
-          {
-            "name": "determinism_check",
-            "what_it_checks": "Same seed and inputs produce identical measurements",
-            "status": "PASS",
-            "command": "python benchmark.py --out results/measurements.repeat.json",
-            "evidence_paths": [
-              "logs/validation.log",
-              "results/measurements.json"
-            ]
-          }
-        ],
-        "missing_inputs": [
-          "Full paper text (PDF) was not downloaded; abstract + metadata only.",
-          "Official reference code was not executed.",
-          "NOTICE: BIOSAFETY NOTICE: prototypes are educational, use synthetic/public data, and must never be used to enhance pathogen transmissibility or virulence, design toxins, or evade biosecurity screening.",
-          "NOTICE: Benchmark on public datasets with split-by-sequence-identity to avoid leakage."
-        ],
-        "how_to_reproduce": [
-          "cd /home/runner/work/research-forge-protein-biotech-site/research-forge-protein-biotech-site/source/prototypes/2612-37254",
-          "PYTHONPATH=src python -m pytest tests -q",
-          "PYTHONPATH=src python benchmark.py --out results/measurements.json"
-        ],
-        "reproduction_commands_verified": true,
-        "limitations": [
-          "This is a property-level / toy-scale prototype, not a full-scale benchmark reproduction.",
-          "The paper's full datasets, compute budget and proprietary details were not available.",
-          "The abstract is the only paper text used by the offline summarizer; full-text details may be missing.",
-          "Domain notice: NOTICE: BIOSAFETY NOTICE: prototypes are educational, use synthetic/public data, and must never be used to enhance pathogen transmissibility or virulence, design toxins, or evade biosecurity screening.",
-          "Domain notice: NOTICE: Benchmark on public datasets with split-by-sequence-identity to avoid leakage."
-        ],
-        "application_notes": [
-          "[INTERPRETATION] The implementation demonstrates the core mathematical/algorithmic mechanism on toy or analytic cases.",
-          "[INTERPRETATION] Applicability to real systems requires higher-fidelity models, real data and domain validation."
-        ],
-        "provenance": [
-          "prototype_path=/home/runner/work/research-forge-protein-biotech-site/research-forge-protein-biotech-site/source/prototypes/2612-37254",
-          "code_commit=967e9a1",
-          "generated_by=research-forge reproduction auditor",
-          "llm_provider=mock (no cost)"
-        ],
-        "excluded": false,
-        "exclusion_reason": "",
-        "generated_at": "2026-12-23T14:42:39.682207Z",
-        "code_commit": "967e9a1",
-        "generator_version": "research-forge-reproduction/1.0"
-      },
-      "validation": {
-        "paper_id": "2612.37254",
-        "prototype_path": "/home/runner/work/research-forge-protein-biotech-site/research-forge-protein-biotech-site/source/prototypes/2612-37254",
-        "status": "not_attempted",
-        "checks": [
-          {
-            "name": "test_equilibrium_separation_zero_force",
-            "passed": true,
-            "detail": "Lennard-Jones force is zero at r = 2^(1/6) sigma (potential minimum)"
-          },
-          {
-            "name": "test_force_is_negative_potential_gradient",
-            "passed": true,
-            "detail": "Numerical -dV/dr matches the analytic Lennard-Jones force"
-          },
-          {
-            "name": "test_energy_conservation_velocity_verlet",
-            "passed": true,
-            "detail": "Total energy drift is small over 500 steps of velocity-Verlet"
-          },
-          {
-            "name": "test_forces_are_newton_third_law",
-            "passed": true,
-            "detail": "Forces on two particles are equal and opposite"
-          },
-          {
-            "name": "determinism_check",
-            "passed": true,
-            "detail": "Same seed and inputs produce identical measurements"
-          },
-          {
-            "name": "audit:evidence_paths_exist",
-            "passed": true,
-            "detail": "all evidence paths exist"
-          },
-          {
-            "name": "audit:verdict_consistency",
-            "passed": true,
-            "detail": "verdicts consistent with tolerance rules"
-          },
-          {
-            "name": "audit:no_promotional_language",
-            "passed": true,
-            "detail": "none found"
-          },
-          {
-            "name": "audit:markdown_from_json",
-            "passed": true,
-            "detail": "required sections present and claim values match JSON"
-          },
-          {
-            "name": "audit:reproduce_commands_status_stated",
-            "passed": true,
-            "detail": "stated"
-          },
-          {
-            "name": "audit:no_self_report_of_tuning",
-            "passed": true,
-            "detail": "tuning (if any) is logged and downgraded"
-          },
-          {
-            "name": "audit:sidecar_schema",
-            "passed": true,
-            "detail": "sidecar JSON validates against schema"
-          }
-        ],
-        "matched": [],
-        "not_matched": [
-          "C1: NOT ATTEMPTED"
-        ],
-        "notes": "Overall verdict: NOT ATTEMPTED; confidence: Medium. No paper claim could be measured by the prototype; all scoped metrics are recorded as NOT ATTEMPTED. Biggest caveat: the prototype is toy/property-level and cannot test full-scale paper benchmarks.",
-        "seed": 0,
-        "duration_seconds": 1.246,
-        "log_path": "/home/runner/work/research-forge-protein-biotech-site/research-forge-protein-biotech-site/source/prototypes/2612-37254/logs/validation.log",
-        "ran_at": "2026-12-23T14:42:39.684520Z"
-      },
-      "files": [
-        "README.md",
-        "benchmark.py",
-        "demo.ipynb",
-        "requirements.txt",
-        "src/method.py",
-        "tests/test_method.py"
-      ],
-      "implementation_code": "\"\"\"Velocity-Verlet integration of a toy Lennard-Jones particle system (dimensionless units).\nEducational physics simulation — BIOSAFETY: no biological protocols.\n\"\"\"\nfrom __future__ import annotations\nimport numpy as np\n\nEPSILON = 1.0\nSIGMA = 1.0\nMASS = 1.0\n\n\ndef lj_potential(r):\n    sr6 = (SIGMA / r) ** 6\n    return 4.0 * EPSILON * (sr6 * sr6 - sr6)\n\n\ndef lj_force_magnitude(r):\n    \"\"\"Radial force magnitude F(r) = -dV/dr (positive = repulsive).\"\"\"\n    sr6 = (SIGMA / r) ** 6\n    return 24.0 * EPSILON / r * (2.0 * sr6 * sr6 - sr6)\n\n\ndef total_energy(pos, vel):\n    pe = 0.0\n    n = len(pos)\n    for i in range(n):\n        for j in range(i + 1, n):\n            r = float(np.linalg.norm(pos[i] - pos[j]))\n            pe += lj_potential(r)\n    ke = 0.5 * MASS * float(np.sum(vel * vel))\n    return ke + pe, ke, pe\n\n\ndef forces(pos):\n    f = np.zeros_like(pos)\n    n = len(pos)\n    for i in range(n):\n        for j in range(n):\n            if i == j:\n                continue\n            d = pos[i] - pos[j]\n            r = float(np.linalg.norm(d))\n            fmag = lj_force_magnitude(r)\n            f[i] += fmag * d / r\n    return f\n\n\ndef velocity_verlet(pos, vel, dt=0.002, steps=500):\n    pos = np.asarray(pos, dtype=float).copy()\n    vel = np.asarray(vel, dtype=float).copy()\n    f = forces(pos)\n    energies = [total_energy(pos, vel)[0]]\n    for _ in range(steps):\n        vel = vel + 0.5 * dt * f / MASS\n        pos = pos + dt * vel\n        f = forces(pos)\n        vel = vel + 0.5 * dt * f / MASS\n        energies.append(total_energy(pos, vel)[0])\n    return pos, vel, np.array(energies)\n\n\ndef dimer_initial(separation=1.12):\n    pos = np.array([[0.0, 0.0, 0.0], [separation, 0.0, 0.0]])\n    vel = np.array([[0.0, 0.0, 0.0], [0.0, 0.0, 0.0]])\n    return pos, vel\n",
-      "tests_code": "import sys\nfrom pathlib import Path\nimport numpy as np\nsys.path.insert(0, str(Path(__file__).resolve().parents[1] / \"src\"))\nimport method\n\n\ndef test_equilibrium_separation_zero_force():\n    \"\"\"Lennard-Jones force is zero at r = 2^(1/6) sigma (potential minimum)\"\"\"\n    r_eq = 2.0 ** (1.0 / 6.0)\n    assert abs(method.lj_force_magnitude(r_eq)) < 1e-9\n    assert method.lj_potential(r_eq) < -0.99\n    assert abs(method.lj_potential(1.0)) < 1e-12\n\n\ndef test_force_is_negative_potential_gradient():\n    \"\"\"Numerical -dV/dr matches the analytic Lennard-Jones force\"\"\"\n    r = 1.3\n    h = 1e-6\n    numeric = -(method.lj_potential(r + h) - method.lj_potential(r - h)) / (2 * h)\n    assert abs(numeric - method.lj_force_magnitude(r)) < 1e-5\n\n\ndef test_energy_conservation_velocity_verlet():\n    \"\"\"Total energy drift is small over 500 steps of velocity-Verlet\"\"\"\n    pos, vel = method.dimer_initial(separation=1.2)\n    # give them relative velocity to oscillate\n    vel[0] = [0.0, 0.3, 0.0]; vel[1] = [0.0, -0.3, 0.0]\n    _p, _v, energies = method.velocity_verlet(pos, vel, dt=0.001, steps=1000)\n    drift = abs(energies[-1] - energies[0]) / max(abs(energies[0]), 1e-9)\n    assert drift < 1e-3\n\n\ndef test_forces_are_newton_third_law():\n    \"\"\"Forces on two particles are equal and opposite\"\"\"\n    f = method.forces(method.dimer_initial(1.3)[0])\n    assert np.allclose(f[0], -f[1])\n",
-      "benchmark_code": "import argparse, json, sys\nfrom pathlib import Path\nimport numpy as np\nsys.path.insert(0, \"src\")\nimport method\n\ndef main():\n    ap = argparse.ArgumentParser(); ap.add_argument(\"--seeds\", type=int, default=5); ap.add_argument(\"--out\", default=\"results/measurements.json\")\n    a = ap.parse_args()\n    pos, vel = method.dimer_initial(1.2)\n    vel[0] = [0.0, 0.3, 0.0]; vel[1] = [0.0, -0.3, 0.0]\n    _p, _v, energies = method.velocity_verlet(pos, vel, dt=0.001, steps=1000)\n    drift = abs(energies[-1] - energies[0]) / max(abs(energies[0]), 1e-9)\n    r_eq = 2.0 ** (1.0 / 6.0)\n    out = {\"deterministic\": True, \"seeds\": list(range(a.seeds)),\n           \"measurements\": {\n               \"relative_energy_drift\": {\"mean\": float(drift), \"std\": 0.0, \"n\": 1, \"deterministic\": True, \"aliases\": [\"energy drift\", \"drift\"], \"evidence\": \"results/measurements.json\"},\n               \"equilibrium_distance\": {\"mean\": float(r_eq), \"std\": 0.0, \"n\": 1, \"deterministic\": True, \"aliases\": [\"equilibrium separation\"], \"evidence\": \"results/measurements.json\"}},\n           \"properties\": [{\"name\": \"energy_conservation\", \"passed\": bool(drift < 1e-3)}]}\n    Path(a.out).parent.mkdir(parents=True, exist_ok=True)\n    Path(a.out).write_text(json.dumps(out, indent=2))\nif __name__ == \"__main__\":\n    main()\n",
-      "requirements": "numpy>=2.0\npytest>=8.0\n",
-      "run_commands": [
-        "cd /home/runner/work/research-forge-protein-biotech-site/research-forge-protein-biotech-site/source/prototypes/2612-37254",
-        "PYTHONPATH=src python -m pytest tests -q",
-        "PYTHONPATH=src python benchmark.py --out results/measurements.json"
-      ]
-    },
-    {
-      "slug": "10-64898-2026-12-15-773945",
-      "paper_id": "10-64898-2026-12-15-773945",
-      "title": "RFviewJS: an all-in-one library for RNA secondary structure interactive drawing with chemical probing and covariation annotations",
-      "template": "secondary_structure",
-      "status": "not_attempted",
-      "difficulty": 2,
-      "potential": 5,
-      "readme": "# RFviewJS: an all-in-one library for RNA secondary structure interactive drawing with chemical probing and covariation annotations\n\n- **Paper:** [10-64898-2026-12-15-773945](https://www.biorxiv.org/content/10.64898/2026.12.15.773945v1)\n- **Prototype template:** `secondary_structure` — Secondary Structure Predictor\n- **Generated:** 2026-12-22T14:52:58.777629+00:00\n\n## What\n\nWindowed sequence classifier predicting synthetic H/E/C secondary-structure labels with sequence-identity-aware splits.\n\nPipeline summary of the paper (original wording, from the abstract only):\n\n> Here we introduce RFviewJS, a self-contained, zero-dependency JavaScript library capable of rendering interactive RNA secondary structures with support for multiple file formats (dot-bracket, CT and Stockholm), chemical probing reactivity data, consensus structure from multiple sequence alignments, base-pair and helix-level covariation annotation, pseudoknot rendering, RNA 3D motif annotation, animated transitions between alternative secondary structures for the same RNA, and direct fetching of Rfam family alignments.\n\n## Why\n\nThis prototype re-implements the core mathematical or algorithmic mechanism at\ntoy / property-test scale so that its behaviour can be tested against analytic\nlimits. It is **not** a full-scale reproduction of the paper's experiments.\n\n## How\n\n```bash\nPYTHONPATH=src python -m pytest tests -q\nPYTHONPATH=src python benchmark.py --out results/measurements.json\n```\n\nOpen `demo.ipynb` for a notebook walkthrough. Results are written to\n`results/measurements.json`; verification logs to `logs/validation.log`; the\naudited report to `REPRODUCTION_REPORT.md` + `reproduction_report.json`.\n\n## Assumptions\n\n- Synthetic sequence/structure data with toy labeling rule.\n- Simple windowed nearest-centroid or logistic model.\n- Split by sequence identity, not random.\n\n\n## Tool stack (domain)\n\nBiopython, RDKit, OpenMM, PyTorch, ESM/OpenFold wrappers (optional, check licenses), scanpy\n\n## Notices\n\n- BIOSAFETY NOTICE: prototypes are educational, use synthetic/public data, and must never be used to enhance pathogen transmissibility or virulence, design toxins, or evade biosecurity screening.\n- Benchmark on public datasets with split-by-sequence-identity to avoid leakage.\n- BIOSAFETY: educational prototype on synthetic data only; no pathogen, toxin, or virulence-related design.\n\n\n## Reproduction status\n\nSee `REPRODUCTION_REPORT.md`. Verdicts are generated only from measured artifacts\nand pre-declared tolerances; out-of-scope paper claims are marked NOT ATTEMPTED.\n",
-      "report_md": "# Reproduction Report: RFviewJS: an all-in-one library for RNA secondary structure interactive drawing with chemical probing and covariation annotations\n\n## 0. Summary\n\nOverall verdict: NOT ATTEMPTED; confidence: Medium. No paper claim could be measured by the prototype; all scoped metrics are recorded as NOT ATTEMPTED. Biggest caveat: the prototype is toy/property-level and cannot test full-scale paper benchmarks.\n\n## 1. Metadata\n\n- Paper id: 10-64898-2026-12-15-773945\n- URL: https://www.biorxiv.org/content/10.64898/2026.12.15.773945v1\n- Version/date: 2026-12-19\n- Report date: 2026-12-22T14:52:59.547380+00:00\n- Prototype commit: 5305778\n- Generator: research-forge-reproduction/1.0\n- Report JSON: reproduction_report.json (report_version 1.0)\n\n## 2. Scope\n\nClaims in scope and out of scope (see table in section 3). \"Reproduction\" here means a toy/property-level re-implementation tested against analytic limits and, where a metric matches, the paper-reported value.\n\n- C1 [OUT OF SCOPE] qualitative result: NOT ATTEMPTED: no numeric paper claim was extractable from the abstract; prototype only verifies implementation properties.\n\n## 3. Results vs Paper\n\n| Claim ID | Metric | [PAPER] value (+source) | [MEASURED] mean ± std (n runs) | Tolerance rule | Delta | Verdict | Evidence file |\n|---|---|---|---|---|---|---|---|\n| C1 | qualitative result | [PAPER] Here we introduce RFviewJS, a self-contained, zero-dependency JavaScript library capable of rendering interactive RNA secondary structures with support for multiple file formats (dot-bracket, CT and S (https://www.biorxiv.org/content/10.64898/2026.12.15.773945v1) | [MEASURED] NOT RUN | — | — | NOT ATTEMPTED | — |\n\nNo figure is generated for a claim with no measured value.\n\n## 4. Verification Tests\n\n| Test | What it checks | Result | Command |\n|---|---|---|---|\n| test_identity_split_disjoint_and_bounded | Split by sequence identity keeps train/test families disjoint | PASS | PYTHONPATH=src python -m pytest tests -q |\n| test_window_feature_dimensions_and_sums | Window features have one column per residue group and sum to <= 1 | PASS | PYTHONPATH=src python -m pytest tests -q |\n| test_secondary_structure_accuracy_above_baseline | Windowed classifier beats the majority-class baseline on held-out families | PASS | PYTHONPATH=src python -m pytest tests -q |\n| determinism_check | Same seed and inputs produce identical measurements | PASS | python benchmark.py --out results/measurements.repeat.json |\n\n## 5. Implementation Fidelity\n\n| Item | Status | Note |\n|---|---|---|\n| Full paper text | Omitted | Abstract + structured summary only in the offline pipeline |\n| Official reference code | Not compared | No reference code was executed in this run |\n\n## 6. Deviations Log\n\n- No tuning toward target values was performed. No deviations logged beyond the toy-scale scope stated in section 2.\n\n## 7. Failure & Discrepancy Analysis\n\n- No claim is currently in a failing/inconclusive state; out-of-scope claims are listed as NOT ATTEMPTED.\n\n## 8. Experimental Environment\n\n- OS: Linux 7.0.0-1024-azure\n- Python: 3.12.16\n- Packages: numpy=2.5.5, pytest=9.2.0, pydantic=2.14.4\n- Hardware: x86_64; CPUs=4\n- Seeds: [0, 1, 2, 3, 4]\n- Total runtime: 0.761 s; approximate cost: $0.00\n\n## 9. How to Reproduce\n\n```bash\ncd /home/runner/work/research-forge-protein-biotech-site/research-forge-protein-biotech-site/source/prototypes/10-64898-2026-12-15-773945\nPYTHONPATH=src python -m pytest tests -q\nPYTHONPATH=src python benchmark.py --out results/measurements.json\n```\n\nCommands were verified by execution.\n\n## 10. Limitations & Threats to Validity\n\n- This is a property-level / toy-scale prototype, not a full-scale benchmark reproduction.\n- The paper's full datasets, compute budget and proprietary details were not available.\n- The abstract is the only paper text used by the offline summarizer; full-text details may be missing.\n- Domain notice: NOTICE: BIOSAFETY NOTICE: prototypes are educational, use synthetic/public data, and must never be used to enhance pathogen transmissibility or virulence, design toxins, or evade biosecurity screening.\n- Domain notice: NOTICE: Benchmark on public datasets with split-by-sequence-identity to avoid leakage.\n\n## 11. Application Notes\n\n- [INTERPRETATION] The implementation demonstrates the core mathematical/algorithmic mechanism on toy or analytic cases.\n- [INTERPRETATION] Applicability to real systems requires higher-fidelity models, real data and domain validation.\n\n## 12. Provenance & Audit Trail\n\n- prototype_path=/home/runner/work/research-forge-protein-biotech-site/research-forge-protein-biotech-site/source/prototypes/10-64898-2026-12-15-773945\n- code_commit=5305778\n- generated_by=research-forge reproduction auditor\n- llm_provider=mock (no cost)\n- Missing input: Full paper text (PDF) was not downloaded; abstract + metadata only.\n- Missing input: Official reference code was not executed.\n- Missing input: Real public protein structure dataset not downloaded; synthetic data used.\n- Missing input: NOTICE: BIOSAFETY NOTICE: prototypes are educational, use synthetic/public data, and must never be used to enhance pathogen transmissibility or virulence, design toxins, or evade biosecurity screening.\n- Missing input: NOTICE: Benchmark on public datasets with split-by-sequence-identity to avoid leakage.\n",
-      "report_json": {
-        "paper_id": "10-64898-2026-12-15-773945",
-        "report_version": "1.0",
-        "paper_title": "RFviewJS: an all-in-one library for RNA secondary structure interactive drawing with chemical probing and covariation annotations",
-        "paper_url": "https://www.biorxiv.org/content/10.64898/2026.12.15.773945v1",
-        "paper_version": "2026-12-19",
-        "overall_verdict": "NOT ATTEMPTED",
-        "confidence": "Medium",
-        "confidence_reasons": [
-          "One or more paper claims are out of scope for the toy/property-level prototype."
-        ],
-        "summary": "Overall verdict: NOT ATTEMPTED; confidence: Medium. No paper claim could be measured by the prototype; all scoped metrics are recorded as NOT ATTEMPTED. Biggest caveat: the prototype is toy/property-level and cannot test full-scale paper benchmarks.",
-        "claims": [
-          {
-            "id": "C1",
-            "text": "Here we introduce RFviewJS, a self-contained, zero-dependency JavaScript library capable of rendering interactive RNA secondary structures with support for multiple file formats (dot-bracket, CT and Stockholm), chemical probing reactivity data, consensus structure from multiple sequence alignments, ",
-            "metric": "qualitative result",
-            "paper_value": "Here we introduce RFviewJS, a self-contained, zero-dependency JavaScript library capable of rendering interactive RNA secondary structures with support for multiple file formats (dot-bracket, CT and S",
-            "paper_source": "https://www.biorxiv.org/content/10.64898/2026.12.15.773945v1",
-            "conditions": "abstract only",
-            "in_scope": false,
-            "out_of_scope_reason": "NOT ATTEMPTED: no numeric paper claim was extractable from the abstract; prototype only verifies implementation properties.",
-            "tolerance_rule": "",
-            "measured_mean": null,
-            "measured_std": null,
-            "n_runs": 0,
-            "delta": null,
-            "verdict": "NOT ATTEMPTED",
-            "evidence_paths": [],
-            "notes": ""
-          }
-        ],
-        "deviations": [],
-        "environment": {
-          "os": "Linux 7.0.0-1024-azure",
-          "python": "3.12.16",
-          "packages": {
-            "numpy": "2.5.5",
-            "pytest": "9.2.0",
-            "pydantic": "2.14.4"
-          },
-          "hardware": "x86_64; CPUs=4",
-          "seeds": [
-            0,
-            1,
-            2,
-            3,
-            4
-          ],
-          "dataset_versions": {},
-          "total_runtime_s": 0.761,
-          "cost_usd": 0.0,
-          "lock_file_hash": "",
-          "container_image": ""
-        },
-        "tests": [
-          {
-            "name": "test_identity_split_disjoint_and_bounded",
-            "what_it_checks": "Split by sequence identity keeps train/test families disjoint",
-            "status": "PASS",
-            "command": "PYTHONPATH=src python -m pytest tests -q",
-            "evidence_paths": [
-              "logs/junit.xml",
-              "logs/validation.log"
-            ]
-          },
-          {
-            "name": "test_window_feature_dimensions_and_sums",
-            "what_it_checks": "Window features have one column per residue group and sum to <= 1",
-            "status": "PASS",
-            "command": "PYTHONPATH=src python -m pytest tests -q",
-            "evidence_paths": [
-              "logs/junit.xml",
-              "logs/validation.log"
-            ]
-          },
-          {
-            "name": "test_secondary_structure_accuracy_above_baseline",
-            "what_it_checks": "Windowed classifier beats the majority-class baseline on held-out families",
-            "status": "PASS",
-            "command": "PYTHONPATH=src python -m pytest tests -q",
-            "evidence_paths": [
-              "logs/junit.xml",
-              "logs/validation.log"
-            ]
-          },
-          {
-            "name": "determinism_check",
-            "what_it_checks": "Same seed and inputs produce identical measurements",
-            "status": "PASS",
-            "command": "python benchmark.py --out results/measurements.repeat.json",
-            "evidence_paths": [
-              "logs/validation.log",
-              "results/measurements.json"
-            ]
-          }
-        ],
-        "missing_inputs": [
-          "Full paper text (PDF) was not downloaded; abstract + metadata only.",
-          "Official reference code was not executed.",
-          "Real public protein structure dataset not downloaded; synthetic data used.",
-          "NOTICE: BIOSAFETY NOTICE: prototypes are educational, use synthetic/public data, and must never be used to enhance pathogen transmissibility or virulence, design toxins, or evade biosecurity screening.",
-          "NOTICE: Benchmark on public datasets with split-by-sequence-identity to avoid leakage."
-        ],
-        "how_to_reproduce": [
-          "cd /home/runner/work/research-forge-protein-biotech-site/research-forge-protein-biotech-site/source/prototypes/10-64898-2026-12-15-773945",
-          "PYTHONPATH=src python -m pytest tests -q",
-          "PYTHONPATH=src python benchmark.py --out results/measurements.json"
-        ],
-        "reproduction_commands_verified": true,
-        "limitations": [
-          "This is a property-level / toy-scale prototype, not a full-scale benchmark reproduction.",
-          "The paper's full datasets, compute budget and proprietary details were not available.",
-          "The abstract is the only paper text used by the offline summarizer; full-text details may be missing.",
-          "Domain notice: NOTICE: BIOSAFETY NOTICE: prototypes are educational, use synthetic/public data, and must never be used to enhance pathogen transmissibility or virulence, design toxins, or evade biosecurity screening.",
-          "Domain notice: NOTICE: Benchmark on public datasets with split-by-sequence-identity to avoid leakage."
-        ],
-        "application_notes": [
-          "[INTERPRETATION] The implementation demonstrates the core mathematical/algorithmic mechanism on toy or analytic cases.",
-          "[INTERPRETATION] Applicability to real systems requires higher-fidelity models, real data and domain validation."
-        ],
-        "provenance": [
-          "prototype_path=/home/runner/work/research-forge-protein-biotech-site/research-forge-protein-biotech-site/source/prototypes/10-64898-2026-12-15-773945",
-          "code_commit=5305778",
-          "generated_by=research-forge reproduction auditor",
-          "llm_provider=mock (no cost)"
-        ],
-        "excluded": false,
-        "exclusion_reason": "",
-        "generated_at": "2026-12-22T14:52:59.547380Z",
-        "code_commit": "5305778",
-        "generator_version": "research-forge-reproduction/1.0"
-      },
-      "validation": {
-        "paper_id": "10-64898-2026-12-15-773945",
-        "prototype_path": "/home/runner/work/research-forge-protein-biotech-site/research-forge-protein-biotech-site/source/prototypes/10-64898-2026-12-15-773945",
-        "status": "not_attempted",
-        "checks": [
-          {
-            "name": "test_identity_split_disjoint_and_bounded",
-            "passed": true,
-            "detail": "Split by sequence identity keeps train/test families disjoint"
-          },
-          {
-            "name": "test_window_feature_dimensions_and_sums",
-            "passed": true,
-            "detail": "Window features have one column per residue group and sum to <= 1"
-          },
-          {
-            "name": "test_secondary_structure_accuracy_above_baseline",
-            "passed": true,
-            "detail": "Windowed classifier beats the majority-class baseline on held-out families"
-          },
-          {
-            "name": "determinism_check",
-            "passed": true,
-            "detail": "Same seed and inputs produce identical measurements"
-          },
-          {
-            "name": "audit:evidence_paths_exist",
-            "passed": true,
-            "detail": "all evidence paths exist"
-          },
-          {
-            "name": "audit:verdict_consistency",
-            "passed": true,
-            "detail": "verdicts consistent with tolerance rules"
-          },
-          {
-            "name": "audit:no_promotional_language",
-            "passed": true,
-            "detail": "none found"
-          },
-          {
-            "name": "audit:markdown_from_json",
-            "passed": true,
-            "detail": "required sections present and claim values match JSON"
-          },
-          {
-            "name": "audit:reproduce_commands_status_stated",
-            "passed": true,
-            "detail": "stated"
-          },
-          {
-            "name": "audit:no_self_report_of_tuning",
-            "passed": true,
-            "detail": "tuning (if any) is logged and downgraded"
-          },
-          {
-            "name": "audit:sidecar_schema",
-            "passed": true,
-            "detail": "sidecar JSON validates against schema"
-          }
-        ],
-        "matched": [],
-        "not_matched": [
-          "C1: NOT ATTEMPTED"
-        ],
-        "notes": "Overall verdict: NOT ATTEMPTED; confidence: Medium. No paper claim could be measured by the prototype; all scoped metrics are recorded as NOT ATTEMPTED. Biggest caveat: the prototype is toy/property-level and cannot test full-scale paper benchmarks.",
-        "seed": 0,
-        "duration_seconds": 0.761,
-        "log_path": "/home/runner/work/research-forge-protein-biotech-site/research-forge-protein-biotech-site/source/prototypes/10-64898-2026-12-15-773945/logs/validation.log",
-        "ran_at": "2026-12-22T14:52:59.549613Z"
-      },
-      "files": [
-        "README.md",
-        "benchmark.py",
-        "demo.ipynb",
-        "requirements.txt",
-        "src/method.py",
-        "tests/test_method.py"
-      ],
-      "implementation_code": "\"\"\"Windowed secondary-structure (H/E/C) classifier on synthetic sequences with\nsplit-by-sequence-identity. Synthetic data only — BIOSAFETY: educational prototype.\n\"\"\"\nfrom __future__ import annotations\nimport numpy as np\n\nGROUPS = {\n    \"hydrophobic\": set(\"AVILMFWY\"),\n    \"polar\": set(\"STNQ\"),\n    \"charged\": set(\"DEKRH\"),\n    \"turn\": set(\"GPC\"),\n}\nLABELS = [\"H\", \"E\", \"C\"]\n\n\ndef make_sequences(n_families=16, variants=5, segments=3, seg_len=6, seed=0):\n    \"\"\"Generate synthetic sequences labeled H/E/C by segment; returns (seqs, labels, fams).\"\"\"\n    rng = np.random.default_rng(seed)\n    seqs, labels, fams = [], [], []\n    for fam in range(n_families):\n        template_seq, template_lab = [], []\n        for _ in range(segments):\n            lab = LABELS[fam % 3]\n            if lab == \"H\":\n                pool = list(\"AALMKE\")\n            elif lab == \"E\":\n                pool = list(\"VVIIYY\")\n            else:\n                pool = list(\"GGPPSN\")\n            template_seq.append(\"\".join(rng.choice(pool, size=seg_len)))\n            template_lab.extend([lab] * seg_len)\n        for _ in range(variants):\n            s = list(\"\".join(template_seq))\n            for pos in rng.choice(len(s), size=max(1, len(s) // 6), replace=False):\n                s[pos] = rng.choice(list(\"ACDEFGHIKLMNPQRSTVWY\"))\n            seqs.append(\"\".join(s))\n            labels.append(list(template_lab))\n            fams.append(fam)\n    return seqs, labels, np.array(fams)\n\n\ndef sequence_identity(a, b):\n    return sum(x == y for x, y in zip(a, b, strict=True)) / max(1, len(a))\n\n\ndef max_identity_between(seqs_a, seqs_b):\n    return max((sequence_identity(a, b) for a in seqs_a for b in seqs_b), default=0.0)\n\n\ndef split_by_identity(seqs, fams, n_test_families=3):\n    uniq = sorted(set(map(int, fams)))\n    test_f = set(uniq[:n_test_families])\n    tr = np.array([i for i, f in enumerate(fams) if int(f) not in test_f])\n    te = np.array([i for i, f in enumerate(fams) if int(f) in test_f])\n    return tr, te\n\n\ndef window_features(seq, window=5):\n    pad = window // 2\n    padded = \"G\" * pad + seq + \"G\" * pad\n    feats, labs = [], []\n    for i in range(len(seq)):\n        w = padded[i:i + window]\n        feats.append([sum(ch in g for ch in w) / window for g in GROUPS.values()])\n    return np.array(feats), labs\n\n\ndef featurize(seqs, labels):\n    X, y = [], []\n    for s, labs in zip(seqs, labels, strict=True):\n        f, _ = window_features(s)\n        X.append(f)\n        y.extend(labs)\n    return np.vstack(X), np.array(y)\n\n\nclass NearestCentroid:\n    def fit(self, X, y):\n        self.classes_ = sorted(set(y))\n        self.centroids_ = {c: X[y == c].mean(axis=0) for c in self.classes_}\n        return self\n\n    def predict(self, X):\n        dists = np.stack([np.linalg.norm(X - self.centroids_[c], axis=1) for c in self.classes_], axis=1)\n        return np.array(self.classes_)[np.argmin(dists, axis=1)]\n\n\ndef accuracy(y_true, y_pred):\n    return float(np.mean(np.asarray(y_true) == np.asarray(y_pred)))\n",
-      "tests_code": "import sys\nfrom pathlib import Path\nimport numpy as np\nsys.path.insert(0, str(Path(__file__).resolve().parents[1] / \"src\"))\nimport method\n\n\ndef test_identity_split_disjoint_and_bounded():\n    \"\"\"Split by sequence identity keeps train/test families disjoint\"\"\"\n    seqs, labels, fams = method.make_sequences(seed=0)\n    tr, te = method.split_by_identity(seqs, fams)\n    assert set(fams[tr]).isdisjoint(set(fams[te]))\n    assert method.max_identity_between([seqs[i] for i in tr], [seqs[i] for i in te]) <= 0.8\n\n\ndef test_window_feature_dimensions_and_sums():\n    \"\"\"Window features have one column per residue group and sum to <= 1\"\"\"\n    seqs, labels, _ = method.make_sequences(seed=0)\n    f, _ = method.window_features(seqs[0])\n    assert f.shape == (len(seqs[0]), 4)\n    assert np.all(f >= 0) and np.all(f.sum(axis=1) <= 1.0 + 1e-9)\n\n\ndef test_secondary_structure_accuracy_above_baseline():\n    \"\"\"Windowed classifier beats the majority-class baseline on held-out families\"\"\"\n    seqs, labels, fams = method.make_sequences(seed=0)\n    tr, te = method.split_by_identity(seqs, fams)\n    Xtr, ytr = method.featurize([seqs[i] for i in tr], [labels[i] for i in tr])\n    Xte, yte = method.featurize([seqs[i] for i in te], [labels[i] for i in te])\n    clf = method.NearestCentroid().fit(Xtr, ytr)\n    acc = method.accuracy(yte, clf.predict(Xte))\n    majority = max(np.mean(yte == c) for c in set(yte))\n    assert acc > majority and acc > 0.5\n",
-      "benchmark_code": "import argparse, json, sys\nfrom pathlib import Path\nimport numpy as np\nsys.path.insert(0, \"src\")\nimport method\n\ndef main():\n    ap = argparse.ArgumentParser(); ap.add_argument(\"--seeds\", type=int, default=5); ap.add_argument(\"--out\", default=\"results/measurements.json\")\n    a = ap.parse_args()\n    seqs, labels, fams = method.make_sequences(seed=0)\n    tr, te = method.split_by_identity(seqs, fams)\n    Xtr, ytr = method.featurize([seqs[i] for i in tr], [labels[i] for i in tr])\n    Xte, yte = method.featurize([seqs[i] for i in te], [labels[i] for i in te])\n    acc = method.accuracy(yte, method.NearestCentroid().fit(Xtr, ytr).predict(Xte))\n    max_id = method.max_identity_between([seqs[i] for i in tr], [seqs[i] for i in te])\n    out = {\"deterministic\": True, \"seeds\": list(range(a.seeds)),\n           \"measurements\": {\n               \"secondary_structure_accuracy\": {\"mean\": acc, \"std\": 0.0, \"n\": 1, \"deterministic\": True, \"aliases\": [\"accuracy\", \"q3 accuracy\"], \"evidence\": \"results/measurements.json\"},\n               \"max_train_test_sequence_identity\": {\"mean\": max_id, \"std\": 0.0, \"n\": 1, \"deterministic\": True, \"aliases\": [\"sequence identity\"], \"evidence\": \"results/measurements.json\"}},\n           \"properties\": [{\"name\": \"split_by_sequence_identity\", \"passed\": max_id <= 0.8}],\n           \"missing_inputs\": [\"Real public protein structure dataset not downloaded; synthetic data used.\"]}\n    Path(a.out).parent.mkdir(parents=True, exist_ok=True)\n    Path(a.out).write_text(json.dumps(out, indent=2))\nif __name__ == \"__main__\":\n    main()\n",
-      "requirements": "numpy>=2.0\npytest>=8.0\n",
-      "run_commands": [
-        "cd /home/runner/work/research-forge-protein-biotech-site/research-forge-protein-biotech-site/source/prototypes/10-64898-2026-12-15-773945",
-        "PYTHONPATH=src python -m pytest tests -q",
-        "PYTHONPATH=src python benchmark.py --out results/measurements.json"
-      ]
-    },
-    {
-      "slug": "2612-37146",
-      "paper_id": "2612.37146",
-      "title": "Scalable Supervised Optimal Transport of Gaussian Mixture Models",
-      "template": "scrna_clustering",
-      "status": "not_attempted",
-      "difficulty": 2,
-      "potential": 5,
-      "readme": "# Scalable Supervised Optimal Transport of Gaussian Mixture Models\n\n- **Paper:** [2612.37146](https://arxiv.org/abs/2612.37146v1)\n- **Prototype template:** `scrna_clustering` — scRNA Clustering Workflow\n- **Generated:** 2026-12-23T14:42:39.690013+00:00\n\n## What\n\nSynthetic single-cell expression workflow with normalization, PCA-like projection, k-means clustering and adjusted-Rand evaluation.\n\nPipeline summary of the paper (original wording, from the abstract only):\n\n> For additional scalability, we introduce a diagonal approximation of the GBW metric that reduces the cost of comparing component covariances from cubic to linear in the latent dimension.\n\n## Why\n\nThis prototype re-implements the core mathematical or algorithmic mechanism at\ntoy / property-test scale so that its behaviour can be tested against analytic\nlimits. It is **not** a full-scale reproduction of the paper's experiments.\n\n## How\n\n```bash\nPYTHONPATH=src python -m pytest tests -q\nPYTHONPATH=src python benchmark.py --out results/measurements.json\n```\n\nOpen `demo.ipynb` for a notebook walkthrough. Results are written to\n`results/measurements.json`; verification logs to `logs/validation.log`; the\naudited report to `REPRODUCTION_REPORT.md` + `reproduction_report.json`.\n\n## Assumptions\n\n- Synthetic count matrix with planted cell types.\n- Simplified normalization and k-means; no batch correction.\n- Evaluation on held-out synthetic labels.\n\n\n## Tool stack (domain)\n\nBiopython, RDKit, OpenMM, PyTorch, ESM/OpenFold wrappers (optional, check licenses), scanpy\n\n## Notices\n\n- BIOSAFETY NOTICE: prototypes are educational, use synthetic/public data, and must never be used to enhance pathogen transmissibility or virulence, design toxins, or evade biosecurity screening.\n- Benchmark on public datasets with split-by-sequence-identity to avoid leakage.\n- BIOSAFETY: educational workflow on synthetic data only; no clinical or diagnostic use.\n\n\n## Reproduction status\n\nSee `REPRODUCTION_REPORT.md`. Verdicts are generated only from measured artifacts\nand pre-declared tolerances; out-of-scope paper claims are marked NOT ATTEMPTED.\n",
-      "report_md": "# Reproduction Report: Scalable Supervised Optimal Transport of Gaussian Mixture Models\n\n## 0. Summary\n\nOverall verdict: NOT ATTEMPTED; confidence: Medium. No paper claim could be measured by the prototype; all scoped metrics are recorded as NOT ATTEMPTED. Biggest caveat: the prototype is toy/property-level and cannot test full-scale paper benchmarks.\n\n## 1. Metadata\n\n- Paper id: 2612.37146\n- URL: https://arxiv.org/abs/2612.37146v1\n- Version/date: 2026-12-22\n- Report date: 2026-12-23T14:42:40.354118+00:00\n- Prototype commit: 967e9a1\n- Generator: research-forge-reproduction/1.0\n- Report JSON: reproduction_report.json (report_version 1.0)\n\n## 2. Scope\n\nClaims in scope and out of scope (see table in section 3). \"Reproduction\" here means a toy/property-level re-implementation tested against analytic limits and, where a metric matches, the paper-reported value.\n\n- C1 [OUT OF SCOPE] qualitative result: NOT ATTEMPTED: no numeric paper claim was extractable from the abstract; prototype only verifies implementation properties.\n\n## 3. Results vs Paper\n\n| Claim ID | Metric | [PAPER] value (+source) | [MEASURED] mean ± std (n runs) | Tolerance rule | Delta | Verdict | Evidence file |\n|---|---|---|---|---|---|---|---|\n| C1 | qualitative result | [PAPER] For additional scalability, we introduce a diagonal approximation of the GBW metric that reduces the cost of comparing component covariances from cubic to linear in the latent dimension. (https://arxiv.org/abs/2612.37146v1) | [MEASURED] NOT RUN | — | — | NOT ATTEMPTED | — |\n\nNo figure is generated for a claim with no measured value.\n\n## 4. Verification Tests\n\n| Test | What it checks | Result | Command |\n|---|---|---|---|\n| test_ari_identity_and_permutation | ARI is 1 for identical clusterings, invariant to label permutation, 0 for random-ish | PASS | PYTHONPATH=src python -m pytest tests -q |\n| test_normalization_and_shapes | Normalized counts are log1p non-negative and have expected shape | PASS | PYTHONPATH=src python -m pytest tests -q |\n| test_clustering_recovers_planted_cell_types | k-means on variable genes recovers planted cell types (ARI > 0.6) | PASS | PYTHONPATH=src python -m pytest tests -q |\n| test_pipeline_deterministic_for_seed | Same seed yields identical cluster labels | PASS | PYTHONPATH=src python -m pytest tests -q |\n\n## 5. Implementation Fidelity\n\n| Item | Status | Note |\n|---|---|---|\n| Full paper text | Omitted | Abstract + structured summary only in the offline pipeline |\n| Official reference code | Not compared | No reference code was executed in this run |\n\n## 6. Deviations Log\n\n- No tuning toward target values was performed. No deviations logged beyond the toy-scale scope stated in section 2.\n\n## 7. Failure & Discrepancy Analysis\n\n- No claim is currently in a failing/inconclusive state; out-of-scope claims are listed as NOT ATTEMPTED.\n\n## 8. Experimental Environment\n\n- OS: Linux 7.0.0-1024-azure\n- Python: 3.12.16\n- Packages: numpy=2.5.5, pytest=9.2.0, pydantic=2.14.4\n- Hardware: x86_64; CPUs=4\n- Seeds: [0, 1, 2, 3, 4]\n- Total runtime: 0.656 s; approximate cost: $0.00\n\n## 9. How to Reproduce\n\n```bash\ncd /home/runner/work/research-forge-protein-biotech-site/research-forge-protein-biotech-site/source/prototypes/2612-37146\nPYTHONPATH=src python -m pytest tests -q\nPYTHONPATH=src python benchmark.py --out results/measurements.json\n```\n\nCommands were verified by execution.\n\n## 10. Limitations & Threats to Validity\n\n- This is a property-level / toy-scale prototype, not a full-scale benchmark reproduction.\n- The paper's full datasets, compute budget and proprietary details were not available.\n- The abstract is the only paper text used by the offline summarizer; full-text details may be missing.\n- Domain notice: NOTICE: BIOSAFETY NOTICE: prototypes are educational, use synthetic/public data, and must never be used to enhance pathogen transmissibility or virulence, design toxins, or evade biosecurity screening.\n- Domain notice: NOTICE: Benchmark on public datasets with split-by-sequence-identity to avoid leakage.\n\n## 11. Application Notes\n\n- [INTERPRETATION] The implementation demonstrates the core mathematical/algorithmic mechanism on toy or analytic cases.\n- [INTERPRETATION] Applicability to real systems requires higher-fidelity models, real data and domain validation.\n\n## 12. Provenance & Audit Trail\n\n- prototype_path=/home/runner/work/research-forge-protein-biotech-site/research-forge-protein-biotech-site/source/prototypes/2612-37146\n- code_commit=967e9a1\n- generated_by=research-forge reproduction auditor\n- llm_provider=mock (no cost)\n- Missing input: Full paper text (PDF) was not downloaded; abstract + metadata only.\n- Missing input: Official reference code was not executed.\n- Missing input: Real public scRNA dataset not downloaded; synthetic count matrix used.\n- Missing input: NOTICE: BIOSAFETY NOTICE: prototypes are educational, use synthetic/public data, and must never be used to enhance pathogen transmissibility or virulence, design toxins, or evade biosecurity screening.\n- Missing input: NOTICE: Benchmark on public datasets with split-by-sequence-identity to avoid leakage.\n",
-      "report_json": {
-        "paper_id": "2612.37146",
-        "report_version": "1.0",
-        "paper_title": "Scalable Supervised Optimal Transport of Gaussian Mixture Models",
-        "paper_url": "https://arxiv.org/abs/2612.37146v1",
-        "paper_version": "2026-12-22",
-        "overall_verdict": "NOT ATTEMPTED",
-        "confidence": "Medium",
-        "confidence_reasons": [
-          "One or more paper claims are out of scope for the toy/property-level prototype."
-        ],
-        "summary": "Overall verdict: NOT ATTEMPTED; confidence: Medium. No paper claim could be measured by the prototype; all scoped metrics are recorded as NOT ATTEMPTED. Biggest caveat: the prototype is toy/property-level and cannot test full-scale paper benchmarks.",
-        "claims": [
-          {
-            "id": "C1",
-            "text": "For additional scalability, we introduce a diagonal approximation of the GBW metric that reduces the cost of comparing component covariances from cubic to linear in the latent dimension.",
-            "metric": "qualitative result",
-            "paper_value": "For additional scalability, we introduce a diagonal approximation of the GBW metric that reduces the cost of comparing component covariances from cubic to linear in the latent dimension.",
-            "paper_source": "https://arxiv.org/abs/2612.37146v1",
-            "conditions": "abstract only",
-            "in_scope": false,
-            "out_of_scope_reason": "NOT ATTEMPTED: no numeric paper claim was extractable from the abstract; prototype only verifies implementation properties.",
-            "tolerance_rule": "",
-            "measured_mean": null,
-            "measured_std": null,
-            "n_runs": 0,
-            "delta": null,
-            "verdict": "NOT ATTEMPTED",
-            "evidence_paths": [],
-            "notes": ""
-          }
-        ],
-        "deviations": [],
-        "environment": {
-          "os": "Linux 7.0.0-1024-azure",
-          "python": "3.12.16",
-          "packages": {
-            "numpy": "2.5.5",
-            "pytest": "9.2.0",
-            "pydantic": "2.14.4"
-          },
-          "hardware": "x86_64; CPUs=4",
-          "seeds": [
-            0,
-            1,
-            2,
-            3,
-            4
-          ],
-          "dataset_versions": {},
-          "total_runtime_s": 0.656,
-          "cost_usd": 0.0,
-          "lock_file_hash": "",
-          "container_image": ""
-        },
-        "tests": [
-          {
-            "name": "test_ari_identity_and_permutation",
-            "what_it_checks": "ARI is 1 for identical clusterings, invariant to label permutation, 0 for random-ish",
-            "status": "PASS",
-            "command": "PYTHONPATH=src python -m pytest tests -q",
-            "evidence_paths": [
-              "logs/junit.xml",
-              "logs/validation.log"
-            ]
-          },
-          {
-            "name": "test_normalization_and_shapes",
-            "what_it_checks": "Normalized counts are log1p non-negative and have expected shape",
-            "status": "PASS",
-            "command": "PYTHONPATH=src python -m pytest tests -q",
-            "evidence_paths": [
-              "logs/junit.xml",
-              "logs/validation.log"
-            ]
-          },
-          {
-            "name": "test_clustering_recovers_planted_cell_types",
-            "what_it_checks": "k-means on variable genes recovers planted cell types (ARI > 0.6)",
-            "status": "PASS",
-            "command": "PYTHONPATH=src python -m pytest tests -q",
-            "evidence_paths": [
-              "logs/junit.xml",
-              "logs/validation.log"
-            ]
-          },
-          {
-            "name": "test_pipeline_deterministic_for_seed",
-            "what_it_checks": "Same seed yields identical cluster labels",
-            "status": "PASS",
-            "command": "PYTHONPATH=src python -m pytest tests -q",
-            "evidence_paths": [
-              "logs/junit.xml",
-              "logs/validation.log"
-            ]
-          }
-        ],
-        "missing_inputs": [
-          "Full paper text (PDF) was not downloaded; abstract + metadata only.",
-          "Official reference code was not executed.",
-          "Real public scRNA dataset not downloaded; synthetic count matrix used.",
-          "NOTICE: BIOSAFETY NOTICE: prototypes are educational, use synthetic/public data, and must never be used to enhance pathogen transmissibility or virulence, design toxins, or evade biosecurity screening.",
-          "NOTICE: Benchmark on public datasets with split-by-sequence-identity to avoid leakage."
-        ],
-        "how_to_reproduce": [
-          "cd /home/runner/work/research-forge-protein-biotech-site/research-forge-protein-biotech-site/source/prototypes/2612-37146",
-          "PYTHONPATH=src python -m pytest tests -q",
-          "PYTHONPATH=src python benchmark.py --out results/measurements.json"
-        ],
-        "reproduction_commands_verified": true,
-        "limitations": [
-          "This is a property-level / toy-scale prototype, not a full-scale benchmark reproduction.",
-          "The paper's full datasets, compute budget and proprietary details were not available.",
-          "The abstract is the only paper text used by the offline summarizer; full-text details may be missing.",
-          "Domain notice: NOTICE: BIOSAFETY NOTICE: prototypes are educational, use synthetic/public data, and must never be used to enhance pathogen transmissibility or virulence, design toxins, or evade biosecurity screening.",
-          "Domain notice: NOTICE: Benchmark on public datasets with split-by-sequence-identity to avoid leakage."
-        ],
-        "application_notes": [
-          "[INTERPRETATION] The implementation demonstrates the core mathematical/algorithmic mechanism on toy or analytic cases.",
-          "[INTERPRETATION] Applicability to real systems requires higher-fidelity models, real data and domain validation."
-        ],
-        "provenance": [
-          "prototype_path=/home/runner/work/research-forge-protein-biotech-site/research-forge-protein-biotech-site/source/prototypes/2612-37146",
-          "code_commit=967e9a1",
-          "generated_by=research-forge reproduction auditor",
-          "llm_provider=mock (no cost)"
-        ],
-        "excluded": false,
-        "exclusion_reason": "",
-        "generated_at": "2026-12-23T14:42:40.354118Z",
-        "code_commit": "967e9a1",
-        "generator_version": "research-forge-reproduction/1.0"
-      },
-      "validation": {
-        "paper_id": "2612.37146",
-        "prototype_path": "/home/runner/work/research-forge-protein-biotech-site/research-forge-protein-biotech-site/source/prototypes/2612-37146",
-        "status": "not_attempted",
-        "checks": [
-          {
-            "name": "test_ari_identity_and_permutation",
-            "passed": true,
-            "detail": "ARI is 1 for identical clusterings, invariant to label permutation, 0 for random-ish"
-          },
-          {
-            "name": "test_normalization_and_shapes",
-            "passed": true,
-            "detail": "Normalized counts are log1p non-negative and have expected shape"
-          },
-          {
-            "name": "test_clustering_recovers_planted_cell_types",
-            "passed": true,
-            "detail": "k-means on variable genes recovers planted cell types (ARI > 0.6)"
-          },
-          {
-            "name": "test_pipeline_deterministic_for_seed",
-            "passed": true,
-            "detail": "Same seed yields identical cluster labels"
-          },
-          {
-            "name": "audit:evidence_paths_exist",
-            "passed": true,
-            "detail": "all evidence paths exist"
-          },
-          {
-            "name": "audit:verdict_consistency",
-            "passed": true,
-            "detail": "verdicts consistent with tolerance rules"
-          },
-          {
-            "name": "audit:no_promotional_language",
-            "passed": true,
-            "detail": "none found"
-          },
-          {
-            "name": "audit:markdown_from_json",
-            "passed": true,
-            "detail": "required sections present and claim values match JSON"
-          },
-          {
-            "name": "audit:reproduce_commands_status_stated",
-            "passed": true,
-            "detail": "stated"
-          },
-          {
-            "name": "audit:no_self_report_of_tuning",
-            "passed": true,
-            "detail": "tuning (if any) is logged and downgraded"
-          },
-          {
-            "name": "audit:sidecar_schema",
-            "passed": true,
-            "detail": "sidecar JSON validates against schema"
-          }
-        ],
-        "matched": [],
-        "not_matched": [
-          "C1: NOT ATTEMPTED"
-        ],
-        "notes": "Overall verdict: NOT ATTEMPTED; confidence: Medium. No paper claim could be measured by the prototype; all scoped metrics are recorded as NOT ATTEMPTED. Biggest caveat: the prototype is toy/property-level and cannot test full-scale paper benchmarks.",
-        "seed": 0,
-        "duration_seconds": 0.656,
-        "log_path": "/home/runner/work/research-forge-protein-biotech-site/research-forge-protein-biotech-site/source/prototypes/2612-37146/logs/validation.log",
-        "ran_at": "2026-12-23T14:42:40.356250Z"
-      },
-      "files": [
-        "README.md",
-        "benchmark.py",
-        "demo.ipynb",
-        "requirements.txt",
-        "src/method.py",
-        "tests/test_method.py"
-      ],
-      "implementation_code": "\"\"\"Synthetic single-cell RNA-seq normalization, variable-gene selection, k-means clustering\nand Adjusted Rand Index evaluation. Synthetic data only — educational workflow.\n\"\"\"\nfrom __future__ import annotations\nimport numpy as np\n\n\ndef make_counts(n_cells=60, n_genes=30, n_types=3, seed=0):\n    rng = np.random.default_rng(seed)\n    types = np.repeat(np.arange(n_types), n_cells // n_types)\n    if len(types) < n_cells:\n        types = np.concatenate([types, [n_types - 1] * (n_cells - len(types))])\n    base = rng.gamma(shape=1.5, scale=2.0, size=(n_cells, n_genes))\n    markers = [0, 1, 2]\n    for c in range(n_cells):\n        t = types[c]\n        base[c, markers[t] * 5: markers[t] * 5 + 5] += 12.0\n    counts = rng.poisson(base).astype(float)\n    return counts, types\n\n\ndef normalize_log1p(counts):\n    lib = counts.sum(axis=1, keepdims=True)\n    lib[lib == 0] = 1.0\n    return np.log1p(counts / lib * np.median(lib.sum(axis=1)))\n\n\ndef select_variable_genes(X, n_genes=10):\n    var = X.var(axis=0)\n    idx = np.argsort(var)[::-1][:n_genes]\n    return X[:, idx]\n\n\ndef kmeans(X, k=3, seed=0, iterations=50):\n    rng = np.random.default_rng(seed)\n    # deterministic k-means++-style init\n    centers = [X[rng.integers(len(X))]]\n    for _ in range(1, k):\n        d = np.min(np.stack([np.sum((X - c) ** 2, axis=1) for c in centers]), axis=0)\n        probs = d / d.sum() if d.sum() > 0 else np.ones(len(X)) / len(X)\n        centers.append(X[rng.choice(len(X), p=probs)])\n    centers = np.array(centers)\n    labels = np.zeros(len(X), dtype=int)\n    for _ in range(iterations):\n        dists = np.stack([np.sum((X - c) ** 2, axis=1) for c in centers], axis=1)\n        new_labels = np.argmin(dists, axis=1)\n        if np.array_equal(new_labels, labels):\n            break\n        labels = new_labels\n        for j in range(k):\n            members = X[labels == j]\n            if len(members):\n                centers[j] = members.mean(axis=0)\n    return labels, centers\n\n\ndef adjusted_rand_index(a, b):\n    a = np.asarray(a); b = np.asarray(b)\n    n = len(a)\n    if n < 2:\n        return 1.0\n    comb = lambda x: x * (x - 1) / 2.0\n    # contingency table\n    classes_a = sorted(set(a.tolist())); classes_b = sorted(set(b.tolist()))\n    table = np.array([[np.sum((a == ca) & (b == cb)) for cb in classes_b] for ca in classes_a])\n    sum_ij = float(np.sum(comb(table)))\n    sum_i = float(np.sum(comb(table.sum(axis=1))))\n    sum_j = float(np.sum(comb(table.sum(axis=0))))\n    total = comb(n)\n    expected = sum_i * sum_j / total if total > 0 else 0.0\n    max_index = 0.5 * (sum_i + sum_j)\n    denom = max_index - expected\n    return 1.0 if denom == 0 else (sum_ij - expected) / denom\n\n\ndef pipeline(seed=0):\n    counts, types = make_counts(seed=seed)\n    X = normalize_log1p(counts)\n    X = select_variable_genes(X, 10)\n    X = (X - X.mean(axis=0)) / (X.std(axis=0) + 1e-9)\n    labels, _centers = kmeans(X, k=3, seed=seed)\n    return adjusted_rand_index(types, labels), labels, types\n",
-      "tests_code": "import sys\nfrom pathlib import Path\nimport numpy as np\nsys.path.insert(0, str(Path(__file__).resolve().parents[1] / \"src\"))\nimport method\n\n\ndef test_ari_identity_and_permutation():\n    \"\"\"ARI is 1 for identical clusterings, invariant to label permutation, 0 for random-ish\"\"\"\n    a = np.array([0, 0, 1, 1, 2, 2])\n    assert abs(method.adjusted_rand_index(a, a) - 1.0) < 1e-9\n    assert abs(method.adjusted_rand_index(a, np.array([2, 2, 0, 0, 1, 1])) - 1.0) < 1e-9\n    assert method.adjusted_rand_index(a, np.array([0, 1, 0, 1, 0, 1])) < 1.0\n\n\ndef test_normalization_and_shapes():\n    \"\"\"Normalized counts are log1p non-negative and have expected shape\"\"\"\n    counts, types = method.make_counts(seed=0)\n    X = method.normalize_log1p(counts)\n    assert X.shape == counts.shape\n    assert np.all(X >= 0)\n    assert len(types) == counts.shape[0]\n\n\ndef test_clustering_recovers_planted_cell_types():\n    \"\"\"k-means on variable genes recovers planted cell types (ARI > 0.6)\"\"\"\n    ari, labels, types = method.pipeline(seed=0)\n    assert ari > 0.6\n    assert len(set(labels.tolist())) <= 3\n\n\ndef test_pipeline_deterministic_for_seed():\n    \"\"\"Same seed yields identical cluster labels\"\"\"\n    _, l1, _ = method.pipeline(seed=3)\n    _, l2, _ = method.pipeline(seed=3)\n    assert np.array_equal(l1, l2)\n",
-      "benchmark_code": "import argparse, json, sys\nfrom pathlib import Path\nimport numpy as np\nsys.path.insert(0, \"src\")\nimport method\n\ndef main():\n    ap = argparse.ArgumentParser(); ap.add_argument(\"--seeds\", type=int, default=5); ap.add_argument(\"--out\", default=\"results/measurements.json\")\n    a = ap.parse_args()\n    aris = [method.pipeline(seed=s)[0] for s in range(a.seeds)]\n    out = {\"deterministic\": False, \"seeds\": list(range(a.seeds)),\n           \"measurements\": {\n               \"adjusted_rand_index\": {\"mean\": float(np.mean(aris)), \"std\": float(np.std(aris)), \"n\": a.seeds, \"deterministic\": False, \"aliases\": [\"ari\", \"clustering accuracy\"], \"evidence\": \"results/measurements.json\"}},\n           \"properties\": [{\"name\": \"ari_above_0.6\", \"passed\": float(np.mean(aris)) > 0.6}],\n           \"missing_inputs\": [\"Real public scRNA dataset not downloaded; synthetic count matrix used.\"]}\n    Path(a.out).parent.mkdir(parents=True, exist_ok=True)\n    Path(a.out).write_text(json.dumps(out, indent=2))\nif __name__ == \"__main__\":\n    main()\n",
-      "requirements": "numpy>=2.0\npytest>=8.0\n",
-      "run_commands": [
-        "cd /home/runner/work/research-forge-protein-biotech-site/research-forge-protein-biotech-site/source/prototypes/2612-37146",
-        "PYTHONPATH=src python -m pytest tests -q",
-        "PYTHONPATH=src python benchmark.py --out results/measurements.json"
-      ]
-    },
-    {
       "slug": "2612-40924",
       "paper_id": "2612.40924",
       "title": "Reinforcement Learning from Outcomes Underpays Checking Evidence and Withholding Rare Forbidden Actions in Tool-Using Agents",
@@ -2923,6 +2805,252 @@
       "requirements": "numpy>=2.0\npytest>=8.0\n",
       "run_commands": [
         "cd /home/runner/work/research-forge-protein-biotech-site/research-forge-protein-biotech-site/source/prototypes/2612-40924",
+        "PYTHONPATH=src python -m pytest tests -q",
+        "PYTHONPATH=src python benchmark.py --out results/measurements.json"
+      ]
+    },
+    {
+      "slug": "2612-37254",
+      "paper_id": "2612.37254",
+      "title": "AlphaSurf: On-the-Fly Surface Computations for Protein Representation Learning",
+      "template": "md_toy",
+      "status": "not_attempted",
+      "difficulty": 2,
+      "potential": 4,
+      "readme": "# AlphaSurf: On-the-Fly Surface Computations for Protein Representation Learning\n\n- **Paper:** [2612.37254](https://arxiv.org/abs/2612.37254v1)\n- **Prototype template:** `md_toy` — Toy Molecular Dynamics\n- **Generated:** 2026-12-23T14:42:38.011288+00:00\n\n## What\n\nVelocity-Verlet integration of a toy Lennard-Jones dimer/chain with energy-conservation checks.\n\nPipeline summary of the paper (original wording, from the abstract only):\n\n> The code is available at https://github.com/VictorGtn/AlphaSurf\n\n## Why\n\nThis prototype re-implements the core mathematical or algorithmic mechanism at\ntoy / property-test scale so that its behaviour can be tested against analytic\nlimits. It is **not** a full-scale reproduction of the paper's experiments.\n\n## How\n\n```bash\nPYTHONPATH=src python -m pytest tests -q\nPYTHONPATH=src python benchmark.py --out results/measurements.json\n```\n\nOpen `demo.ipynb` for a notebook walkthrough. Results are written to\n`results/measurements.json`; verification logs to `logs/validation.log`; the\naudited report to `REPRODUCTION_REPORT.md` + `reproduction_report.json`.\n\n## Assumptions\n\n- Dimensionless Lennard-Jones units.\n- Velocity-Verlet integrator with small timestep.\n- Energy conservation checked in unit tests.\n\n\n## Tool stack (domain)\n\nBiopython, RDKit, OpenMM, PyTorch, ESM/OpenFold wrappers (optional, check licenses), scanpy\n\n## Notices\n\n- BIOSAFETY NOTICE: prototypes are educational, use synthetic/public data, and must never be used to enhance pathogen transmissibility or virulence, design toxins, or evade biosecurity screening.\n- Benchmark on public datasets with split-by-sequence-identity to avoid leakage.\n- BIOSAFETY: educational physics simulation only; no biological or chemical protocols.\n\n\n## Reproduction status\n\nSee `REPRODUCTION_REPORT.md`. Verdicts are generated only from measured artifacts\nand pre-declared tolerances; out-of-scope paper claims are marked NOT ATTEMPTED.\n",
+      "report_md": "# Reproduction Report: AlphaSurf: On-the-Fly Surface Computations for Protein Representation Learning\n\n## 0. Summary\n\nOverall verdict: NOT ATTEMPTED; confidence: Medium. No paper claim could be measured by the prototype; all scoped metrics are recorded as NOT ATTEMPTED. Biggest caveat: the prototype is toy/property-level and cannot test full-scale paper benchmarks.\n\n## 1. Metadata\n\n- Paper id: 2612.37254\n- URL: https://arxiv.org/abs/2612.37254v1\n- Version/date: 2026-12-22\n- Report date: 2026-12-23T14:42:39.682207+00:00\n- Prototype commit: 967e9a1\n- Generator: research-forge-reproduction/1.0\n- Report JSON: reproduction_report.json (report_version 1.0)\n\n## 2. Scope\n\nClaims in scope and out of scope (see table in section 3). \"Reproduction\" here means a toy/property-level re-implementation tested against analytic limits and, where a metric matches, the paper-reported value.\n\n- C1 [OUT OF SCOPE] qualitative result: NOT ATTEMPTED: no numeric paper claim was extractable from the abstract; prototype only verifies implementation properties.\n\n## 3. Results vs Paper\n\n| Claim ID | Metric | [PAPER] value (+source) | [MEASURED] mean ± std (n runs) | Tolerance rule | Delta | Verdict | Evidence file |\n|---|---|---|---|---|---|---|---|\n| C1 | qualitative result | [PAPER] The code is available at https://github.com/VictorGtn/AlphaSurf (https://arxiv.org/abs/2612.37254v1) | [MEASURED] NOT RUN | — | — | NOT ATTEMPTED | — |\n\nNo figure is generated for a claim with no measured value.\n\n## 4. Verification Tests\n\n| Test | What it checks | Result | Command |\n|---|---|---|---|\n| test_equilibrium_separation_zero_force | Lennard-Jones force is zero at r = 2^(1/6) sigma (potential minimum) | PASS | PYTHONPATH=src python -m pytest tests -q |\n| test_force_is_negative_potential_gradient | Numerical -dV/dr matches the analytic Lennard-Jones force | PASS | PYTHONPATH=src python -m pytest tests -q |\n| test_energy_conservation_velocity_verlet | Total energy drift is small over 500 steps of velocity-Verlet | PASS | PYTHONPATH=src python -m pytest tests -q |\n| test_forces_are_newton_third_law | Forces on two particles are equal and opposite | PASS | PYTHONPATH=src python -m pytest tests -q |\n| determinism_check | Same seed and inputs produce identical measurements | PASS | python benchmark.py --out results/measurements.repeat.json |\n\n## 5. Implementation Fidelity\n\n| Item | Status | Note |\n|---|---|---|\n| Full paper text | Omitted | Abstract + structured summary only in the offline pipeline |\n| Official reference code | Not compared | No reference code was executed in this run |\n\n## 6. Deviations Log\n\n- No tuning toward target values was performed. No deviations logged beyond the toy-scale scope stated in section 2.\n\n## 7. Failure & Discrepancy Analysis\n\n- No claim is currently in a failing/inconclusive state; out-of-scope claims are listed as NOT ATTEMPTED.\n\n## 8. Experimental Environment\n\n- OS: Linux 7.0.0-1024-azure\n- Python: 3.12.16\n- Packages: numpy=2.5.5, pytest=9.2.0, pydantic=2.14.4\n- Hardware: x86_64; CPUs=4\n- Seeds: [0, 1, 2, 3, 4]\n- Total runtime: 1.246 s; approximate cost: $0.00\n\n## 9. How to Reproduce\n\n```bash\ncd /home/runner/work/research-forge-protein-biotech-site/research-forge-protein-biotech-site/source/prototypes/2612-37254\nPYTHONPATH=src python -m pytest tests -q\nPYTHONPATH=src python benchmark.py --out results/measurements.json\n```\n\nCommands were verified by execution.\n\n## 10. Limitations & Threats to Validity\n\n- This is a property-level / toy-scale prototype, not a full-scale benchmark reproduction.\n- The paper's full datasets, compute budget and proprietary details were not available.\n- The abstract is the only paper text used by the offline summarizer; full-text details may be missing.\n- Domain notice: NOTICE: BIOSAFETY NOTICE: prototypes are educational, use synthetic/public data, and must never be used to enhance pathogen transmissibility or virulence, design toxins, or evade biosecurity screening.\n- Domain notice: NOTICE: Benchmark on public datasets with split-by-sequence-identity to avoid leakage.\n\n## 11. Application Notes\n\n- [INTERPRETATION] The implementation demonstrates the core mathematical/algorithmic mechanism on toy or analytic cases.\n- [INTERPRETATION] Applicability to real systems requires higher-fidelity models, real data and domain validation.\n\n## 12. Provenance & Audit Trail\n\n- prototype_path=/home/runner/work/research-forge-protein-biotech-site/research-forge-protein-biotech-site/source/prototypes/2612-37254\n- code_commit=967e9a1\n- generated_by=research-forge reproduction auditor\n- llm_provider=mock (no cost)\n- Missing input: Full paper text (PDF) was not downloaded; abstract + metadata only.\n- Missing input: Official reference code was not executed.\n- Missing input: NOTICE: BIOSAFETY NOTICE: prototypes are educational, use synthetic/public data, and must never be used to enhance pathogen transmissibility or virulence, design toxins, or evade biosecurity screening.\n- Missing input: NOTICE: Benchmark on public datasets with split-by-sequence-identity to avoid leakage.\n",
+      "report_json": {
+        "paper_id": "2612.37254",
+        "report_version": "1.0",
+        "paper_title": "AlphaSurf: On-the-Fly Surface Computations for Protein Representation Learning",
+        "paper_url": "https://arxiv.org/abs/2612.37254v1",
+        "paper_version": "2026-12-22",
+        "overall_verdict": "NOT ATTEMPTED",
+        "confidence": "Medium",
+        "confidence_reasons": [
+          "One or more paper claims are out of scope for the toy/property-level prototype."
+        ],
+        "summary": "Overall verdict: NOT ATTEMPTED; confidence: Medium. No paper claim could be measured by the prototype; all scoped metrics are recorded as NOT ATTEMPTED. Biggest caveat: the prototype is toy/property-level and cannot test full-scale paper benchmarks.",
+        "claims": [
+          {
+            "id": "C1",
+            "text": "The code is available at https://github.com/VictorGtn/AlphaSurf",
+            "metric": "qualitative result",
+            "paper_value": "The code is available at https://github.com/VictorGtn/AlphaSurf",
+            "paper_source": "https://arxiv.org/abs/2612.37254v1",
+            "conditions": "abstract only",
+            "in_scope": false,
+            "out_of_scope_reason": "NOT ATTEMPTED: no numeric paper claim was extractable from the abstract; prototype only verifies implementation properties.",
+            "tolerance_rule": "",
+            "measured_mean": null,
+            "measured_std": null,
+            "n_runs": 0,
+            "delta": null,
+            "verdict": "NOT ATTEMPTED",
+            "evidence_paths": [],
+            "notes": ""
+          }
+        ],
+        "deviations": [],
+        "environment": {
+          "os": "Linux 7.0.0-1024-azure",
+          "python": "3.12.16",
+          "packages": {
+            "numpy": "2.5.5",
+            "pytest": "9.2.0",
+            "pydantic": "2.14.4"
+          },
+          "hardware": "x86_64; CPUs=4",
+          "seeds": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "dataset_versions": {},
+          "total_runtime_s": 1.246,
+          "cost_usd": 0.0,
+          "lock_file_hash": "",
+          "container_image": ""
+        },
+        "tests": [
+          {
+            "name": "test_equilibrium_separation_zero_force",
+            "what_it_checks": "Lennard-Jones force is zero at r = 2^(1/6) sigma (potential minimum)",
+            "status": "PASS",
+            "command": "PYTHONPATH=src python -m pytest tests -q",
+            "evidence_paths": [
+              "logs/junit.xml",
+              "logs/validation.log"
+            ]
+          },
+          {
+            "name": "test_force_is_negative_potential_gradient",
+            "what_it_checks": "Numerical -dV/dr matches the analytic Lennard-Jones force",
+            "status": "PASS",
+            "command": "PYTHONPATH=src python -m pytest tests -q",
+            "evidence_paths": [
+              "logs/junit.xml",
+              "logs/validation.log"
+            ]
+          },
+          {
+            "name": "test_energy_conservation_velocity_verlet",
+            "what_it_checks": "Total energy drift is small over 500 steps of velocity-Verlet",
+            "status": "PASS",
+            "command": "PYTHONPATH=src python -m pytest tests -q",
+            "evidence_paths": [
+              "logs/junit.xml",
+              "logs/validation.log"
+            ]
+          },
+          {
+            "name": "test_forces_are_newton_third_law",
+            "what_it_checks": "Forces on two particles are equal and opposite",
+            "status": "PASS",
+            "command": "PYTHONPATH=src python -m pytest tests -q",
+            "evidence_paths": [
+              "logs/junit.xml",
+              "logs/validation.log"
+            ]
+          },
+          {
+            "name": "determinism_check",
+            "what_it_checks": "Same seed and inputs produce identical measurements",
+            "status": "PASS",
+            "command": "python benchmark.py --out results/measurements.repeat.json",
+            "evidence_paths": [
+              "logs/validation.log",
+              "results/measurements.json"
+            ]
+          }
+        ],
+        "missing_inputs": [
+          "Full paper text (PDF) was not downloaded; abstract + metadata only.",
+          "Official reference code was not executed.",
+          "NOTICE: BIOSAFETY NOTICE: prototypes are educational, use synthetic/public data, and must never be used to enhance pathogen transmissibility or virulence, design toxins, or evade biosecurity screening.",
+          "NOTICE: Benchmark on public datasets with split-by-sequence-identity to avoid leakage."
+        ],
+        "how_to_reproduce": [
+          "cd /home/runner/work/research-forge-protein-biotech-site/research-forge-protein-biotech-site/source/prototypes/2612-37254",
+          "PYTHONPATH=src python -m pytest tests -q",
+          "PYTHONPATH=src python benchmark.py --out results/measurements.json"
+        ],
+        "reproduction_commands_verified": true,
+        "limitations": [
+          "This is a property-level / toy-scale prototype, not a full-scale benchmark reproduction.",
+          "The paper's full datasets, compute budget and proprietary details were not available.",
+          "The abstract is the only paper text used by the offline summarizer; full-text details may be missing.",
+          "Domain notice: NOTICE: BIOSAFETY NOTICE: prototypes are educational, use synthetic/public data, and must never be used to enhance pathogen transmissibility or virulence, design toxins, or evade biosecurity screening.",
+          "Domain notice: NOTICE: Benchmark on public datasets with split-by-sequence-identity to avoid leakage."
+        ],
+        "application_notes": [
+          "[INTERPRETATION] The implementation demonstrates the core mathematical/algorithmic mechanism on toy or analytic cases.",
+          "[INTERPRETATION] Applicability to real systems requires higher-fidelity models, real data and domain validation."
+        ],
+        "provenance": [
+          "prototype_path=/home/runner/work/research-forge-protein-biotech-site/research-forge-protein-biotech-site/source/prototypes/2612-37254",
+          "code_commit=967e9a1",
+          "generated_by=research-forge reproduction auditor",
+          "llm_provider=mock (no cost)"
+        ],
+        "excluded": false,
+        "exclusion_reason": "",
+        "generated_at": "2026-12-23T14:42:39.682207Z",
+        "code_commit": "967e9a1",
+        "generator_version": "research-forge-reproduction/1.0"
+      },
+      "validation": {
+        "paper_id": "2612.37254",
+        "prototype_path": "/home/runner/work/research-forge-protein-biotech-site/research-forge-protein-biotech-site/source/prototypes/2612-37254",
+        "status": "not_attempted",
+        "checks": [
+          {
+            "name": "test_equilibrium_separation_zero_force",
+            "passed": true,
+            "detail": "Lennard-Jones force is zero at r = 2^(1/6) sigma (potential minimum)"
+          },
+          {
+            "name": "test_force_is_negative_potential_gradient",
+            "passed": true,
+            "detail": "Numerical -dV/dr matches the analytic Lennard-Jones force"
+          },
+          {
+            "name": "test_energy_conservation_velocity_verlet",
+            "passed": true,
+            "detail": "Total energy drift is small over 500 steps of velocity-Verlet"
+          },
+          {
+            "name": "test_forces_are_newton_third_law",
+            "passed": true,
+            "detail": "Forces on two particles are equal and opposite"
+          },
+          {
+            "name": "determinism_check",
+            "passed": true,
+            "detail": "Same seed and inputs produce identical measurements"
+          },
+          {
+            "name": "audit:evidence_paths_exist",
+            "passed": true,
+            "detail": "all evidence paths exist"
+          },
+          {
+            "name": "audit:verdict_consistency",
+            "passed": true,
+            "detail": "verdicts consistent with tolerance rules"
+          },
+          {
+            "name": "audit:no_promotional_language",
+            "passed": true,
+            "detail": "none found"
+          },
+          {
+            "name": "audit:markdown_from_json",
+            "passed": true,
+            "detail": "required sections present and claim values match JSON"
+          },
+          {
+            "name": "audit:reproduce_commands_status_stated",
+            "passed": true,
+            "detail": "stated"
+          },
+          {
+            "name": "audit:no_self_report_of_tuning",
+            "passed": true,
+            "detail": "tuning (if any) is logged and downgraded"
+          },
+          {
+            "name": "audit:sidecar_schema",
+            "passed": true,
+            "detail": "sidecar JSON validates against schema"
+          }
+        ],
+        "matched": [],
+        "not_matched": [
+          "C1: NOT ATTEMPTED"
+        ],
+        "notes": "Overall verdict: NOT ATTEMPTED; confidence: Medium. No paper claim could be measured by the prototype; all scoped metrics are recorded as NOT ATTEMPTED. Biggest caveat: the prototype is toy/property-level and cannot test full-scale paper benchmarks.",
+        "seed": 0,
+        "duration_seconds": 1.246,
+        "log_path": "/home/runner/work/research-forge-protein-biotech-site/research-forge-protein-biotech-site/source/prototypes/2612-37254/logs/validation.log",
+        "ran_at": "2026-12-23T14:42:39.684520Z"
+      },
+      "files": [
+        "README.md",
+        "benchmark.py",
+        "demo.ipynb",
+        "requirements.txt",
+        "src/method.py",
+        "tests/test_method.py"
+      ],
+      "implementation_code": "\"\"\"Velocity-Verlet integration of a toy Lennard-Jones particle system (dimensionless units).\nEducational physics simulation — BIOSAFETY: no biological protocols.\n\"\"\"\nfrom __future__ import annotations\nimport numpy as np\n\nEPSILON = 1.0\nSIGMA = 1.0\nMASS = 1.0\n\n\ndef lj_potential(r):\n    sr6 = (SIGMA / r) ** 6\n    return 4.0 * EPSILON * (sr6 * sr6 - sr6)\n\n\ndef lj_force_magnitude(r):\n    \"\"\"Radial force magnitude F(r) = -dV/dr (positive = repulsive).\"\"\"\n    sr6 = (SIGMA / r) ** 6\n    return 24.0 * EPSILON / r * (2.0 * sr6 * sr6 - sr6)\n\n\ndef total_energy(pos, vel):\n    pe = 0.0\n    n = len(pos)\n    for i in range(n):\n        for j in range(i + 1, n):\n            r = float(np.linalg.norm(pos[i] - pos[j]))\n            pe += lj_potential(r)\n    ke = 0.5 * MASS * float(np.sum(vel * vel))\n    return ke + pe, ke, pe\n\n\ndef forces(pos):\n    f = np.zeros_like(pos)\n    n = len(pos)\n    for i in range(n):\n        for j in range(n):\n            if i == j:\n                continue\n            d = pos[i] - pos[j]\n            r = float(np.linalg.norm(d))\n            fmag = lj_force_magnitude(r)\n            f[i] += fmag * d / r\n    return f\n\n\ndef velocity_verlet(pos, vel, dt=0.002, steps=500):\n    pos = np.asarray(pos, dtype=float).copy()\n    vel = np.asarray(vel, dtype=float).copy()\n    f = forces(pos)\n    energies = [total_energy(pos, vel)[0]]\n    for _ in range(steps):\n        vel = vel + 0.5 * dt * f / MASS\n        pos = pos + dt * vel\n        f = forces(pos)\n        vel = vel + 0.5 * dt * f / MASS\n        energies.append(total_energy(pos, vel)[0])\n    return pos, vel, np.array(energies)\n\n\ndef dimer_initial(separation=1.12):\n    pos = np.array([[0.0, 0.0, 0.0], [separation, 0.0, 0.0]])\n    vel = np.array([[0.0, 0.0, 0.0], [0.0, 0.0, 0.0]])\n    return pos, vel\n",
+      "tests_code": "import sys\nfrom pathlib import Path\nimport numpy as np\nsys.path.insert(0, str(Path(__file__).resolve().parents[1] / \"src\"))\nimport method\n\n\ndef test_equilibrium_separation_zero_force():\n    \"\"\"Lennard-Jones force is zero at r = 2^(1/6) sigma (potential minimum)\"\"\"\n    r_eq = 2.0 ** (1.0 / 6.0)\n    assert abs(method.lj_force_magnitude(r_eq)) < 1e-9\n    assert method.lj_potential(r_eq) < -0.99\n    assert abs(method.lj_potential(1.0)) < 1e-12\n\n\ndef test_force_is_negative_potential_gradient():\n    \"\"\"Numerical -dV/dr matches the analytic Lennard-Jones force\"\"\"\n    r = 1.3\n    h = 1e-6\n    numeric = -(method.lj_potential(r + h) - method.lj_potential(r - h)) / (2 * h)\n    assert abs(numeric - method.lj_force_magnitude(r)) < 1e-5\n\n\ndef test_energy_conservation_velocity_verlet():\n    \"\"\"Total energy drift is small over 500 steps of velocity-Verlet\"\"\"\n    pos, vel = method.dimer_initial(separation=1.2)\n    # give them relative velocity to oscillate\n    vel[0] = [0.0, 0.3, 0.0]; vel[1] = [0.0, -0.3, 0.0]\n    _p, _v, energies = method.velocity_verlet(pos, vel, dt=0.001, steps=1000)\n    drift = abs(energies[-1] - energies[0]) / max(abs(energies[0]), 1e-9)\n    assert drift < 1e-3\n\n\ndef test_forces_are_newton_third_law():\n    \"\"\"Forces on two particles are equal and opposite\"\"\"\n    f = method.forces(method.dimer_initial(1.3)[0])\n    assert np.allclose(f[0], -f[1])\n",
+      "benchmark_code": "import argparse, json, sys\nfrom pathlib import Path\nimport numpy as np\nsys.path.insert(0, \"src\")\nimport method\n\ndef main():\n    ap = argparse.ArgumentParser(); ap.add_argument(\"--seeds\", type=int, default=5); ap.add_argument(\"--out\", default=\"results/measurements.json\")\n    a = ap.parse_args()\n    pos, vel = method.dimer_initial(1.2)\n    vel[0] = [0.0, 0.3, 0.0]; vel[1] = [0.0, -0.3, 0.0]\n    _p, _v, energies = method.velocity_verlet(pos, vel, dt=0.001, steps=1000)\n    drift = abs(energies[-1] - energies[0]) / max(abs(energies[0]), 1e-9)\n    r_eq = 2.0 ** (1.0 / 6.0)\n    out = {\"deterministic\": True, \"seeds\": list(range(a.seeds)),\n           \"measurements\": {\n               \"relative_energy_drift\": {\"mean\": float(drift), \"std\": 0.0, \"n\": 1, \"deterministic\": True, \"aliases\": [\"energy drift\", \"drift\"], \"evidence\": \"results/measurements.json\"},\n               \"equilibrium_distance\": {\"mean\": float(r_eq), \"std\": 0.0, \"n\": 1, \"deterministic\": True, \"aliases\": [\"equilibrium separation\"], \"evidence\": \"results/measurements.json\"}},\n           \"properties\": [{\"name\": \"energy_conservation\", \"passed\": bool(drift < 1e-3)}]}\n    Path(a.out).parent.mkdir(parents=True, exist_ok=True)\n    Path(a.out).write_text(json.dumps(out, indent=2))\nif __name__ == \"__main__\":\n    main()\n",
+      "requirements": "numpy>=2.0\npytest>=8.0\n",
+      "run_commands": [
+        "cd /home/runner/work/research-forge-protein-biotech-site/research-forge-protein-biotech-site/source/prototypes/2612-37254",
         "PYTHONPATH=src python -m pytest tests -q",
         "PYTHONPATH=src python benchmark.py --out results/measurements.json"
       ]
@@ -3250,6 +3378,238 @@
       ]
     },
     {
+      "slug": "10-64898-2026-12-15-773945",
+      "paper_id": "10-64898-2026-12-15-773945",
+      "title": "RFviewJS: an all-in-one library for RNA secondary structure interactive drawing with chemical probing and covariation annotations",
+      "template": "secondary_structure",
+      "status": "not_attempted",
+      "difficulty": 2,
+      "potential": 5,
+      "readme": "# RFviewJS: an all-in-one library for RNA secondary structure interactive drawing with chemical probing and covariation annotations\n\n- **Paper:** [10-64898-2026-12-15-773945](https://www.biorxiv.org/content/10.64898/2026.12.15.773945v1)\n- **Prototype template:** `secondary_structure` — Secondary Structure Predictor\n- **Generated:** 2026-12-22T14:52:58.777629+00:00\n\n## What\n\nWindowed sequence classifier predicting synthetic H/E/C secondary-structure labels with sequence-identity-aware splits.\n\nPipeline summary of the paper (original wording, from the abstract only):\n\n> Here we introduce RFviewJS, a self-contained, zero-dependency JavaScript library capable of rendering interactive RNA secondary structures with support for multiple file formats (dot-bracket, CT and Stockholm), chemical probing reactivity data, consensus structure from multiple sequence alignments, base-pair and helix-level covariation annotation, pseudoknot rendering, RNA 3D motif annotation, animated transitions between alternative secondary structures for the same RNA, and direct fetching of Rfam family alignments.\n\n## Why\n\nThis prototype re-implements the core mathematical or algorithmic mechanism at\ntoy / property-test scale so that its behaviour can be tested against analytic\nlimits. It is **not** a full-scale reproduction of the paper's experiments.\n\n## How\n\n```bash\nPYTHONPATH=src python -m pytest tests -q\nPYTHONPATH=src python benchmark.py --out results/measurements.json\n```\n\nOpen `demo.ipynb` for a notebook walkthrough. Results are written to\n`results/measurements.json`; verification logs to `logs/validation.log`; the\naudited report to `REPRODUCTION_REPORT.md` + `reproduction_report.json`.\n\n## Assumptions\n\n- Synthetic sequence/structure data with toy labeling rule.\n- Simple windowed nearest-centroid or logistic model.\n- Split by sequence identity, not random.\n\n\n## Tool stack (domain)\n\nBiopython, RDKit, OpenMM, PyTorch, ESM/OpenFold wrappers (optional, check licenses), scanpy\n\n## Notices\n\n- BIOSAFETY NOTICE: prototypes are educational, use synthetic/public data, and must never be used to enhance pathogen transmissibility or virulence, design toxins, or evade biosecurity screening.\n- Benchmark on public datasets with split-by-sequence-identity to avoid leakage.\n- BIOSAFETY: educational prototype on synthetic data only; no pathogen, toxin, or virulence-related design.\n\n\n## Reproduction status\n\nSee `REPRODUCTION_REPORT.md`. Verdicts are generated only from measured artifacts\nand pre-declared tolerances; out-of-scope paper claims are marked NOT ATTEMPTED.\n",
+      "report_md": "# Reproduction Report: RFviewJS: an all-in-one library for RNA secondary structure interactive drawing with chemical probing and covariation annotations\n\n## 0. Summary\n\nOverall verdict: NOT ATTEMPTED; confidence: Medium. No paper claim could be measured by the prototype; all scoped metrics are recorded as NOT ATTEMPTED. Biggest caveat: the prototype is toy/property-level and cannot test full-scale paper benchmarks.\n\n## 1. Metadata\n\n- Paper id: 10-64898-2026-12-15-773945\n- URL: https://www.biorxiv.org/content/10.64898/2026.12.15.773945v1\n- Version/date: 2026-12-19\n- Report date: 2026-12-22T14:52:59.547380+00:00\n- Prototype commit: 5305778\n- Generator: research-forge-reproduction/1.0\n- Report JSON: reproduction_report.json (report_version 1.0)\n\n## 2. Scope\n\nClaims in scope and out of scope (see table in section 3). \"Reproduction\" here means a toy/property-level re-implementation tested against analytic limits and, where a metric matches, the paper-reported value.\n\n- C1 [OUT OF SCOPE] qualitative result: NOT ATTEMPTED: no numeric paper claim was extractable from the abstract; prototype only verifies implementation properties.\n\n## 3. Results vs Paper\n\n| Claim ID | Metric | [PAPER] value (+source) | [MEASURED] mean ± std (n runs) | Tolerance rule | Delta | Verdict | Evidence file |\n|---|---|---|---|---|---|---|---|\n| C1 | qualitative result | [PAPER] Here we introduce RFviewJS, a self-contained, zero-dependency JavaScript library capable of rendering interactive RNA secondary structures with support for multiple file formats (dot-bracket, CT and S (https://www.biorxiv.org/content/10.64898/2026.12.15.773945v1) | [MEASURED] NOT RUN | — | — | NOT ATTEMPTED | — |\n\nNo figure is generated for a claim with no measured value.\n\n## 4. Verification Tests\n\n| Test | What it checks | Result | Command |\n|---|---|---|---|\n| test_identity_split_disjoint_and_bounded | Split by sequence identity keeps train/test families disjoint | PASS | PYTHONPATH=src python -m pytest tests -q |\n| test_window_feature_dimensions_and_sums | Window features have one column per residue group and sum to <= 1 | PASS | PYTHONPATH=src python -m pytest tests -q |\n| test_secondary_structure_accuracy_above_baseline | Windowed classifier beats the majority-class baseline on held-out families | PASS | PYTHONPATH=src python -m pytest tests -q |\n| determinism_check | Same seed and inputs produce identical measurements | PASS | python benchmark.py --out results/measurements.repeat.json |\n\n## 5. Implementation Fidelity\n\n| Item | Status | Note |\n|---|---|---|\n| Full paper text | Omitted | Abstract + structured summary only in the offline pipeline |\n| Official reference code | Not compared | No reference code was executed in this run |\n\n## 6. Deviations Log\n\n- No tuning toward target values was performed. No deviations logged beyond the toy-scale scope stated in section 2.\n\n## 7. Failure & Discrepancy Analysis\n\n- No claim is currently in a failing/inconclusive state; out-of-scope claims are listed as NOT ATTEMPTED.\n\n## 8. Experimental Environment\n\n- OS: Linux 7.0.0-1024-azure\n- Python: 3.12.16\n- Packages: numpy=2.5.5, pytest=9.2.0, pydantic=2.14.4\n- Hardware: x86_64; CPUs=4\n- Seeds: [0, 1, 2, 3, 4]\n- Total runtime: 0.761 s; approximate cost: $0.00\n\n## 9. How to Reproduce\n\n```bash\ncd /home/runner/work/research-forge-protein-biotech-site/research-forge-protein-biotech-site/source/prototypes/10-64898-2026-12-15-773945\nPYTHONPATH=src python -m pytest tests -q\nPYTHONPATH=src python benchmark.py --out results/measurements.json\n```\n\nCommands were verified by execution.\n\n## 10. Limitations & Threats to Validity\n\n- This is a property-level / toy-scale prototype, not a full-scale benchmark reproduction.\n- The paper's full datasets, compute budget and proprietary details were not available.\n- The abstract is the only paper text used by the offline summarizer; full-text details may be missing.\n- Domain notice: NOTICE: BIOSAFETY NOTICE: prototypes are educational, use synthetic/public data, and must never be used to enhance pathogen transmissibility or virulence, design toxins, or evade biosecurity screening.\n- Domain notice: NOTICE: Benchmark on public datasets with split-by-sequence-identity to avoid leakage.\n\n## 11. Application Notes\n\n- [INTERPRETATION] The implementation demonstrates the core mathematical/algorithmic mechanism on toy or analytic cases.\n- [INTERPRETATION] Applicability to real systems requires higher-fidelity models, real data and domain validation.\n\n## 12. Provenance & Audit Trail\n\n- prototype_path=/home/runner/work/research-forge-protein-biotech-site/research-forge-protein-biotech-site/source/prototypes/10-64898-2026-12-15-773945\n- code_commit=5305778\n- generated_by=research-forge reproduction auditor\n- llm_provider=mock (no cost)\n- Missing input: Full paper text (PDF) was not downloaded; abstract + metadata only.\n- Missing input: Official reference code was not executed.\n- Missing input: Real public protein structure dataset not downloaded; synthetic data used.\n- Missing input: NOTICE: BIOSAFETY NOTICE: prototypes are educational, use synthetic/public data, and must never be used to enhance pathogen transmissibility or virulence, design toxins, or evade biosecurity screening.\n- Missing input: NOTICE: Benchmark on public datasets with split-by-sequence-identity to avoid leakage.\n",
+      "report_json": {
+        "paper_id": "10-64898-2026-12-15-773945",
+        "report_version": "1.0",
+        "paper_title": "RFviewJS: an all-in-one library for RNA secondary structure interactive drawing with chemical probing and covariation annotations",
+        "paper_url": "https://www.biorxiv.org/content/10.64898/2026.12.15.773945v1",
+        "paper_version": "2026-12-19",
+        "overall_verdict": "NOT ATTEMPTED",
+        "confidence": "Medium",
+        "confidence_reasons": [
+          "One or more paper claims are out of scope for the toy/property-level prototype."
+        ],
+        "summary": "Overall verdict: NOT ATTEMPTED; confidence: Medium. No paper claim could be measured by the prototype; all scoped metrics are recorded as NOT ATTEMPTED. Biggest caveat: the prototype is toy/property-level and cannot test full-scale paper benchmarks.",
+        "claims": [
+          {
+            "id": "C1",
+            "text": "Here we introduce RFviewJS, a self-contained, zero-dependency JavaScript library capable of rendering interactive RNA secondary structures with support for multiple file formats (dot-bracket, CT and Stockholm), chemical probing reactivity data, consensus structure from multiple sequence alignments, ",
+            "metric": "qualitative result",
+            "paper_value": "Here we introduce RFviewJS, a self-contained, zero-dependency JavaScript library capable of rendering interactive RNA secondary structures with support for multiple file formats (dot-bracket, CT and S",
+            "paper_source": "https://www.biorxiv.org/content/10.64898/2026.12.15.773945v1",
+            "conditions": "abstract only",
+            "in_scope": false,
+            "out_of_scope_reason": "NOT ATTEMPTED: no numeric paper claim was extractable from the abstract; prototype only verifies implementation properties.",
+            "tolerance_rule": "",
+            "measured_mean": null,
+            "measured_std": null,
+            "n_runs": 0,
+            "delta": null,
+            "verdict": "NOT ATTEMPTED",
+            "evidence_paths": [],
+            "notes": ""
+          }
+        ],
+        "deviations": [],
+        "environment": {
+          "os": "Linux 7.0.0-1024-azure",
+          "python": "3.12.16",
+          "packages": {
+            "numpy": "2.5.5",
+            "pytest": "9.2.0",
+            "pydantic": "2.14.4"
+          },
+          "hardware": "x86_64; CPUs=4",
+          "seeds": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "dataset_versions": {},
+          "total_runtime_s": 0.761,
+          "cost_usd": 0.0,
+          "lock_file_hash": "",
+          "container_image": ""
+        },
+        "tests": [
+          {
+            "name": "test_identity_split_disjoint_and_bounded",
+            "what_it_checks": "Split by sequence identity keeps train/test families disjoint",
+            "status": "PASS",
+            "command": "PYTHONPATH=src python -m pytest tests -q",
+            "evidence_paths": [
+              "logs/junit.xml",
+              "logs/validation.log"
+            ]
+          },
+          {
+            "name": "test_window_feature_dimensions_and_sums",
+            "what_it_checks": "Window features have one column per residue group and sum to <= 1",
+            "status": "PASS",
+            "command": "PYTHONPATH=src python -m pytest tests -q",
+            "evidence_paths": [
+              "logs/junit.xml",
+              "logs/validation.log"
+            ]
+          },
+          {
+            "name": "test_secondary_structure_accuracy_above_baseline",
+            "what_it_checks": "Windowed classifier beats the majority-class baseline on held-out families",
+            "status": "PASS",
+            "command": "PYTHONPATH=src python -m pytest tests -q",
+            "evidence_paths": [
+              "logs/junit.xml",
+              "logs/validation.log"
+            ]
+          },
+          {
+            "name": "determinism_check",
+            "what_it_checks": "Same seed and inputs produce identical measurements",
+            "status": "PASS",
+            "command": "python benchmark.py --out results/measurements.repeat.json",
+            "evidence_paths": [
+              "logs/validation.log",
+              "results/measurements.json"
+            ]
+          }
+        ],
+        "missing_inputs": [
+          "Full paper text (PDF) was not downloaded; abstract + metadata only.",
+          "Official reference code was not executed.",
+          "Real public protein structure dataset not downloaded; synthetic data used.",
+          "NOTICE: BIOSAFETY NOTICE: prototypes are educational, use synthetic/public data, and must never be used to enhance pathogen transmissibility or virulence, design toxins, or evade biosecurity screening.",
+          "NOTICE: Benchmark on public datasets with split-by-sequence-identity to avoid leakage."
+        ],
+        "how_to_reproduce": [
+          "cd /home/runner/work/research-forge-protein-biotech-site/research-forge-protein-biotech-site/source/prototypes/10-64898-2026-12-15-773945",
+          "PYTHONPATH=src python -m pytest tests -q",
+          "PYTHONPATH=src python benchmark.py --out results/measurements.json"
+        ],
+        "reproduction_commands_verified": true,
+        "limitations": [
+          "This is a property-level / toy-scale prototype, not a full-scale benchmark reproduction.",
+          "The paper's full datasets, compute budget and proprietary details were not available.",
+          "The abstract is the only paper text used by the offline summarizer; full-text details may be missing.",
+          "Domain notice: NOTICE: BIOSAFETY NOTICE: prototypes are educational, use synthetic/public data, and must never be used to enhance pathogen transmissibility or virulence, design toxins, or evade biosecurity screening.",
+          "Domain notice: NOTICE: Benchmark on public datasets with split-by-sequence-identity to avoid leakage."
+        ],
+        "application_notes": [
+          "[INTERPRETATION] The implementation demonstrates the core mathematical/algorithmic mechanism on toy or analytic cases.",
+          "[INTERPRETATION] Applicability to real systems requires higher-fidelity models, real data and domain validation."
+        ],
+        "provenance": [
+          "prototype_path=/home/runner/work/research-forge-protein-biotech-site/research-forge-protein-biotech-site/source/prototypes/10-64898-2026-12-15-773945",
+          "code_commit=5305778",
+          "generated_by=research-forge reproduction auditor",
+          "llm_provider=mock (no cost)"
+        ],
+        "excluded": false,
+        "exclusion_reason": "",
+        "generated_at": "2026-12-22T14:52:59.547380Z",
+        "code_commit": "5305778",
+        "generator_version": "research-forge-reproduction/1.0"
+      },
+      "validation": {
+        "paper_id": "10-64898-2026-12-15-773945",
+        "prototype_path": "/home/runner/work/research-forge-protein-biotech-site/research-forge-protein-biotech-site/source/prototypes/10-64898-2026-12-15-773945",
+        "status": "not_attempted",
+        "checks": [
+          {
+            "name": "test_identity_split_disjoint_and_bounded",
+            "passed": true,
+            "detail": "Split by sequence identity keeps train/test families disjoint"
+          },
+          {
+            "name": "test_window_feature_dimensions_and_sums",
+            "passed": true,
+            "detail": "Window features have one column per residue group and sum to <= 1"
+          },
+          {
+            "name": "test_secondary_structure_accuracy_above_baseline",
+            "passed": true,
+            "detail": "Windowed classifier beats the majority-class baseline on held-out families"
+          },
+          {
+            "name": "determinism_check",
+            "passed": true,
+            "detail": "Same seed and inputs produce identical measurements"
+          },
+          {
+            "name": "audit:evidence_paths_exist",
+            "passed": true,
+            "detail": "all evidence paths exist"
+          },
+          {
+            "name": "audit:verdict_consistency",
+            "passed": true,
+            "detail": "verdicts consistent with tolerance rules"
+          },
+          {
+            "name": "audit:no_promotional_language",
+            "passed": true,
+            "detail": "none found"
+          },
+          {
+            "name": "audit:markdown_from_json",
+            "passed": true,
+            "detail": "required sections present and claim values match JSON"
+          },
+          {
+            "name": "audit:reproduce_commands_status_stated",
+            "passed": true,
+            "detail": "stated"
+          },
+          {
+            "name": "audit:no_self_report_of_tuning",
+            "passed": true,
+            "detail": "tuning (if any) is logged and downgraded"
+          },
+          {
+            "name": "audit:sidecar_schema",
+            "passed": true,
+            "detail": "sidecar JSON validates against schema"
+          }
+        ],
+        "matched": [],
+        "not_matched": [
+          "C1: NOT ATTEMPTED"
+        ],
+        "notes": "Overall verdict: NOT ATTEMPTED; confidence: Medium. No paper claim could be measured by the prototype; all scoped metrics are recorded as NOT ATTEMPTED. Biggest caveat: the prototype is toy/property-level and cannot test full-scale paper benchmarks.",
+        "seed": 0,
+        "duration_seconds": 0.761,
+        "log_path": "/home/runner/work/research-forge-protein-biotech-site/research-forge-protein-biotech-site/source/prototypes/10-64898-2026-12-15-773945/logs/validation.log",
+        "ran_at": "2026-12-22T14:52:59.549613Z"
+      },
+      "files": [
+        "README.md",
+        "benchmark.py",
+        "demo.ipynb",
+        "requirements.txt",
+        "src/method.py",
+        "tests/test_method.py"
+      ],
+      "implementation_code": "\"\"\"Windowed secondary-structure (H/E/C) classifier on synthetic sequences with\nsplit-by-sequence-identity. Synthetic data only — BIOSAFETY: educational prototype.\n\"\"\"\nfrom __future__ import annotations\nimport numpy as np\n\nGROUPS = {\n    \"hydrophobic\": set(\"AVILMFWY\"),\n    \"polar\": set(\"STNQ\"),\n    \"charged\": set(\"DEKRH\"),\n    \"turn\": set(\"GPC\"),\n}\nLABELS = [\"H\", \"E\", \"C\"]\n\n\ndef make_sequences(n_families=16, variants=5, segments=3, seg_len=6, seed=0):\n    \"\"\"Generate synthetic sequences labeled H/E/C by segment; returns (seqs, labels, fams).\"\"\"\n    rng = np.random.default_rng(seed)\n    seqs, labels, fams = [], [], []\n    for fam in range(n_families):\n        template_seq, template_lab = [], []\n        for _ in range(segments):\n            lab = LABELS[fam % 3]\n            if lab == \"H\":\n                pool = list(\"AALMKE\")\n            elif lab == \"E\":\n                pool = list(\"VVIIYY\")\n            else:\n                pool = list(\"GGPPSN\")\n            template_seq.append(\"\".join(rng.choice(pool, size=seg_len)))\n            template_lab.extend([lab] * seg_len)\n        for _ in range(variants):\n            s = list(\"\".join(template_seq))\n            for pos in rng.choice(len(s), size=max(1, len(s) // 6), replace=False):\n                s[pos] = rng.choice(list(\"ACDEFGHIKLMNPQRSTVWY\"))\n            seqs.append(\"\".join(s))\n            labels.append(list(template_lab))\n            fams.append(fam)\n    return seqs, labels, np.array(fams)\n\n\ndef sequence_identity(a, b):\n    return sum(x == y for x, y in zip(a, b, strict=True)) / max(1, len(a))\n\n\ndef max_identity_between(seqs_a, seqs_b):\n    return max((sequence_identity(a, b) for a in seqs_a for b in seqs_b), default=0.0)\n\n\ndef split_by_identity(seqs, fams, n_test_families=3):\n    uniq = sorted(set(map(int, fams)))\n    test_f = set(uniq[:n_test_families])\n    tr = np.array([i for i, f in enumerate(fams) if int(f) not in test_f])\n    te = np.array([i for i, f in enumerate(fams) if int(f) in test_f])\n    return tr, te\n\n\ndef window_features(seq, window=5):\n    pad = window // 2\n    padded = \"G\" * pad + seq + \"G\" * pad\n    feats, labs = [], []\n    for i in range(len(seq)):\n        w = padded[i:i + window]\n        feats.append([sum(ch in g for ch in w) / window for g in GROUPS.values()])\n    return np.array(feats), labs\n\n\ndef featurize(seqs, labels):\n    X, y = [], []\n    for s, labs in zip(seqs, labels, strict=True):\n        f, _ = window_features(s)\n        X.append(f)\n        y.extend(labs)\n    return np.vstack(X), np.array(y)\n\n\nclass NearestCentroid:\n    def fit(self, X, y):\n        self.classes_ = sorted(set(y))\n        self.centroids_ = {c: X[y == c].mean(axis=0) for c in self.classes_}\n        return self\n\n    def predict(self, X):\n        dists = np.stack([np.linalg.norm(X - self.centroids_[c], axis=1) for c in self.classes_], axis=1)\n        return np.array(self.classes_)[np.argmin(dists, axis=1)]\n\n\ndef accuracy(y_true, y_pred):\n    return float(np.mean(np.asarray(y_true) == np.asarray(y_pred)))\n",
+      "tests_code": "import sys\nfrom pathlib import Path\nimport numpy as np\nsys.path.insert(0, str(Path(__file__).resolve().parents[1] / \"src\"))\nimport method\n\n\ndef test_identity_split_disjoint_and_bounded():\n    \"\"\"Split by sequence identity keeps train/test families disjoint\"\"\"\n    seqs, labels, fams = method.make_sequences(seed=0)\n    tr, te = method.split_by_identity(seqs, fams)\n    assert set(fams[tr]).isdisjoint(set(fams[te]))\n    assert method.max_identity_between([seqs[i] for i in tr], [seqs[i] for i in te]) <= 0.8\n\n\ndef test_window_feature_dimensions_and_sums():\n    \"\"\"Window features have one column per residue group and sum to <= 1\"\"\"\n    seqs, labels, _ = method.make_sequences(seed=0)\n    f, _ = method.window_features(seqs[0])\n    assert f.shape == (len(seqs[0]), 4)\n    assert np.all(f >= 0) and np.all(f.sum(axis=1) <= 1.0 + 1e-9)\n\n\ndef test_secondary_structure_accuracy_above_baseline():\n    \"\"\"Windowed classifier beats the majority-class baseline on held-out families\"\"\"\n    seqs, labels, fams = method.make_sequences(seed=0)\n    tr, te = method.split_by_identity(seqs, fams)\n    Xtr, ytr = method.featurize([seqs[i] for i in tr], [labels[i] for i in tr])\n    Xte, yte = method.featurize([seqs[i] for i in te], [labels[i] for i in te])\n    clf = method.NearestCentroid().fit(Xtr, ytr)\n    acc = method.accuracy(yte, clf.predict(Xte))\n    majority = max(np.mean(yte == c) for c in set(yte))\n    assert acc > majority and acc > 0.5\n",
+      "benchmark_code": "import argparse, json, sys\nfrom pathlib import Path\nimport numpy as np\nsys.path.insert(0, \"src\")\nimport method\n\ndef main():\n    ap = argparse.ArgumentParser(); ap.add_argument(\"--seeds\", type=int, default=5); ap.add_argument(\"--out\", default=\"results/measurements.json\")\n    a = ap.parse_args()\n    seqs, labels, fams = method.make_sequences(seed=0)\n    tr, te = method.split_by_identity(seqs, fams)\n    Xtr, ytr = method.featurize([seqs[i] for i in tr], [labels[i] for i in tr])\n    Xte, yte = method.featurize([seqs[i] for i in te], [labels[i] for i in te])\n    acc = method.accuracy(yte, method.NearestCentroid().fit(Xtr, ytr).predict(Xte))\n    max_id = method.max_identity_between([seqs[i] for i in tr], [seqs[i] for i in te])\n    out = {\"deterministic\": True, \"seeds\": list(range(a.seeds)),\n           \"measurements\": {\n               \"secondary_structure_accuracy\": {\"mean\": acc, \"std\": 0.0, \"n\": 1, \"deterministic\": True, \"aliases\": [\"accuracy\", \"q3 accuracy\"], \"evidence\": \"results/measurements.json\"},\n               \"max_train_test_sequence_identity\": {\"mean\": max_id, \"std\": 0.0, \"n\": 1, \"deterministic\": True, \"aliases\": [\"sequence identity\"], \"evidence\": \"results/measurements.json\"}},\n           \"properties\": [{\"name\": \"split_by_sequence_identity\", \"passed\": max_id <= 0.8}],\n           \"missing_inputs\": [\"Real public protein structure dataset not downloaded; synthetic data used.\"]}\n    Path(a.out).parent.mkdir(parents=True, exist_ok=True)\n    Path(a.out).write_text(json.dumps(out, indent=2))\nif __name__ == \"__main__\":\n    main()\n",
+      "requirements": "numpy>=2.0\npytest>=8.0\n",
+      "run_commands": [
+        "cd /home/runner/work/research-forge-protein-biotech-site/research-forge-protein-biotech-site/source/prototypes/10-64898-2026-12-15-773945",
+        "PYTHONPATH=src python -m pytest tests -q",
+        "PYTHONPATH=src python benchmark.py --out results/measurements.json"
+      ]
+    },
+    {
       "slug": "10-64898-2026-03-26-714643",
       "paper_id": "10-64898-2026-03-26-714643",
       "title": "CCIDeconv: Hierarchical model for deconvolution of subcellular cell-cell interactions in single-cell data",
@@ -3515,6 +3875,238 @@
       "requirements": "numpy>=2.0\npytest>=8.0\n",
       "run_commands": [
         "cd /home/runner/work/research-forge-protein-biotech-site/research-forge-protein-biotech-site/source/prototypes/10-64898-2026-03-26-714643",
+        "PYTHONPATH=src python -m pytest tests -q",
+        "PYTHONPATH=src python benchmark.py --out results/measurements.json"
+      ]
+    },
+    {
+      "slug": "2612-37146",
+      "paper_id": "2612.37146",
+      "title": "Scalable Supervised Optimal Transport of Gaussian Mixture Models",
+      "template": "scrna_clustering",
+      "status": "not_attempted",
+      "difficulty": 2,
+      "potential": 5,
+      "readme": "# Scalable Supervised Optimal Transport of Gaussian Mixture Models\n\n- **Paper:** [2612.37146](https://arxiv.org/abs/2612.37146v1)\n- **Prototype template:** `scrna_clustering` — scRNA Clustering Workflow\n- **Generated:** 2026-12-23T14:42:39.690013+00:00\n\n## What\n\nSynthetic single-cell expression workflow with normalization, PCA-like projection, k-means clustering and adjusted-Rand evaluation.\n\nPipeline summary of the paper (original wording, from the abstract only):\n\n> For additional scalability, we introduce a diagonal approximation of the GBW metric that reduces the cost of comparing component covariances from cubic to linear in the latent dimension.\n\n## Why\n\nThis prototype re-implements the core mathematical or algorithmic mechanism at\ntoy / property-test scale so that its behaviour can be tested against analytic\nlimits. It is **not** a full-scale reproduction of the paper's experiments.\n\n## How\n\n```bash\nPYTHONPATH=src python -m pytest tests -q\nPYTHONPATH=src python benchmark.py --out results/measurements.json\n```\n\nOpen `demo.ipynb` for a notebook walkthrough. Results are written to\n`results/measurements.json`; verification logs to `logs/validation.log`; the\naudited report to `REPRODUCTION_REPORT.md` + `reproduction_report.json`.\n\n## Assumptions\n\n- Synthetic count matrix with planted cell types.\n- Simplified normalization and k-means; no batch correction.\n- Evaluation on held-out synthetic labels.\n\n\n## Tool stack (domain)\n\nBiopython, RDKit, OpenMM, PyTorch, ESM/OpenFold wrappers (optional, check licenses), scanpy\n\n## Notices\n\n- BIOSAFETY NOTICE: prototypes are educational, use synthetic/public data, and must never be used to enhance pathogen transmissibility or virulence, design toxins, or evade biosecurity screening.\n- Benchmark on public datasets with split-by-sequence-identity to avoid leakage.\n- BIOSAFETY: educational workflow on synthetic data only; no clinical or diagnostic use.\n\n\n## Reproduction status\n\nSee `REPRODUCTION_REPORT.md`. Verdicts are generated only from measured artifacts\nand pre-declared tolerances; out-of-scope paper claims are marked NOT ATTEMPTED.\n",
+      "report_md": "# Reproduction Report: Scalable Supervised Optimal Transport of Gaussian Mixture Models\n\n## 0. Summary\n\nOverall verdict: NOT ATTEMPTED; confidence: Medium. No paper claim could be measured by the prototype; all scoped metrics are recorded as NOT ATTEMPTED. Biggest caveat: the prototype is toy/property-level and cannot test full-scale paper benchmarks.\n\n## 1. Metadata\n\n- Paper id: 2612.37146\n- URL: https://arxiv.org/abs/2612.37146v1\n- Version/date: 2026-12-22\n- Report date: 2026-12-23T14:42:40.354118+00:00\n- Prototype commit: 967e9a1\n- Generator: research-forge-reproduction/1.0\n- Report JSON: reproduction_report.json (report_version 1.0)\n\n## 2. Scope\n\nClaims in scope and out of scope (see table in section 3). \"Reproduction\" here means a toy/property-level re-implementation tested against analytic limits and, where a metric matches, the paper-reported value.\n\n- C1 [OUT OF SCOPE] qualitative result: NOT ATTEMPTED: no numeric paper claim was extractable from the abstract; prototype only verifies implementation properties.\n\n## 3. Results vs Paper\n\n| Claim ID | Metric | [PAPER] value (+source) | [MEASURED] mean ± std (n runs) | Tolerance rule | Delta | Verdict | Evidence file |\n|---|---|---|---|---|---|---|---|\n| C1 | qualitative result | [PAPER] For additional scalability, we introduce a diagonal approximation of the GBW metric that reduces the cost of comparing component covariances from cubic to linear in the latent dimension. (https://arxiv.org/abs/2612.37146v1) | [MEASURED] NOT RUN | — | — | NOT ATTEMPTED | — |\n\nNo figure is generated for a claim with no measured value.\n\n## 4. Verification Tests\n\n| Test | What it checks | Result | Command |\n|---|---|---|---|\n| test_ari_identity_and_permutation | ARI is 1 for identical clusterings, invariant to label permutation, 0 for random-ish | PASS | PYTHONPATH=src python -m pytest tests -q |\n| test_normalization_and_shapes | Normalized counts are log1p non-negative and have expected shape | PASS | PYTHONPATH=src python -m pytest tests -q |\n| test_clustering_recovers_planted_cell_types | k-means on variable genes recovers planted cell types (ARI > 0.6) | PASS | PYTHONPATH=src python -m pytest tests -q |\n| test_pipeline_deterministic_for_seed | Same seed yields identical cluster labels | PASS | PYTHONPATH=src python -m pytest tests -q |\n\n## 5. Implementation Fidelity\n\n| Item | Status | Note |\n|---|---|---|\n| Full paper text | Omitted | Abstract + structured summary only in the offline pipeline |\n| Official reference code | Not compared | No reference code was executed in this run |\n\n## 6. Deviations Log\n\n- No tuning toward target values was performed. No deviations logged beyond the toy-scale scope stated in section 2.\n\n## 7. Failure & Discrepancy Analysis\n\n- No claim is currently in a failing/inconclusive state; out-of-scope claims are listed as NOT ATTEMPTED.\n\n## 8. Experimental Environment\n\n- OS: Linux 7.0.0-1024-azure\n- Python: 3.12.16\n- Packages: numpy=2.5.5, pytest=9.2.0, pydantic=2.14.4\n- Hardware: x86_64; CPUs=4\n- Seeds: [0, 1, 2, 3, 4]\n- Total runtime: 0.656 s; approximate cost: $0.00\n\n## 9. How to Reproduce\n\n```bash\ncd /home/runner/work/research-forge-protein-biotech-site/research-forge-protein-biotech-site/source/prototypes/2612-37146\nPYTHONPATH=src python -m pytest tests -q\nPYTHONPATH=src python benchmark.py --out results/measurements.json\n```\n\nCommands were verified by execution.\n\n## 10. Limitations & Threats to Validity\n\n- This is a property-level / toy-scale prototype, not a full-scale benchmark reproduction.\n- The paper's full datasets, compute budget and proprietary details were not available.\n- The abstract is the only paper text used by the offline summarizer; full-text details may be missing.\n- Domain notice: NOTICE: BIOSAFETY NOTICE: prototypes are educational, use synthetic/public data, and must never be used to enhance pathogen transmissibility or virulence, design toxins, or evade biosecurity screening.\n- Domain notice: NOTICE: Benchmark on public datasets with split-by-sequence-identity to avoid leakage.\n\n## 11. Application Notes\n\n- [INTERPRETATION] The implementation demonstrates the core mathematical/algorithmic mechanism on toy or analytic cases.\n- [INTERPRETATION] Applicability to real systems requires higher-fidelity models, real data and domain validation.\n\n## 12. Provenance & Audit Trail\n\n- prototype_path=/home/runner/work/research-forge-protein-biotech-site/research-forge-protein-biotech-site/source/prototypes/2612-37146\n- code_commit=967e9a1\n- generated_by=research-forge reproduction auditor\n- llm_provider=mock (no cost)\n- Missing input: Full paper text (PDF) was not downloaded; abstract + metadata only.\n- Missing input: Official reference code was not executed.\n- Missing input: Real public scRNA dataset not downloaded; synthetic count matrix used.\n- Missing input: NOTICE: BIOSAFETY NOTICE: prototypes are educational, use synthetic/public data, and must never be used to enhance pathogen transmissibility or virulence, design toxins, or evade biosecurity screening.\n- Missing input: NOTICE: Benchmark on public datasets with split-by-sequence-identity to avoid leakage.\n",
+      "report_json": {
+        "paper_id": "2612.37146",
+        "report_version": "1.0",
+        "paper_title": "Scalable Supervised Optimal Transport of Gaussian Mixture Models",
+        "paper_url": "https://arxiv.org/abs/2612.37146v1",
+        "paper_version": "2026-12-22",
+        "overall_verdict": "NOT ATTEMPTED",
+        "confidence": "Medium",
+        "confidence_reasons": [
+          "One or more paper claims are out of scope for the toy/property-level prototype."
+        ],
+        "summary": "Overall verdict: NOT ATTEMPTED; confidence: Medium. No paper claim could be measured by the prototype; all scoped metrics are recorded as NOT ATTEMPTED. Biggest caveat: the prototype is toy/property-level and cannot test full-scale paper benchmarks.",
+        "claims": [
+          {
+            "id": "C1",
+            "text": "For additional scalability, we introduce a diagonal approximation of the GBW metric that reduces the cost of comparing component covariances from cubic to linear in the latent dimension.",
+            "metric": "qualitative result",
+            "paper_value": "For additional scalability, we introduce a diagonal approximation of the GBW metric that reduces the cost of comparing component covariances from cubic to linear in the latent dimension.",
+            "paper_source": "https://arxiv.org/abs/2612.37146v1",
+            "conditions": "abstract only",
+            "in_scope": false,
+            "out_of_scope_reason": "NOT ATTEMPTED: no numeric paper claim was extractable from the abstract; prototype only verifies implementation properties.",
+            "tolerance_rule": "",
+            "measured_mean": null,
+            "measured_std": null,
+            "n_runs": 0,
+            "delta": null,
+            "verdict": "NOT ATTEMPTED",
+            "evidence_paths": [],
+            "notes": ""
+          }
+        ],
+        "deviations": [],
+        "environment": {
+          "os": "Linux 7.0.0-1024-azure",
+          "python": "3.12.16",
+          "packages": {
+            "numpy": "2.5.5",
+            "pytest": "9.2.0",
+            "pydantic": "2.14.4"
+          },
+          "hardware": "x86_64; CPUs=4",
+          "seeds": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "dataset_versions": {},
+          "total_runtime_s": 0.656,
+          "cost_usd": 0.0,
+          "lock_file_hash": "",
+          "container_image": ""
+        },
+        "tests": [
+          {
+            "name": "test_ari_identity_and_permutation",
+            "what_it_checks": "ARI is 1 for identical clusterings, invariant to label permutation, 0 for random-ish",
+            "status": "PASS",
+            "command": "PYTHONPATH=src python -m pytest tests -q",
+            "evidence_paths": [
+              "logs/junit.xml",
+              "logs/validation.log"
+            ]
+          },
+          {
+            "name": "test_normalization_and_shapes",
+            "what_it_checks": "Normalized counts are log1p non-negative and have expected shape",
+            "status": "PASS",
+            "command": "PYTHONPATH=src python -m pytest tests -q",
+            "evidence_paths": [
+              "logs/junit.xml",
+              "logs/validation.log"
+            ]
+          },
+          {
+            "name": "test_clustering_recovers_planted_cell_types",
+            "what_it_checks": "k-means on variable genes recovers planted cell types (ARI > 0.6)",
+            "status": "PASS",
+            "command": "PYTHONPATH=src python -m pytest tests -q",
+            "evidence_paths": [
+              "logs/junit.xml",
+              "logs/validation.log"
+            ]
+          },
+          {
+            "name": "test_pipeline_deterministic_for_seed",
+            "what_it_checks": "Same seed yields identical cluster labels",
+            "status": "PASS",
+            "command": "PYTHONPATH=src python -m pytest tests -q",
+            "evidence_paths": [
+              "logs/junit.xml",
+              "logs/validation.log"
+            ]
+          }
+        ],
+        "missing_inputs": [
+          "Full paper text (PDF) was not downloaded; abstract + metadata only.",
+          "Official reference code was not executed.",
+          "Real public scRNA dataset not downloaded; synthetic count matrix used.",
+          "NOTICE: BIOSAFETY NOTICE: prototypes are educational, use synthetic/public data, and must never be used to enhance pathogen transmissibility or virulence, design toxins, or evade biosecurity screening.",
+          "NOTICE: Benchmark on public datasets with split-by-sequence-identity to avoid leakage."
+        ],
+        "how_to_reproduce": [
+          "cd /home/runner/work/research-forge-protein-biotech-site/research-forge-protein-biotech-site/source/prototypes/2612-37146",
+          "PYTHONPATH=src python -m pytest tests -q",
+          "PYTHONPATH=src python benchmark.py --out results/measurements.json"
+        ],
+        "reproduction_commands_verified": true,
+        "limitations": [
+          "This is a property-level / toy-scale prototype, not a full-scale benchmark reproduction.",
+          "The paper's full datasets, compute budget and proprietary details were not available.",
+          "The abstract is the only paper text used by the offline summarizer; full-text details may be missing.",
+          "Domain notice: NOTICE: BIOSAFETY NOTICE: prototypes are educational, use synthetic/public data, and must never be used to enhance pathogen transmissibility or virulence, design toxins, or evade biosecurity screening.",
+          "Domain notice: NOTICE: Benchmark on public datasets with split-by-sequence-identity to avoid leakage."
+        ],
+        "application_notes": [
+          "[INTERPRETATION] The implementation demonstrates the core mathematical/algorithmic mechanism on toy or analytic cases.",
+          "[INTERPRETATION] Applicability to real systems requires higher-fidelity models, real data and domain validation."
+        ],
+        "provenance": [
+          "prototype_path=/home/runner/work/research-forge-protein-biotech-site/research-forge-protein-biotech-site/source/prototypes/2612-37146",
+          "code_commit=967e9a1",
+          "generated_by=research-forge reproduction auditor",
+          "llm_provider=mock (no cost)"
+        ],
+        "excluded": false,
+        "exclusion_reason": "",
+        "generated_at": "2026-12-23T14:42:40.354118Z",
+        "code_commit": "967e9a1",
+        "generator_version": "research-forge-reproduction/1.0"
+      },
+      "validation": {
+        "paper_id": "2612.37146",
+        "prototype_path": "/home/runner/work/research-forge-protein-biotech-site/research-forge-protein-biotech-site/source/prototypes/2612-37146",
+        "status": "not_attempted",
+        "checks": [
+          {
+            "name": "test_ari_identity_and_permutation",
+            "passed": true,
+            "detail": "ARI is 1 for identical clusterings, invariant to label permutation, 0 for random-ish"
+          },
+          {
+            "name": "test_normalization_and_shapes",
+            "passed": true,
+            "detail": "Normalized counts are log1p non-negative and have expected shape"
+          },
+          {
+            "name": "test_clustering_recovers_planted_cell_types",
+            "passed": true,
+            "detail": "k-means on variable genes recovers planted cell types (ARI > 0.6)"
+          },
+          {
+            "name": "test_pipeline_deterministic_for_seed",
+            "passed": true,
+            "detail": "Same seed yields identical cluster labels"
+          },
+          {
+            "name": "audit:evidence_paths_exist",
+            "passed": true,
+            "detail": "all evidence paths exist"
+          },
+          {
+            "name": "audit:verdict_consistency",
+            "passed": true,
+            "detail": "verdicts consistent with tolerance rules"
+          },
+          {
+            "name": "audit:no_promotional_language",
+            "passed": true,
+            "detail": "none found"
+          },
+          {
+            "name": "audit:markdown_from_json",
+            "passed": true,
+            "detail": "required sections present and claim values match JSON"
+          },
+          {
+            "name": "audit:reproduce_commands_status_stated",
+            "passed": true,
+            "detail": "stated"
+          },
+          {
+            "name": "audit:no_self_report_of_tuning",
+            "passed": true,
+            "detail": "tuning (if any) is logged and downgraded"
+          },
+          {
+            "name": "audit:sidecar_schema",
+            "passed": true,
+            "detail": "sidecar JSON validates against schema"
+          }
+        ],
+        "matched": [],
+        "not_matched": [
+          "C1: NOT ATTEMPTED"
+        ],
+        "notes": "Overall verdict: NOT ATTEMPTED; confidence: Medium. No paper claim could be measured by the prototype; all scoped metrics are recorded as NOT ATTEMPTED. Biggest caveat: the prototype is toy/property-level and cannot test full-scale paper benchmarks.",
+        "seed": 0,
+        "duration_seconds": 0.656,
+        "log_path": "/home/runner/work/research-forge-protein-biotech-site/research-forge-protein-biotech-site/source/prototypes/2612-37146/logs/validation.log",
+        "ran_at": "2026-12-23T14:42:40.356250Z"
+      },
+      "files": [
+        "README.md",
+        "benchmark.py",
+        "demo.ipynb",
+        "requirements.txt",
+        "src/method.py",
+        "tests/test_method.py"
+      ],
+      "implementation_code": "\"\"\"Synthetic single-cell RNA-seq normalization, variable-gene selection, k-means clustering\nand Adjusted Rand Index evaluation. Synthetic data only — educational workflow.\n\"\"\"\nfrom __future__ import annotations\nimport numpy as np\n\n\ndef make_counts(n_cells=60, n_genes=30, n_types=3, seed=0):\n    rng = np.random.default_rng(seed)\n    types = np.repeat(np.arange(n_types), n_cells // n_types)\n    if len(types) < n_cells:\n        types = np.concatenate([types, [n_types - 1] * (n_cells - len(types))])\n    base = rng.gamma(shape=1.5, scale=2.0, size=(n_cells, n_genes))\n    markers = [0, 1, 2]\n    for c in range(n_cells):\n        t = types[c]\n        base[c, markers[t] * 5: markers[t] * 5 + 5] += 12.0\n    counts = rng.poisson(base).astype(float)\n    return counts, types\n\n\ndef normalize_log1p(counts):\n    lib = counts.sum(axis=1, keepdims=True)\n    lib[lib == 0] = 1.0\n    return np.log1p(counts / lib * np.median(lib.sum(axis=1)))\n\n\ndef select_variable_genes(X, n_genes=10):\n    var = X.var(axis=0)\n    idx = np.argsort(var)[::-1][:n_genes]\n    return X[:, idx]\n\n\ndef kmeans(X, k=3, seed=0, iterations=50):\n    rng = np.random.default_rng(seed)\n    # deterministic k-means++-style init\n    centers = [X[rng.integers(len(X))]]\n    for _ in range(1, k):\n        d = np.min(np.stack([np.sum((X - c) ** 2, axis=1) for c in centers]), axis=0)\n        probs = d / d.sum() if d.sum() > 0 else np.ones(len(X)) / len(X)\n        centers.append(X[rng.choice(len(X), p=probs)])\n    centers = np.array(centers)\n    labels = np.zeros(len(X), dtype=int)\n    for _ in range(iterations):\n        dists = np.stack([np.sum((X - c) ** 2, axis=1) for c in centers], axis=1)\n        new_labels = np.argmin(dists, axis=1)\n        if np.array_equal(new_labels, labels):\n            break\n        labels = new_labels\n        for j in range(k):\n            members = X[labels == j]\n            if len(members):\n                centers[j] = members.mean(axis=0)\n    return labels, centers\n\n\ndef adjusted_rand_index(a, b):\n    a = np.asarray(a); b = np.asarray(b)\n    n = len(a)\n    if n < 2:\n        return 1.0\n    comb = lambda x: x * (x - 1) / 2.0\n    # contingency table\n    classes_a = sorted(set(a.tolist())); classes_b = sorted(set(b.tolist()))\n    table = np.array([[np.sum((a == ca) & (b == cb)) for cb in classes_b] for ca in classes_a])\n    sum_ij = float(np.sum(comb(table)))\n    sum_i = float(np.sum(comb(table.sum(axis=1))))\n    sum_j = float(np.sum(comb(table.sum(axis=0))))\n    total = comb(n)\n    expected = sum_i * sum_j / total if total > 0 else 0.0\n    max_index = 0.5 * (sum_i + sum_j)\n    denom = max_index - expected\n    return 1.0 if denom == 0 else (sum_ij - expected) / denom\n\n\ndef pipeline(seed=0):\n    counts, types = make_counts(seed=seed)\n    X = normalize_log1p(counts)\n    X = select_variable_genes(X, 10)\n    X = (X - X.mean(axis=0)) / (X.std(axis=0) + 1e-9)\n    labels, _centers = kmeans(X, k=3, seed=seed)\n    return adjusted_rand_index(types, labels), labels, types\n",
+      "tests_code": "import sys\nfrom pathlib import Path\nimport numpy as np\nsys.path.insert(0, str(Path(__file__).resolve().parents[1] / \"src\"))\nimport method\n\n\ndef test_ari_identity_and_permutation():\n    \"\"\"ARI is 1 for identical clusterings, invariant to label permutation, 0 for random-ish\"\"\"\n    a = np.array([0, 0, 1, 1, 2, 2])\n    assert abs(method.adjusted_rand_index(a, a) - 1.0) < 1e-9\n    assert abs(method.adjusted_rand_index(a, np.array([2, 2, 0, 0, 1, 1])) - 1.0) < 1e-9\n    assert method.adjusted_rand_index(a, np.array([0, 1, 0, 1, 0, 1])) < 1.0\n\n\ndef test_normalization_and_shapes():\n    \"\"\"Normalized counts are log1p non-negative and have expected shape\"\"\"\n    counts, types = method.make_counts(seed=0)\n    X = method.normalize_log1p(counts)\n    assert X.shape == counts.shape\n    assert np.all(X >= 0)\n    assert len(types) == counts.shape[0]\n\n\ndef test_clustering_recovers_planted_cell_types():\n    \"\"\"k-means on variable genes recovers planted cell types (ARI > 0.6)\"\"\"\n    ari, labels, types = method.pipeline(seed=0)\n    assert ari > 0.6\n    assert len(set(labels.tolist())) <= 3\n\n\ndef test_pipeline_deterministic_for_seed():\n    \"\"\"Same seed yields identical cluster labels\"\"\"\n    _, l1, _ = method.pipeline(seed=3)\n    _, l2, _ = method.pipeline(seed=3)\n    assert np.array_equal(l1, l2)\n",
+      "benchmark_code": "import argparse, json, sys\nfrom pathlib import Path\nimport numpy as np\nsys.path.insert(0, \"src\")\nimport method\n\ndef main():\n    ap = argparse.ArgumentParser(); ap.add_argument(\"--seeds\", type=int, default=5); ap.add_argument(\"--out\", default=\"results/measurements.json\")\n    a = ap.parse_args()\n    aris = [method.pipeline(seed=s)[0] for s in range(a.seeds)]\n    out = {\"deterministic\": False, \"seeds\": list(range(a.seeds)),\n           \"measurements\": {\n               \"adjusted_rand_index\": {\"mean\": float(np.mean(aris)), \"std\": float(np.std(aris)), \"n\": a.seeds, \"deterministic\": False, \"aliases\": [\"ari\", \"clustering accuracy\"], \"evidence\": \"results/measurements.json\"}},\n           \"properties\": [{\"name\": \"ari_above_0.6\", \"passed\": float(np.mean(aris)) > 0.6}],\n           \"missing_inputs\": [\"Real public scRNA dataset not downloaded; synthetic count matrix used.\"]}\n    Path(a.out).parent.mkdir(parents=True, exist_ok=True)\n    Path(a.out).write_text(json.dumps(out, indent=2))\nif __name__ == \"__main__\":\n    main()\n",
+      "requirements": "numpy>=2.0\npytest>=8.0\n",
+      "run_commands": [
+        "cd /home/runner/work/research-forge-protein-biotech-site/research-forge-protein-biotech-site/source/prototypes/2612-37146",
         "PYTHONPATH=src python -m pytest tests -q",
         "PYTHONPATH=src python benchmark.py --out results/measurements.json"
       ]

@@ -7,7 +7,7 @@ Robotic labs, high-throughput screening, protocols.
 - [CaliciTyper: a command-line tool for dual genotyping and genomic surveillance of noroviruses and sapoviruses](/research-forge-protein-biotech-site/papers/10-64898-2026-12-16-774617/index.md) — score 0.277
 - [Iterative Structure-Guided Design of Small Molecules That Disrupt a Pathogenic RNA-Protein Interaction](/research-forge-protein-biotech-site/papers/10-64898-2026-12-17-774848/index.md) — score 0.300
 - [Beyond per-plate QC: tracking assay stability and cell line health across longitudinal screening campaigns with CORAL](/research-forge-protein-biotech-site/papers/10-64898-2026-12-17-774969/index.md) — score 0.282
-- [US-Flexalign: a unified platform for flexible structure alignment of proteins and RNAs](/research-forge-protein-biotech-site/papers/10-64898-2026-12-20-775544/index.md) — score 0.377
+- [US-Flexalign: a unified platform for flexible structure alignment of proteins and RNAs](/research-forge-protein-biotech-site/papers/10-64898-2026-12-20-775544/index.md) — score 0.373
 - [A Competitive Mean Absolute Error Does Not Demonstrate Localization: Control Protocol and Benchmarks for Sensor-Agnostic Underwater Acoustic Localization With Prior-Data Fitted Networks](/research-forge-protein-biotech-site/papers/2612-31029/index.md) — score 0.280
 - [Syxplain: A language-model agent system for interpretable equation discovery with symbolic regression](/research-forge-protein-biotech-site/papers/2612-31030/index.md) — score 0.366
 - [Beyond DeepLOB: Novel Deep Learning Architectures for Mid-Price Prediction of Limit Order Book](/research-forge-protein-biotech-site/papers/2612-31148/index.md) — score 0.307
@@ -21,6 +21,10 @@ Robotic labs, high-throughput screening, protocols.
 - [Correlation structures in English through the lens of large language models](/research-forge-protein-biotech-site/papers/2612-37392/index.md) — score 0.323
 - [Basil 1B: Building a Reasoning Diffusion Language Model with Resource-Efficient Training](/research-forge-protein-biotech-site/papers/2612-37545/index.md) — score 0.327
 - [M2E: Lightweight Motion-to-Emotion Inference for Edge-Oriented Micro-Expression Recognition](/research-forge-protein-biotech-site/papers/2612-39371/index.md) — score 0.366
-- [RL Can Be Unscrambled: LLM Checkpoints Show What Was Really Rewarded](/research-forge-protein-biotech-site/papers/2612-45376/index.md) — score 0.432
-- [Neural Network Programming Across Architectures and Modalities](/research-forge-protein-biotech-site/papers/2612-46933/index.md) — score 0.390
-- [Which Interventions Leave the Training Set? Guidance and Composition in Exact Conditional Flow Matching](/research-forge-protein-biotech-site/papers/2612-47173/index.md) — score 0.379
+- [RL Can Be Unscrambled: LLM Checkpoints Show What Was Really Rewarded](/research-forge-protein-biotech-site/papers/2612-45376/index.md) — score 0.428
+- [Neural Network Programming Across Architectures and Modalities](/research-forge-protein-biotech-site/papers/2612-46933/index.md) — score 0.387
+- [Which Interventions Leave the Training Set? Guidance and Composition in Exact Conditional Flow Matching](/research-forge-protein-biotech-site/papers/2612-47173/index.md) — score 0.375
+- [Applications and Extensions of Heuristic Learning: Joint Optimization and Incremental Module Replacement in Robotics and Computer Vision](/research-forge-protein-biotech-site/papers/2612-48653/index.md) — score 0.400
+- [A generative language-model route from compositions to DFT-tested magnetic candidates in the Ce-Co-Fe-Cu system](/research-forge-protein-biotech-site/papers/2612-48995/index.md) — score 0.387
+- [Causality-Inspired Learning for Synthetic Lethality Prediction in Human Cancers via Functional Perturbation Responses](/research-forge-protein-biotech-site/papers/2612-49010/index.md) — score 0.372
+- [Loocas: a skillful small looped neural network for global weather forecasting](/research-forge-protein-biotech-site/papers/2612-49145/index.md) — score 0.392

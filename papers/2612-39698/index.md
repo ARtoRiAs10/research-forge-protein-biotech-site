@@ -4,7 +4,7 @@
 - Authors: Ramayanam Naga Achyuth, Hitaeshi Sehgal, Tirtharaj Dash, Nilanjana Maji
 - Published: 2026-12-23 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #14 · Score: 0.4022
+- Rank: #20 · Score: 0.3988
 - Topics: Protein Language Models, Structure Prediction
 
 ## Abstract

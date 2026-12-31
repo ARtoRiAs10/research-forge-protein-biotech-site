@@ -4,7 +4,7 @@
 - Authors: Victor Gertner, Frédéric Cazals, Vincent Mallet
 - Published: 2026-12-22 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #32 · Score: 0.3782
+- Rank: #41 · Score: 0.3748
 - Topics: Molecular Dynamics, Protein Language Models, Structure Prediction
 
 ## Abstract

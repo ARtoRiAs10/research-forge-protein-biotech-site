@@ -11,7 +11,7 @@ Sequence analysis, variant calling, gene regulation, omics.
 - [Protein Complex Jigsaw: exact counting and evidence-based weighting of protein complex assembly pathways](/research-forge-protein-biotech-site/papers/10-64898-2026-12-14-773791/index.md) — score 0.372
 - [RFviewJS: an all-in-one library for RNA secondary structure interactive drawing with chemical probing and covariation annotations](/research-forge-protein-biotech-site/papers/10-64898-2026-12-15-773945/index.md) — score 0.372
 - [CaliciTyper: a command-line tool for dual genotyping and genomic surveillance of noroviruses and sapoviruses](/research-forge-protein-biotech-site/papers/10-64898-2026-12-16-774617/index.md) — score 0.277
-- [From DMPs to DMRs: CMEnt, Characterization of Methylation through positional ENTanglement](/research-forge-protein-biotech-site/papers/10-64898-2026-12-17-774797/index.md) — score 0.395
+- [From DMPs to DMRs: CMEnt, Characterization of Methylation through positional ENTanglement](/research-forge-protein-biotech-site/papers/10-64898-2026-12-17-774797/index.md) — score 0.392
 - [Impact of microbial metabolism on magnesium potassium phosphate cement under radioactive waste disposal relevant conditions](/research-forge-protein-biotech-site/papers/10-64898-2026-12-17-774844/index.md) — score 0.275
 - [Iterative Structure-Guided Design of Small Molecules That Disrupt a Pathogenic RNA-Protein Interaction](/research-forge-protein-biotech-site/papers/10-64898-2026-12-17-774848/index.md) — score 0.300
 - [Scaling agentic discovery reveals anomalous biological phenomena](/research-forge-protein-biotech-site/papers/10-64898-2026-12-17-774882/index.md) — score 0.292
@@ -38,15 +38,15 @@ Sequence analysis, variant calling, gene regulation, omics.
 - [A Multi-Compartment Pickup and Delivery Problem: Parallel and Reinforcement Learning-Guided ALNS Approach](/research-forge-protein-biotech-site/papers/2612-31324/index.md) — score 0.287
 - [SOLO: Self-Supervised On-Policy RL from Offline Agent Interactions](/research-forge-protein-biotech-site/papers/2612-31328/index.md) — score 0.273
 - [FrameSig-MMD: an SE(3) signature kernel distributional metric for protein backbones](/research-forge-protein-biotech-site/papers/2612-31333/index.md) — score 0.274
-- [Modeling Unseen Data with Structural Curvature Decomposition Generates Accurate Predictions of Gene Expression in Diverse Contexts](/research-forge-protein-biotech-site/papers/2612-31348/index.md) — score 0.455
+- [Modeling Unseen Data with Structural Curvature Decomposition Generates Accurate Predictions of Gene Expression in Diverse Contexts](/research-forge-protein-biotech-site/papers/2612-31348/index.md) — score 0.452
 - [WEAVE: Warp Every Angle via 3D Geometry for Reference-Guided Image Completion](/research-forge-protein-biotech-site/papers/2612-31360/index.md) — score 0.274
 - [Interpretable and Sparse Surrogate Biomarker Discovery](/research-forge-protein-biotech-site/papers/2612-35110/index.md) — score 0.291
 - [Spherical Möbius-Poisson Density Networks: Native Probability-Density Representations, Hyperbolic Group Evolution, and Multi-Sphere Factorization](/research-forge-protein-biotech-site/papers/2612-35132/index.md) — score 0.323
-- [Program Search Optimizes the Evaluator: Benchmark Scores Must Be Proper Before They Serve as Rewards](/research-forge-protein-biotech-site/papers/2612-35195/index.md) — score 0.375
+- [Program Search Optimizes the Evaluator: Benchmark Scores Must Be Proper Before They Serve as Rewards](/research-forge-protein-biotech-site/papers/2612-35195/index.md) — score 0.372
 - [UniRL: A Unified Framework for Generative Reinforcement Learning](/research-forge-protein-biotech-site/papers/2612-35213/index.md) — score 0.335
 - [Judging the Thinking Pattern Enables Self-Distillation on Hard Reasoning Tasks](/research-forge-protein-biotech-site/papers/2612-35406/index.md) — score 0.320
 - [scikit-bayes: Generative and Hybrid Semi-Naive Bayesian Classifiers in Python](/research-forge-protein-biotech-site/papers/2612-35475/index.md) — score 0.366
-- [When the Model Holds the Scalpel: Breaking and Locking LLM Alignment in Weight Space](/research-forge-protein-biotech-site/papers/2612-35476/index.md) — score 0.401
+- [When the Model Holds the Scalpel: Breaking and Locking LLM Alignment in Weight Space](/research-forge-protein-biotech-site/papers/2612-35476/index.md) — score 0.398
 - [Scalable Supervised Optimal Transport of Gaussian Mixture Models](/research-forge-protein-biotech-site/papers/2612-37146/index.md) — score 0.368
 - [Foundation Models and Natural Benchmarks for Image Vertical Federated Learning: When Is One Upload Enough?](/research-forge-protein-biotech-site/papers/2612-37342/index.md) — score 0.334
 - [Unified Adversarial Discovery of Discrete and Continuous Symmetries](/research-forge-protein-biotech-site/papers/2612-37641/index.md) — score 0.338
@@ -62,12 +62,14 @@ Sequence analysis, variant calling, gene regulation, omics.
 - [How Transformers Learn the Semantic Structure of Language: Compositionality and Invariants of Internal Representations](/research-forge-protein-biotech-site/papers/2612-41131/index.md) — score 0.370
 - [cinnamon: A Python Library for Declaring, Checking, and Reusing Configuration Spaces in Machine Learning](/research-forge-protein-biotech-site/papers/2612-41309/index.md) — score 0.364
 - [Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning](/research-forge-protein-biotech-site/papers/2612-41432/index.md) — score 0.366
-- [Reading Activation States for Early Hyperparameter Selection](/research-forge-protein-biotech-site/papers/2612-45085/index.md) — score 0.402
-- [Neuro-Fuzzy Kolmogorov's Network: Relation to Kolmogorov-Arnold Networks and Open-Source Code](/research-forge-protein-biotech-site/papers/2612-45126/index.md) — score 0.432
-- [PHINN-2: Topology-Conditioned Probabilistic Forecasting of Geomagnetic Storm Recovery in Hourly Dst](/research-forge-protein-biotech-site/papers/2612-45236/index.md) — score 0.377
-- [Reinforcement Learning for Diffusion LLMs via Energy-Based Gibbs Alignment](/research-forge-protein-biotech-site/papers/2612-45238/index.md) — score 0.416
+- [Reading Activation States for Early Hyperparameter Selection](/research-forge-protein-biotech-site/papers/2612-45085/index.md) — score 0.398
+- [Neuro-Fuzzy Kolmogorov's Network: Relation to Kolmogorov-Arnold Networks and Open-Source Code](/research-forge-protein-biotech-site/papers/2612-45126/index.md) — score 0.428
+- [PHINN-2: Topology-Conditioned Probabilistic Forecasting of Geomagnetic Storm Recovery in Hourly Dst](/research-forge-protein-biotech-site/papers/2612-45236/index.md) — score 0.373
+- [Reinforcement Learning for Diffusion LLMs via Energy-Based Gibbs Alignment](/research-forge-protein-biotech-site/papers/2612-45238/index.md) — score 0.413
 - [AcceleGrad#: Adaptive Geometry-Aware Acceleration](/research-forge-protein-biotech-site/papers/2612-45328/index.md) — score 0.373
-- [Neural Network Programming Across Architectures and Modalities](/research-forge-protein-biotech-site/papers/2612-46933/index.md) — score 0.387
-- [TickSSM 4: Bounded-Drive Oscillatory State Space Models for Full Limit Order Book Microstructure Forecasting](/research-forge-protein-biotech-site/papers/2612-47039/index.md) — score 0.380
-- [FidOpt: A frictionless research exchange for biomedical imaging](/research-forge-protein-biotech-site/papers/2612-48856/index.md) — score 0.384
-- [Learning When to Forget at Long Contexts](/research-forge-protein-biotech-site/papers/2612-49109/index.md) — score 0.403
+- [Neural Network Programming Across Architectures and Modalities](/research-forge-protein-biotech-site/papers/2612-46933/index.md) — score 0.383
+- [TickSSM 4: Bounded-Drive Oscillatory State Space Models for Full Limit Order Book Microstructure Forecasting](/research-forge-protein-biotech-site/papers/2612-47039/index.md) — score 0.376
+- [FidOpt: A frictionless research exchange for biomedical imaging](/research-forge-protein-biotech-site/papers/2612-48856/index.md) — score 0.380
+- [Learning When to Forget at Long Contexts](/research-forge-protein-biotech-site/papers/2612-49109/index.md) — score 0.399
+- [TimesFM-Picker: Seismic Phase Picking With a General-Purpose Time-Series Foundation Model](/research-forge-protein-biotech-site/papers/2612-50713/index.md) — score 0.384
+- [Circular Topological Transforms: Geometric Chirality with Completeness](/research-forge-protein-biotech-site/papers/2612-51048/index.md) — score 0.392

@@ -4,7 +4,7 @@
 - Authors: Alexandru Gheorghiu
 - Published: 2026-12-28 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #8 · Score: 0.4183
+- Rank: #10 · Score: 0.4146
 - Topics: Molecular Dynamics
 
 ## Abstract

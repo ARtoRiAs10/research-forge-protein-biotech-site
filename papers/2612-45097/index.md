@@ -4,7 +4,7 @@
 - Authors: Vova Zakharov
 - Published: 2026-12-28 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #29 · Score: 0.3859
+- Rank: #36 · Score: 0.3822
 - Topics: Molecular Dynamics
 
 ## Abstract

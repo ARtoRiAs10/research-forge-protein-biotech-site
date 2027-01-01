@@ -4,7 +4,7 @@
 - Authors: Debang Zhang, Haoyang Yu, Hanyuhe Zhang, Cheng Liu, Haozhe Jia, Lei Wang, Wenshuo Chen
 - Published: 2026-12-29 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #23 · Score: 0.3928
+- Rank: #28 · Score: 0.3891
 - Topics: Protein Language Models
 
 ## Abstract

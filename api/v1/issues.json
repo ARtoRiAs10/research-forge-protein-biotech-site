@@ -4,9 +4,11 @@
     {
       "week": "2026-W53",
       "title": "Weekly Letter — 2026-W53",
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "paper_ids": [
+        "2612.50992",
         "2612.31348",
+        "2612.51060",
         "2612.49125",
         "2612.45161",
         "2612.45126",
@@ -18,20 +20,25 @@
         "2612.41143",
         "2612.41268",
         "2612.37607",
+        "2612.50938",
         "2612.48764",
         "2612.49109",
-        "2612.45085",
         "2612.35476",
+        "2612.45085",
         "2612.37616",
         "2612.48653",
         "2612.35161",
         "2612.39698",
         "2612.35187",
+        "2612.51048",
+        "2612.50965",
         "10-64898-2026-12-17-774797",
         "2612.46862",
+        "2612.50937",
         "2612.49145",
         "2612.40897",
         "2612.48915",
+        "2612.50713",
         "2612.48995",
         "2612.46933",
         "2612.45097",
@@ -40,29 +47,32 @@
         "2612.48856",
         "2612.47028",
         "2612.31180",
+        "2612.51117",
         "2612.47027",
         "2612.47039",
         "2612.45236",
         "2612.45002",
         "2612.35195",
         "2612.47173",
-        "2612.37254",
-        "2612.47047",
-        "10-64898-2026-12-20-775544",
-        "2612.45328",
-        "2612.49010",
-        "10-64898-2026-12-15-773945",
-        "10-64898-2026-05-13-725009",
-        "2612.40842",
-        "2612.39524",
-        "2612.37146"
+        "2612.50699",
+        "2612.37254"
       ],
       "top_picks": [
         {
-          "paper_id": "2612.31348",
+          "paper_id": "2612.50992",
           "rank": 1,
+          "title": "OmniPlex-RL: Context Compaction for Native Omni-Modal Agentic Reinforcement Learning",
+          "score": 0.486492,
+          "topics": [
+            "protein-language-models"
+          ],
+          "one_line": "Existing methods improve what such agents look at with active perception and reinforcement learning (RL) and what they keep with context compaction, but still face challenges in window saturation befo"
+        },
+        {
+          "paper_id": "2612.31348",
+          "rank": 2,
           "title": "Modeling Unseen Data with Structural Curvature Decomposition Generates Accurate Predictions of Gene Expression in Diverse Contexts",
-          "score": 0.454885,
+          "score": 0.451757,
           "topics": [
             "single-cell-analysis",
             "genomics"
@@ -70,41 +80,31 @@
           "one_line": "To demonstrate its utility, we apply SCD on single-cell RNA sequencing (scRNA-seq) and bulk RNA-seq datasets for development, cell differentiation, and cancer gene expression, and find that SCD outper"
         },
         {
-          "paper_id": "2612.49125",
-          "rank": 2,
-          "title": "FocusBranch 2: Fast Few-Pixel Robustness Verification on GPUs",
-          "score": 0.436412,
-          "topics": [
-            "structure-prediction"
-          ],
-          "one_line": "Proving that no such perturbation exists is a combinatorial problem: even for five pixels, an MNIST image has over $10^{12}$ sets of pixels to rule out."
-        },
-        {
-          "paper_id": "2612.45161",
+          "paper_id": "2612.51060",
           "rank": 3,
-          "title": "Fuzzy Prototype Network for Unsupervised Discovery of Compact Prototypes for Minimal-Supervision Classification",
-          "score": 0.433966,
+          "title": "ARM-FAT: Adaptive veRtex Mixup Federated Adversarial Training Against Adversarial Attacks",
+          "score": 0.439246,
           "topics": [
-            "single-cell-analysis"
+            "protein-language-models"
           ],
-          "one_line": "Additional clustering diagnostics and additional baselines show higher mean purity for FPN on MNIST and USPS, while FPN and SwAV are comparable on Fashion-MNIST."
+          "one_line": "To validate its efficacy, ARM-FAT is extensively evaluated against state-of-the-art adversarial training methods across multiple datasets (MNIST, Fashion-MNIST, CIFAR-10, CIFAR-100), various deep lear"
         }
       ],
       "rising_topics": [
         {
           "topic": "genomics",
-          "count": 18
+          "count": 14
         },
         {
           "topic": "molecular-dynamics",
           "count": 13
         },
         {
-          "topic": "single-cell-analysis",
-          "count": 9
+          "topic": "protein-language-models",
+          "count": 10
         },
         {
-          "topic": "structure-prediction",
+          "topic": "single-cell-analysis",
           "count": 8
         },
         {
@@ -112,7 +112,7 @@
           "count": 8
         }
       ],
-      "text": "Weekly Letter 2026-W53: 50 papers ranked. Top picks: #1 Modeling Unseen Data with Structural Curvature Decomposition Generates Accurate Predictions of Gene Expression in Diverse Contexts; #2 FocusBranch 2: Fast Few-Pixel Robustness Verification on GPUs; #3 Fuzzy Prototype Network for Unsupervised Discovery of Compact Prototypes for Minimal-Supervision Classification. Active topics: genomics (18), molecular-dynamics (13), single-cell-analysis (9), structure-prediction (8), lab-automation (8).",
+      "text": "Weekly Letter 2026-W53: 50 papers ranked. Top picks: #1 OmniPlex-RL: Context Compaction for Native Omni-Modal Agentic Reinforcement Learning; #2 Modeling Unseen Data with Structural Curvature Decomposition Generates Accurate Predictions of Gene Expression in Diverse Contexts; #3 ARM-FAT: Adaptive veRtex Mixup Federated Adversarial Training Against Adversarial Attacks. Active topics: genomics (14), molecular-dynamics (13), protein-language-models (10), single-cell-analysis (8), lab-automation (8).",
       "issue_number": 1
     },
     {

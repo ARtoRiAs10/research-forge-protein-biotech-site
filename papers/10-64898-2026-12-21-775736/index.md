@@ -1,0 +1,16 @@
+# OmegaRNA: An RNA Language Model for MicroRNA Precursor Recognition Across Species and Families
+
+- Paper: [10-64898-2026-12-21-775736](https://www.biorxiv.org/content/10.64898/2026.12.21.775736v2)
+- Authors: Rahimi, A., Behnam, E., Talebniya, S., Bonehgazy, P., Rezazadeh, F.
+- Published: 2026-12-30 · Venue: bioRxiv
+- Citations: 0 (0 influential)
+- Rank: #0 · Score: 0.0000
+- Topics: none
+
+## Abstract
+
+A microRNA precursor screen of a newly sequenced genome returns far more candidate hairpins than any laboratory can test, so what matters is not how many annotated loci a predictor recovers but how many distinct microRNA families reach its shortlist. Benchmarks score recall over loci, which a system can inflate by recognising a few very large families. We present OmegaRNA, an RNA language model pretrained on 48.0 million RNAcentral sequences to predict both masked nucleotides and the pairing state of every labelled position, and compare 21 systems on the 31,328 windows of pre-miRBench v4 under matched conditions. OmegaRNA-large, with 142.4 million parameters, is the only system ranked first on all three reported measures, with mean average precision 0.9658, recall across loci 92.03% and recall across families 88.05%. It exceeds every released predictor by at least 0.047 in mean average precision, each interval excluding zero, and leads where both the species and the families are withheld from training (0.9150 against 0.8818). On eight further species it leads in all five matched training pairs, by 0.0344 on average (95% interval 0.0234 to 0.0454). Its advantage lies in smaller families; excluding singletons, mean family recall is 84.01% against 75.51%. OmegaRNA-large therefore gives the best overall performance of the systems compared, and its clearest advantage falls where a screen is hardest, on species and families that supervised training never saw.
+
+## Summary (pipeline, original wording)
+
+_No summary generated._

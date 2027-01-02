@@ -4,7 +4,7 @@
     {
       "week": "2026-W53",
       "title": "Weekly Letter — 2026-W53",
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "paper_ids": [
         "2612.50992",
         "2612.31348",
@@ -26,17 +26,18 @@
         "2612.35476",
         "2612.45085",
         "2612.37616",
-        "2612.48653",
         "2612.35161",
+        "2612.48653",
         "2612.39698",
         "2612.35187",
+        "10-64898-2026-12-17-774797",
         "2612.51048",
         "2612.50965",
-        "10-64898-2026-12-17-774797",
         "2612.46862",
         "2612.50937",
         "2612.49145",
         "2612.40897",
+        "10-64898-2026-12-20-775403",
         "2612.48915",
         "2612.50713",
         "2612.48995",
@@ -53,16 +54,15 @@
         "2612.45236",
         "2612.45002",
         "2612.35195",
-        "2612.47173",
-        "2612.50699",
-        "2612.37254"
+        "2612.37254",
+        "2612.47173"
       ],
       "top_picks": [
         {
           "paper_id": "2612.50992",
           "rank": 1,
           "title": "OmniPlex-RL: Context Compaction for Native Omni-Modal Agentic Reinforcement Learning",
-          "score": 0.486492,
+          "score": 0.482729,
           "topics": [
             "protein-language-models"
           ],
@@ -72,7 +72,7 @@
           "paper_id": "2612.31348",
           "rank": 2,
           "title": "Modeling Unseen Data with Structural Curvature Decomposition Generates Accurate Predictions of Gene Expression in Diverse Contexts",
-          "score": 0.451757,
+          "score": 0.448677,
           "topics": [
             "single-cell-analysis",
             "genomics"
@@ -83,7 +83,7 @@
           "paper_id": "2612.51060",
           "rank": 3,
           "title": "ARM-FAT: Adaptive veRtex Mixup Federated Adversarial Training Against Adversarial Attacks",
-          "score": 0.439246,
+          "score": 0.435483,
           "topics": [
             "protein-language-models"
           ],
@@ -97,11 +97,11 @@
         },
         {
           "topic": "molecular-dynamics",
-          "count": 13
+          "count": 12
         },
         {
           "topic": "protein-language-models",
-          "count": 10
+          "count": 11
         },
         {
           "topic": "single-cell-analysis",
@@ -112,7 +112,7 @@
           "count": 8
         }
       ],
-      "text": "Weekly Letter 2026-W53: 50 papers ranked. Top picks: #1 OmniPlex-RL: Context Compaction for Native Omni-Modal Agentic Reinforcement Learning; #2 Modeling Unseen Data with Structural Curvature Decomposition Generates Accurate Predictions of Gene Expression in Diverse Contexts; #3 ARM-FAT: Adaptive veRtex Mixup Federated Adversarial Training Against Adversarial Attacks. Active topics: genomics (14), molecular-dynamics (13), protein-language-models (10), single-cell-analysis (8), lab-automation (8).",
+      "text": "Weekly Letter 2026-W53: 50 papers ranked. Top picks: #1 OmniPlex-RL: Context Compaction for Native Omni-Modal Agentic Reinforcement Learning; #2 Modeling Unseen Data with Structural Curvature Decomposition Generates Accurate Predictions of Gene Expression in Diverse Contexts; #3 ARM-FAT: Adaptive veRtex Mixup Federated Adversarial Training Against Adversarial Attacks. Active topics: genomics (14), molecular-dynamics (12), protein-language-models (11), single-cell-analysis (8), lab-automation (8).",
       "issue_number": 1
     },
     {

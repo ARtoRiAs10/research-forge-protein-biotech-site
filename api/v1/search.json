@@ -9,7 +9,7 @@
         "protein-language-models"
       ],
       "abstract": "Omni-modal agents answer questions from text corpora, knowledge bases, long documents and audio-video streams, reading their evidence natively as pixels, pages, frames and sound. Existing methods improve what such agents look at with active perception and reinforcement learning (RL) and what they keep with context compaction, but still face challenges in window saturation before the call budget, e",
-      "score": 0.486492,
+      "score": 0.482729,
       "citations": 0
     },
     {
@@ -21,7 +21,7 @@
         "genomics"
       ],
       "abstract": "Natural systems with emergent behaviors often organize along low-dimensional and nonlinear manifolds of high-dimensional spaces. For example, despite the tens of thousands of genes in the human genome, the principled study of genomics is fruitful because cells rely on coordinated gene programs that result in lower dimensional phenotypes. To uncover this organization from data, many nonlinear dimen",
-      "score": 0.451757,
+      "score": 0.448677,
       "citations": 0
     },
     {
@@ -32,7 +32,7 @@
         "protein-language-models"
       ],
       "abstract": "The growing concerns regarding data privacy have propelled Federated Learning (FL) as a leading distributed machine learning paradigm, eliminating the need for centralized data pools. However, the distributed and heterogeneous nature of FL systems introduces critical security vulnerabilities, particularly rendering them highly susceptible to adversarial attacks. To address these threats, this stud",
-      "score": 0.439246,
+      "score": 0.435483,
       "citations": 0
     },
     {
@@ -43,7 +43,7 @@
         "structure-prediction"
       ],
       "abstract": "Changing a few pixels can be enough to flip an image classifier's prediction. Proving that no such perturbation exists is a combinatorial problem: even for five pixels, an MNIST image has over $10^{12}$ sets of pixels to rule out. FocusBranch tackles this problem by branch-and-bound over nodes, i.e., sets of perturbed images, and verifies more instances than earlier tools. However, its evaluation ",
-      "score": 0.432649,
+      "score": 0.428944,
       "citations": 0
     },
     {
@@ -54,7 +54,7 @@
         "single-cell-analysis"
       ],
       "abstract": "We present the Fuzzy Prototype Network (FPN), a compact convolutional encoder with explicit fuzzy prototype terms. Training uses augmented views and a self-supervised objective without ground-truth class labels. We evaluate minimal supervision, in which labels are supplied for a small set of selected training images at the readout stage. On MNIST, USPS, and Fashion-MNIST, fixed-budget experiments ",
-      "score": 0.430318,
+      "score": 0.426725,
       "citations": 0
     },
     {
@@ -65,7 +65,7 @@
         "genomics"
       ],
       "abstract": "Neuro-Fuzzy Kolmogorov's Network (NFKN), its predecessor Fuzzy Kolmogorov's Network (FKN), and their generalization, the Multilayer Spline-based Fuzzy Neural Network (MS-FNN), were developed between 2004 and 2011 around Kolmogorov's superposition theorem (KST), with learnable piecewise-linear or B-spline functions on the network connections. Kolmogorov-Arnold Networks (KANs; Liu et al., 2024) shar",
-      "score": 0.428161,
+      "score": 0.424568,
       "citations": 0
     },
     {
@@ -77,7 +77,7 @@
         "protein-language-models"
       ],
       "abstract": "Self-supervised pretraining on unlabelled jets promises a single encoder for many collider tasks, trained without simulated labels. Joint-embedding predictive architectures (JEPAs) predict the representations of hidden particles from visible ones; because the targets come from the model itself, the prediction task and targets decide what the encoder learns. Here we dissect this behaviour on jets a",
-      "score": 0.427923,
+      "score": 0.424217,
       "citations": 0
     },
     {
@@ -88,7 +88,7 @@
         "lab-automation"
       ],
       "abstract": "Developers say what their language models were rewarded for, and outsiders have to take it on trust; even the log can be lost, incomplete or wrong. Copies saved during reinforcement learning hold a second record, and it can be unscrambled. Between two copies, training mixes thousands of responses into one weight change. Each trained response pushes its words up if it scored above average and down ",
-      "score": 0.424751,
+      "score": 0.421158,
       "citations": 0
     },
     {
@@ -99,7 +99,7 @@
         "molecular-dynamics"
       ],
       "abstract": "A 57-character string can hold a digit classifier: each character, raised to ten powers in overflowing 64-bit arithmetic, gives the ten weights of one feature, about 0.65 bits per weight. We view choosing such a key as training with the weights restricted to the few that a key can generate, and ask two questions. Can the error rate be known without searching for the key? We predict its mean over r",
-      "score": 0.423847,
+      "score": 0.420142,
       "citations": 0
     },
     {
@@ -110,7 +110,7 @@
         "molecular-dynamics"
       ],
       "abstract": "We consider the task of agnostically learning $s$-term DNFs with membership queries up to error $\\varepsilon > 0.$ Our main result is an algorithm that runs in time $n^{O(\\log n / \\log\\log n)}$ when $s=n$ and $\\varepsilon = 1/n$. This improves over the prior best result of $n^{O(\\log n \\log\\log n)}$ in the same regime, as well as over the $n^{O(\\log n)}$ runtime one would get from using the Fourie",
-      "score": 0.414605,
+      "score": 0.411012,
       "citations": 0
     },
     {
@@ -121,7 +121,7 @@
         "genomics"
       ],
       "abstract": "Diffusion Large Language Models (dLLMs) have emerged as a promising non-autoregressive paradigm for text generation, offering parallel decoding and bidirectional context modeling. However, aligning dLLMs with reinforcement learning (RL) remains a significant challenge, as the marginal likelihood of sequences in masked diffusion is typically intractable, rendering standard policy gradient methods u",
-      "score": 0.412782,
+      "score": 0.409189,
       "citations": 0
     },
     {
@@ -132,7 +132,7 @@
         "single-cell-analysis"
       ],
       "abstract": "A looped Transformer reuses its layers across $R$ passes per token, writing new keys and values (KV) each pass. As each pass reads earlier KV and forwards its hidden state, even a discarded pass reshapes later writes, coupling how well a policy reads a cache with the cache it builds. Separating roles on frozen Ouro and ARLoop shows strong readers can be poor writers: on Ouro-1.4B (1,280 MMLU-Pro i",
-      "score": 0.41246,
+      "score": 0.409082,
       "citations": 0
     },
     {
@@ -143,7 +143,7 @@
         "structure-prediction"
       ],
       "abstract": "Joint-embedding models such as LeJEPA train an encoder to map data to a standard Gaussian while giving augmented views the same embedding. If an invertible encoder met the Gaussian goal exactly, the volume change measured by its Jacobian would track data density. JEPA-SCORE exploits this link, using the Jacobian log-volume as a zero-shot density score, e.g. for out-of-distribution (OOD) detection.",
-      "score": 0.40787,
+      "score": 0.404492,
       "citations": 0
     },
     {
@@ -154,7 +154,7 @@
         "single-cell-analysis"
       ],
       "abstract": "Multi-agent large language model (LLM) systems frequently process messages generated by other agents. When agents share a model, the sender's key-value (KV) cache can be transferred to avoid redundant prefilling, but the imported cache is context-dependent and may not match the receiver's context. Moreover, the receiver may need only part of the message during decoding. KV handoff therefore poses ",
-      "score": 0.406005,
+      "score": 0.402729,
       "citations": 0
     },
     {
@@ -165,7 +165,7 @@
         "docking-drug-discovery"
       ],
       "abstract": "Rotary position embedding (RoPE) rotates bands of query and key embeddings at frequencies spanning several orders of magnitude. In this work, we ask whether all bands in RoPE are always necessary. For each band and context distance, we analyze whether a model uses it to keep track of position or content, or does not use it at all. We find that for distant tokens, high- and mid-frequency bands can ",
-      "score": 0.404143,
+      "score": 0.40038,
       "citations": 0
     },
     {
@@ -177,7 +177,7 @@
         "molecular-dynamics"
       ],
       "abstract": "Generative models and language-model agents now propose molecular structures directly from one-dimensional NMR spectra. When several candidates showing slightly different connectivity or stereochemistry fit the same spectra, more computation cannot supply the missing evidence. So we ask: What experiment can decide among the candidates in the shortest time? For every candidate, spin-dynamics simula",
-      "score": 0.399657,
+      "score": 0.395952,
       "citations": 0
     },
     {
@@ -188,7 +188,7 @@
         "genomics"
       ],
       "abstract": "Decay-based position encodings such as ALiBi and FoX favor nearby tokens by down-weighting distant ones. This recency bias aids language modeling and extrapolation beyond the training length, where rotation-based encodings such as RoPE fail. However, this bias also makes the model forget distant information, hurting recall at long contexts. At the other extreme, removing the position encoding enti",
-      "score": 0.399393,
+      "score": 0.395688,
       "citations": 0
     },
     {
@@ -199,7 +199,7 @@
         "genomics"
       ],
       "abstract": "Reinforcement learning can harden LLM safety against static, one-shot weight attacks, yet this barrier collapses when frontier models act as interactive Weight-Space Programmers (WSP), inspecting activations and rewriting neural weights via code without gradient descent. Inside an isolated sandbox with fixed query budgets, validation utility gates, and sealed held-out evaluation, external frontier",
-      "score": 0.398197,
+      "score": 0.394971,
       "citations": 0
     },
     {
@@ -210,7 +210,7 @@
         "genomics"
       ],
       "abstract": "When choosing learning rates and regularization strengths, a limited training budget may allow only a few candidate runs to finish. We study how to choose which runs to continue using measurements collected early in training. Our rule combines early task evaluation with information about how activation states vary across inputs. For each monitored hidden unit, we count how often its response is po",
-      "score": 0.397962,
+      "score": 0.394369,
       "citations": 0
     },
     {
@@ -221,7 +221,18 @@
         "docking-drug-discovery"
       ],
       "abstract": "Teaching models to answer with evidence and abstain without it should be simple, yet supervised fine-tuning (SFT) on minimal pairs still leaves them refusing answerables while missing omissions. Across three 7B backbones, we trace this to a global caution shortcut in cross-entropy (CE) from shared-context gradients; within-pair ranking cancels it by scattering question baselines. We introduce WITN",
-      "score": 0.396707,
+      "score": 0.393431,
+      "citations": 0
+    },
+    {
+      "id": "2612.35161",
+      "title": "On Validation-Guided Control of Activation-Aware Iterative Unstructured Pruning: An Empirical Study",
+      "url": "/research-forge-protein-biotech-site/papers/2612-35161/",
+      "topics": [
+        "single-cell-analysis"
+      ],
+      "abstract": "Iterative unstructured pruning must determine which weights to remove and how much sparsity to introduce without degrading generalization. This study evaluates an iterative pruning procedure combining layer-wise activation-RMS weight scoring with a validation-loss-guided multiplicative controller. At each attempt, a fraction of active weights is pruned independently in convolutional and linear lay",
+      "score": 0.392629,
       "citations": 0
     },
     {
@@ -234,18 +245,7 @@
         "lab-automation"
       ],
       "abstract": "A solver may need a different solution for every input even when the rules for finding one stay the same. In Heuristic Learning, proposed by Jiayi Weng, a coding agent studies execution traces and encodes what it learns from feedback in the solver itself. We study this approach in motion retargeting, robot arm planning, multi-object tracking, and camera motion estimation. We introduce two extensio",
-      "score": 0.396134,
-      "citations": 0
-    },
-    {
-      "id": "2612.35161",
-      "title": "On Validation-Guided Control of Activation-Aware Iterative Unstructured Pruning: An Empirical Study",
-      "url": "/research-forge-protein-biotech-site/papers/2612-35161/",
-      "topics": [
-        "single-cell-analysis"
-      ],
-      "abstract": "Iterative unstructured pruning must determine which weights to remove and how much sparsity to introduce without degrading generalization. This study evaluates an iterative pruning procedure combining layer-wise activation-RMS weight scoring with a validation-loss-guided multiplicative controller. At each attempt, a fraction of active weights is pruned independently in convolutional and linear lay",
-      "score": 0.395855,
+      "score": 0.392428,
       "citations": 0
     },
     {
@@ -257,7 +257,7 @@
         "structure-prediction"
       ],
       "abstract": "Protein language models (pLMs) learn from sequences alone, while much of what is known about proteins is held in curated resources such as the Gene Ontology (GO) and UniProt. Adding such knowledge is common; what it adds is often unclear. We give a formal account that separates knowledge computed from the sequence, knowledge from independent evidence and knowledge that shares its source with the l",
-      "score": 0.3954,
+      "score": 0.392073,
       "citations": 0
     },
     {
@@ -268,7 +268,7 @@
         "molecular-dynamics"
       ],
       "abstract": "Hybrid reasoning models, which may either answer directly or reason first, have become widely adopted, allowing a single model to trade inference cost for accuracy on demand. For such models, reasoning often significantly improves accuracy, yet may cost thousands of additional generated tokens per query. Recently, weight-space programming (WSP) has been shown to correct reasoning failures of hybri",
-      "score": 0.392832,
+      "score": 0.389606,
       "citations": 0
     },
     {
@@ -284,16 +284,15 @@
       "citations": 0
     },
     {
-      "id": "2612.51048",
-      "title": "Circular Topological Transforms: Geometric Chirality with Completeness",
-      "url": "/research-forge-protein-biotech-site/papers/2612-51048/",
+      "id": "10-64898-2026-12-17-774797",
+      "title": "From DMPs to DMRs: CMEnt, Characterization of Methylation through positional ENTanglement",
+      "url": "/research-forge-protein-biotech-site/papers/10-64898-2026-12-17-774797/",
       "topics": [
         "genomics",
-        "protein-language-models",
-        "structure-prediction"
+        "molecular-dynamics"
       ],
-      "abstract": "Geometric graphs such as point clouds, 3D shapes, and molecular conformations require representations that are both (1) \\emph{$\\operatorname{SE}(n)$-complete}, that representations agree if and only if they differ only by translations and rotations, and (2) \\emph{chirality-aware}, that distinct geometries and their mirror images remain distinguishable. Existing approaches do not provide both prope",
-      "score": 0.392156,
+      "abstract": "Motivation: DNA methylation changes often affect neighboring CpGs. Regional analysis requires methods that can assemble independently selected differentially methylated positions (DMPs) while retaining links to their supporting evidence. Results: We present CMEnt (Characterization of Methylation through positional Entanglement), an R/Bioconductor package that assembles differentially methylated re",
+      "score": 0.388599,
       "citations": 0
     },
     {
@@ -310,14 +309,16 @@
       "citations": 0
     },
     {
-      "id": "2612.50965",
-      "title": "Tangra: Adaptive Bidirectional Activation Compression for Attention-FFN Disaggregated MoE Serving",
-      "url": "/research-forge-protein-biotech-site/papers/2612-50965/",
+      "id": "2612.51048",
+      "title": "Circular Topological Transforms: Geometric Chirality with Completeness",
+      "url": "/research-forge-protein-biotech-site/papers/2612-51048/",
       "topics": [
-        "lab-automation"
+        "genomics",
+        "protein-language-models",
+        "structure-prediction"
       ],
-      "abstract": "Attention-FFN disaggregation (AFD) serves mixture-of-experts (MoE) models by partitioning attention and feed-forward network (FFN) execution onto separate GPU pools. In every MoE layer, activations traverse the network to the FFN pool, and expert outputs return. Most prior activation-compression schemes either compress only the forward path or enforce a single static precision. Both approaches for",
-      "score": 0.391848,
+      "abstract": "Geometric graphs such as point clouds, 3D shapes, and molecular conformations require representations that are both (1) \\emph{$\\operatorname{SE}(n)$-complete}, that representations agree if and only if they differ only by translations and rotations, and (2) \\emph{chirality-aware}, that distinct geometries and their mirror images remain distinguishable. Existing approaches do not provide both prope",
+      "score": 0.388393,
       "citations": 0
     },
     {
@@ -332,15 +333,14 @@
       "citations": 0
     },
     {
-      "id": "10-64898-2026-12-17-774797",
-      "title": "From DMPs to DMRs: CMEnt, Characterization of Methylation through positional ENTanglement",
-      "url": "/research-forge-protein-biotech-site/papers/10-64898-2026-12-17-774797/",
+      "id": "2612.50965",
+      "title": "Tangra: Adaptive Bidirectional Activation Compression for Attention-FFN Disaggregated MoE Serving",
+      "url": "/research-forge-protein-biotech-site/papers/2612-50965/",
       "topics": [
-        "genomics",
-        "molecular-dynamics"
+        "lab-automation"
       ],
-      "abstract": "Motivation: DNA methylation changes often affect neighboring CpGs. Regional analysis requires methods that can assemble independently selected differentially methylated positions (DMPs) while retaining links to their supporting evidence. Results: We present CMEnt (Characterization of Methylation through positional Entanglement), an R/Bioconductor package that assembles differentially methylated re",
-      "score": 0.391679,
+      "abstract": "Attention-FFN disaggregation (AFD) serves mixture-of-experts (MoE) models by partitioning attention and feed-forward network (FFN) execution onto separate GPU pools. In every MoE layer, activations traverse the network to the FFN pool, and expert outputs return. Most prior activation-compression schemes either compress only the forward path or enforce a single static precision. Both approaches for",
+      "score": 0.388085,
       "citations": 0
     },
     {
@@ -362,7 +362,7 @@
         "protein-language-models"
       ],
       "abstract": "Large language models (LLMs) are increasingly used in symbolic regression to propose equations from scientific text and observations. Nevertheless, proposing and fitting candidates is only half the task: a system must also decide when the data justify accepting an equation and ending the search. Existing systems rely on either global average-error thresholds, which ignore how error tolerances vary",
-      "score": 0.389107,
+      "score": 0.385458,
       "citations": 0
     },
     {
@@ -384,7 +384,7 @@
         "lab-automation"
       ],
       "abstract": "World models for driving are typically trained on logs of expert drivers, and are then used to estimate the outcome of other actions. We show that such a model can learn the effect of an action with the wrong sign, which we refer to as a reversed action effect. A driver brakes when closing in on the car ahead, but a single frame only partly shows this closing speed. The model therefore attributes ",
-      "score": 0.388673,
+      "score": 0.384911,
       "citations": 0
     },
     {
@@ -406,7 +406,7 @@
         "lab-automation"
       ],
       "abstract": "A numerical weather model forecasts the atmosphere by applying the same equations again and again. Learned transformer weather models have mostly taken another path to skill: they stack more layers, each with its own weights, and have grown to hundreds of millions or billions of parameters. We ask whether a learned model can also gain depth by reuse. In every forecast step, Loocas passes the state",
-      "score": 0.388224,
+      "score": 0.384518,
       "citations": 0
     },
     {
@@ -440,7 +440,7 @@
         "protein-language-models"
       ],
       "abstract": "Low-bit LLM quantization faces two confounded obstacles: non-associative floating-point accumulation drifts across batch sizes, parallel splits, and hardware, while aggregate accuracy masks 5%--15% per-sample decision flips even when |Delta Acc| < 1 pp. We decouple computation drift from representation loss via associative fixed-point integer accumulation (Q32, KL_compute = 0) over columnar, hole-",
-      "score": 0.387798,
+      "score": 0.384419,
       "citations": 0
     },
     {
@@ -466,14 +466,14 @@
       "citations": 0
     },
     {
-      "id": "2612.48915",
-      "title": "EviMap: Measured Evidence as Memory for Self-Improving LLM Agent Harnesses",
-      "url": "/research-forge-protein-biotech-site/papers/2612-48915/",
+      "id": "10-64898-2026-12-20-775403",
+      "title": "CycloLM: A Cyclic Peptide Language Model for Sequence Generation and Optimization",
+      "url": "/research-forge-protein-biotech-site/papers/10-64898-2026-12-20-775403/",
       "topics": [
-        "single-cell-analysis"
+        "protein-language-models"
       ],
-      "abstract": "When an agent solves a task after an edit to its harness, would it have succeeded anyway? We independently retest 63 apparent fixes on OfficeQA. In 23 cases, all prior attempts had failed. Even in this group, the original harnesses achieve a mean pass rate of 31.9% over six new trials per case. We introduce EviMap, a shared memory for optimizing the prompts, tools, and control logic of language ag",
-      "score": 0.384957,
+      "abstract": "Cyclic peptides are an increasingly important class of therapeutics, but computational design tools have relied mainly on structural inputs, limiting the sequence-based generation and optimization. Here, we introduced CycloLM, a transformer-based cyclic peptide language model trained via masked language modeling on CPSea, a dataset of 2.71 million cyclic peptide sequences spanning three cyclizatio",
+      "score": 0.383322,
       "citations": 0
     },
     {
@@ -499,15 +499,14 @@
       "citations": 0
     },
     {
-      "id": "2612.50713",
-      "title": "TimesFM-Picker: Seismic Phase Picking With a General-Purpose Time-Series Foundation Model",
-      "url": "/research-forge-protein-biotech-site/papers/2612-50713/",
+      "id": "2612.48915",
+      "title": "EviMap: Measured Evidence as Memory for Self-Improving LLM Agent Harnesses",
+      "url": "/research-forge-protein-biotech-site/papers/2612-48915/",
       "topics": [
-        "genomics",
-        "protein-language-models"
+        "single-cell-analysis"
       ],
-      "abstract": "Deep-learning phase pickers are typically trained from scratch on large labeled seismogram archives and often lose accuracy in new regions. We test whether a general-purpose time-series foundation model, pretrained without seismic data, can serve as the basis of a phase picker instead. TimesFM-Picker keeps TimesFM 3.0 frozen and trains only a compact head, with fewer parameters than PhaseNet, to m",
-      "score": 0.383921,
+      "abstract": "When an agent solves a task after an edit to its harness, would it have succeeded anyway? We independently retest 63 apparent fixes on OfficeQA. In 23 cases, all prior attempts had failed. Even in this group, the original harnesses achieve a mean pass rate of 31.9% over six new trials per case. We introduce EviMap, a shared memory for optimizing the prompts, tools, and control logic of language ag",
+      "score": 0.381252,
       "citations": 0
     },
     {
@@ -547,14 +546,15 @@
       "citations": 0
     },
     {
-      "id": "2612.48995",
-      "title": "A generative language-model route from compositions to DFT-tested magnetic candidates in the Ce-Co-Fe-Cu system",
-      "url": "/research-forge-protein-biotech-site/papers/2612-48995/",
+      "id": "2612.50713",
+      "title": "TimesFM-Picker: Seismic Phase Picking With a General-Purpose Time-Series Foundation Model",
+      "url": "/research-forge-protein-biotech-site/papers/2612-50713/",
       "topics": [
-        "lab-automation"
+        "genomics",
+        "protein-language-models"
       ],
-      "abstract": "Cerium, the most abundant rare earth, is mined in surplus. We ask which compositions of cerium with cobalt, iron, and copper carry a net magnetic moment, and in which crystal structures. A generative language model proposes compositions, and CIF-LLaMA, a fine-tuned Llama 3, writes their structures from the cell composition alone. A universal potential and a magnetism screen reduce 167,823 valid st",
-      "score": 0.383424,
+      "abstract": "Deep-learning phase pickers are typically trained from scratch on large labeled seismogram archives and often lose accuracy in new regions. We test whether a general-purpose time-series foundation model, pretrained without seismic data, can serve as the basis of a phase picker instead. TimesFM-Picker keeps TimesFM 3.0 frozen and trains only a compact head, with fewer parameters than PhaseNet, to m",
+      "score": 0.380158,
       "citations": 0
     },
     {
@@ -592,15 +592,14 @@
       "citations": 0
     },
     {
-      "id": "2612.46933",
-      "title": "Neural Network Programming Across Architectures and Modalities",
-      "url": "/research-forge-protein-biotech-site/papers/2612-46933/",
+      "id": "2612.48995",
+      "title": "A generative language-model route from compositions to DFT-tested magnetic candidates in the Ce-Co-Fe-Cu system",
+      "url": "/research-forge-protein-biotech-site/papers/2612-48995/",
       "topics": [
-        "genomics",
         "lab-automation"
       ],
-      "abstract": "A trained neural network contains many high-level functions that are difficult for humans to implement through conventional programming. A general mechanism for people to understand, extract, and invoke these functions directly has long been lacking. We propose a method for programming neural networks that uses techniques including unsupervised concept discovery and unpaired semantic alignment to ",
-      "score": 0.382894,
+      "abstract": "Cerium, the most abundant rare earth, is mined in surplus. We ask which compositions of cerium with cobalt, iron, and copper carry a net magnetic moment, and in which crystal structures. A generative language model proposes compositions, and CIF-LLaMA, a fine-tuned Llama 3, writes their structures from the cell composition alone. A universal potential and a magnetism screen reduce 167,823 valid st",
+      "score": 0.379719,
       "citations": 0
     },
     {
@@ -638,14 +637,15 @@
       "citations": 0
     },
     {
-      "id": "2612.45097",
-      "title": "Fire and Forget: Simulating a Spiking GPT-2 Spread Across Unreliable Volunteers",
-      "url": "/research-forge-protein-biotech-site/papers/2612-45097/",
+      "id": "2612.46933",
+      "title": "Neural Network Programming Across Architectures and Modalities",
+      "url": "/research-forge-protein-biotech-site/papers/2612-46933/",
       "topics": [
-        "molecular-dynamics"
+        "genomics",
+        "lab-automation"
       ],
-      "abstract": "Could a language model too large for any one home computer run on a swarm of volunteers, each hosting a bunch of its neurons and exchanging nothing but spikes? We test the idea in simulation on GPT-2 small, cut into 720 pieces, with machines that die, machines that lie, and messages that get lost. With ordinary activations, three copies and 30% of machines dead, the result depends on what the rece",
-      "score": 0.38221,
+      "abstract": "A trained neural network contains many high-level functions that are difficult for humans to implement through conventional programming. A general mechanism for people to understand, extract, and invoke these functions directly has long been lacking. We propose a method for programming neural networks that uses techniques including unsupervised concept discovery and unpaired semantic alignment to ",
+      "score": 0.379245,
       "citations": 0
     },
     {
@@ -683,14 +683,14 @@
       "citations": 0
     },
     {
-      "id": "2612.47176",
-      "title": "Toner: Improving Muon and AdamW with Input Geometry",
-      "url": "/research-forge-protein-biotech-site/papers/2612-47176/",
+      "id": "2612.45097",
+      "title": "Fire and Forget: Simulating a Spiking GPT-2 Spread Across Unreliable Volunteers",
+      "url": "/research-forge-protein-biotech-site/papers/2612-45097/",
       "topics": [
-        "docking-drug-discovery"
+        "molecular-dynamics"
       ],
-      "abstract": "In transformers, layer inputs are strongly anisotropic: they have much larger components along a few directions than along the rest. Yet standard pretraining optimizers such as Muon and AdamW do not explicitly account for this input geometry. We introduce Toner, a lightweight preconditioning rule that uses each layer's running input second moment to construct updates in transformed coordinates whe",
-      "score": 0.381076,
+      "abstract": "Could a language model too large for any one home computer run on a swarm of volunteers, each hosting a bunch of its neurons and exchanging nothing but spikes? We test the idea in simulation on GPT-2 small, cut into 720 pieces, with machines that die, machines that lie, and messages that get lost. With ordinary activations, three copies and 30% of machines dead, the result depends on what the rece",
+      "score": 0.378617,
       "citations": 0
     },
     {
@@ -729,14 +729,14 @@
       "citations": 0
     },
     {
-      "id": "2612.47170",
-      "title": "Selection Regret: Validating Automatic Evaluators for Robot Policies",
-      "url": "/research-forge-protein-biotech-site/papers/2612-47170/",
+      "id": "2612.47176",
+      "title": "Toner: Improving Muon and AdamW with Input Geometry",
+      "url": "/research-forge-protein-biotech-site/papers/2612-47176/",
       "topics": [
-        "protein-language-models"
+        "docking-drug-discovery"
       ],
-      "abstract": "Automatic evaluators choose which robot policy to deploy, yet they are validated by rank correlation with real-robot success over three to eight policies. A rank correlation does not say whether the evaluator's top pick is the best policy or what a wrong pick costs. We introduce a decision-level audit. It reports the pick, its selection regret (how much worse the pick is than the best policy under",
-      "score": 0.38072,
+      "abstract": "In transformers, layer inputs are strongly anisotropic: they have much larger components along a few directions than along the rest. Yet standard pretraining optimizers such as Muon and AdamW do not explicitly account for this input geometry. We introduce Toner, a lightweight preconditioning rule that uses each layer's running input second moment to construct updates in transformed coordinates whe",
+      "score": 0.377427,
       "citations": 0
     },
     {
@@ -786,14 +786,14 @@
       "citations": 0
     },
     {
-      "id": "2612.48856",
-      "title": "FidOpt: A frictionless research exchange for biomedical imaging",
-      "url": "/research-forge-protein-biotech-site/papers/2612-48856/",
+      "id": "2612.47170",
+      "title": "Selection Regret: Validating Automatic Evaluators for Robot Policies",
+      "url": "/research-forge-protein-biotech-site/papers/2612-47170/",
       "topics": [
-        "genomics"
+        "protein-language-models"
       ],
-      "abstract": "To compare a new method with the state of the art in biomedical image analysis, researchers gather datasets, write a unique preprocessing pipeline, pick splits, reimplement metrics and generate baselines. Every paper does this again, and a little differently: of the 111 papers on image registration and synthesis at MICCAI 2024 and 2025, we found only eight that use even one dataset with the same s",
-      "score": 0.380045,
+      "abstract": "Automatic evaluators choose which robot policy to deploy, yet they are validated by rank correlation with real-robot success over three to eight policies. A rank correlation does not say whether the evaluator's top pick is the best policy or what a wrong pick costs. We introduce a decision-level audit. It reports the pick, its selection regret (how much worse the pick is than the best policy under",
+      "score": 0.377071,
       "citations": 0
     },
     {
@@ -869,14 +869,14 @@
       "citations": 0
     },
     {
-      "id": "2612.47028",
-      "title": "Towards Efficient Consistency Models via Variance-Reduced Distillation",
-      "url": "/research-forge-protein-biotech-site/papers/2612-47028/",
+      "id": "2612.48856",
+      "title": "FidOpt: A frictionless research exchange for biomedical imaging",
+      "url": "/research-forge-protein-biotech-site/papers/2612-48856/",
       "topics": [
-        "protein-design"
+        "genomics"
       ],
-      "abstract": "Diffusion models have demonstrated remarkable performance across a wide range of generative tasks; however, their high sampling cost remains a critical bottleneck. To address this, Consistency Distillation was proposed, offering a reduction in sampling cost by distilling a pretrained diffusion model. However, achieving generative quality comparable to diffusion models requires extensive training f",
-      "score": 0.379598,
+      "abstract": "To compare a new method with the state of the art in biomedical image analysis, researchers gather datasets, write a unique preprocessing pipeline, pick splits, reimplement metrics and generate baselines. Every paper does this again, and a little differently: of the 111 papers on image registration and synthesis at MICCAI 2024 and 2025, we found only eight that use even one dataset with the same s",
+      "score": 0.37634,
       "citations": 0
     },
     {
@@ -946,15 +946,15 @@
       "citations": 0
     },
     {
-      "id": "2612.31180",
-      "title": "Walking and Running on Yielding and Fluidizing Ground",
-      "url": "/research-forge-protein-biotech-site/papers/2612-31180/",
+      "id": "2612.47028",
+      "title": "Towards Efficient Consistency Models via Variance-Reduced Distillation",
+      "url": "/research-forge-protein-biotech-site/papers/2612-47028/",
       "topics": [
-        "molecular-dynamics"
+        "protein-design"
       ],
-      "abstract": "We study the detailed locomotor mechanics of a small, lightweight robot (DynaRoACH, 10 cm, 25 g) which can move on a granular substrate of closely packed 3 mm diameter glass particles at speeds up to 50 cm/s (5 body length/s), approaching the performance of small, high-performing, desert-dwelling lizards. To reveal how the robot achieves this high performance, we use high speed imaging to capture ",
-      "score": 0.378664,
-      "citations": 7
+      "abstract": "Diffusion models have demonstrated remarkable performance across a wide range of generative tasks; however, their high sampling cost remains a critical bottleneck. To address this, Consistency Distillation was proposed, offering a reduction in sampling cost by distilling a pretrained diffusion model. However, achieving generative quality comparable to diffusion models requires extensive training f",
+      "score": 0.375949,
+      "citations": 0
     },
     {
       "id": "10-64898-2026-12-14-773791",
@@ -1053,15 +1053,15 @@
       "citations": 0
     },
     {
-      "id": "2612.51117",
-      "title": "Understanding State Tracking in Multimodal LLMs: A Study of Final-State Sufficiency in Graph Reasoning",
-      "url": "/research-forge-protein-biotech-site/papers/2612-51117/",
+      "id": "2612.31180",
+      "title": "Walking and Running on Yielding and Fluidizing Ground",
+      "url": "/research-forge-protein-biotech-site/papers/2612-31180/",
       "topics": [
-        "docking-drug-discovery"
+        "molecular-dynamics"
       ],
-      "abstract": "State tracking asks a model to answer questions about the state that a sequence of updates produces. A multimodal large language model can answer such a question correctly under two orders of the same updates even when the relative likelihood of the correct answer differs between them, which accuracy does not reveal. We introduce final-state sufficiency as a requirement on state tracking: once the",
-      "score": 0.377306,
-      "citations": 0
+      "abstract": "We study the detailed locomotor mechanics of a small, lightweight robot (DynaRoACH, 10 cm, 25 g) which can move on a granular substrate of closely packed 3 mm diameter glass particles at speeds up to 50 cm/s (5 body length/s), approaching the performance of small, high-performing, desert-dwelling lizards. To reveal how the robot achieves this high performance, we use high speed imaging to capture ",
+      "score": 0.375584,
+      "citations": 7
     },
     {
       "id": "2612.47047",
@@ -1166,14 +1166,14 @@
       "citations": 0
     },
     {
-      "id": "2612.47027",
-      "title": "Orbit: State Tracking with Orthogonal and Triangular State-Space Models",
-      "url": "/research-forge-protein-biotech-site/papers/2612-47027/",
+      "id": "2612.51117",
+      "title": "Understanding State Tracking in Multimodal LLMs: A Study of Final-State Sufficiency in Graph Reasoning",
+      "url": "/research-forge-protein-biotech-site/papers/2612-51117/",
       "topics": [
-        "molecular-dynamics"
+        "docking-drug-discovery"
       ],
-      "abstract": "We study state tracking where tokens name group elements and targets depend on their running product. We prove that some continuous stack of $d$ linear-recurrent layers with given block sizes decides a finite group if and only if it has a subgroup chain of length $d$ whose successive coset actions are quotients of finite groups of orthogonal matrices with these block sizes; uniformly decaying bloc",
-      "score": 0.3767,
+      "abstract": "State tracking asks a model to answer questions about the state that a sequence of updates produces. A multimodal large language model can answer such a question correctly under two orders of the same updates even when the relative likelihood of the correct answer differs between them, which accuracy does not reveal. We introduce final-state sufficiency as a requirement on state tracking: once the",
+      "score": 0.373543,
       "citations": 0
     },
     {
@@ -1278,15 +1278,14 @@
       "citations": 0
     },
     {
-      "id": "2612.47039",
-      "title": "TickSSM 4: Bounded-Drive Oscillatory State Space Models for Full Limit Order Book Microstructure Forecasting",
-      "url": "/research-forge-protein-biotech-site/papers/2612-47039/",
+      "id": "2612.47027",
+      "title": "Orbit: State Tracking with Orthogonal and Triangular State-Space Models",
+      "url": "/research-forge-protein-biotech-site/papers/2612-47027/",
       "topics": [
-        "genomics",
-        "structure-prediction"
+        "molecular-dynamics"
       ],
-      "abstract": "Trade-only continuous-time state space models (SSMs) offer O(1) streaming memory on irregular financial streams but miss multi-level limit order book (LOB) liquidity, oscillatory order-flow dynamics, bounded unseen-asset stability, and spread-crossing execution realism. We introduce TickSSM 4, a compact L2+trade model family (Nano 178.6K, Micro 389.0K, and Base 1.43M requiring 11.4 to 72.0 KB of O",
-      "score": 0.376445,
+      "abstract": "We study state tracking where tokens name group elements and targets depend on their running product. We prove that some continuous stack of $d$ linear-recurrent layers with given block sizes decides a finite group if and only if it has a subgroup chain of length $d$ whose successive coset actions are quotients of finite groups of orthogonal matrices with these block sizes; uniformly decaying bloc",
+      "score": 0.373051,
       "citations": 0
     },
     {
@@ -1389,14 +1388,15 @@
       "citations": 0
     },
     {
-      "id": "2612.45236",
-      "title": "PHINN-2: Topology-Conditioned Probabilistic Forecasting of Geomagnetic Storm Recovery in Hourly Dst",
-      "url": "/research-forge-protein-biotech-site/papers/2612-45236/",
+      "id": "2612.47039",
+      "title": "TickSSM 4: Bounded-Drive Oscillatory State Space Models for Full Limit Order Book Microstructure Forecasting",
+      "url": "/research-forge-protein-biotech-site/papers/2612-47039/",
       "topics": [
-        "genomics"
+        "genomics",
+        "structure-prediction"
       ],
-      "abstract": "Probabilistic forecasts of the geomagnetic Dst index are most valuable during intense storms, which are rare and poorly represented in training data. We present PHINN-2, a generative forecaster that conditions a flow-matching network on two summaries of a storm: its severity s (the negated Dst minimum), drawn from a generalized Pareto model fitted to the 1957-2025 storm record, and an event skelet",
-      "score": 0.373047,
+      "abstract": "Trade-only continuous-time state space models (SSMs) offer O(1) streaming memory on irregular financial streams but miss multi-level limit order book (LOB) liquidity, oscillatory order-flow dynamics, bounded unseen-asset stability, and spread-crossing execution realism. We introduce TickSSM 4, a compact L2+trade model family (Nano 178.6K, Micro 389.0K, and Base 1.43M requiring 11.4 to 72.0 KB of O",
+      "score": 0.372796,
       "citations": 0
     },
     {
@@ -1503,17 +1503,6 @@
       "citations": 0
     },
     {
-      "id": "2612.45002",
-      "title": "SimProgrammer: Simulating Human Behaviors with LLM-generated Programs",
-      "url": "/research-forge-protein-biotech-site/papers/2612-45002/",
-      "topics": [
-        "molecular-dynamics"
-      ],
-      "abstract": "This paper introduces SimProgrammer, a general-purpose framework for simulating human decision-making using programs generated by large language models (LLMs). Given a task description, our framework uses an LLM to generate both a simulation environment and an optimized program that models how human participants make decisions within that environment. It then runs the simulation and evaluates the ",
-      "score": 0.372668,
-      "citations": 0
-    },
-    {
       "id": "10-64898-2026-12-15-773945",
       "title": "RFviewJS: an all-in-one library for RNA secondary structure interactive drawing with chemical probing and covariation annotations",
       "url": "/research-forge-protein-biotech-site/papers/10-64898-2026-12-15-773945/",
@@ -1523,6 +1512,17 @@
       ],
       "abstract": "RNA secondary structure visualization is essential for analyzing and communicating structural RNA biology. Existing tools are often limited in their capabilities, such as support for covariation data and large alignment files, and generally do not provide easy and customizable web visualization. Here we introduce RFviewJS, a self-contained, zero-dependency JavaScript library capable of rendering i",
       "score": 0.371731,
+      "citations": 0
+    },
+    {
+      "id": "2612.45236",
+      "title": "PHINN-2: Topology-Conditioned Probabilistic Forecasting of Geomagnetic Storm Recovery in Hourly Dst",
+      "url": "/research-forge-protein-biotech-site/papers/2612-45236/",
+      "topics": [
+        "genomics"
+      ],
+      "abstract": "Probabilistic forecasts of the geomagnetic Dst index are most valuable during intense storms, which are rare and poorly represented in training data. We present PHINN-2, a generative forecaster that conditions a flow-matching network on two summaries of a storm: its severity s (the negated Dst minimum), drawn from a generalized Pareto model fitted to the 1957-2025 storm record, and an event skelet",
+      "score": 0.369454,
       "citations": 0
     },
     {
@@ -1614,18 +1614,6 @@
       "citations": 0
     },
     {
-      "id": "2612.35195",
-      "title": "Program Search Optimizes the Evaluator: Benchmark Scores Must Be Proper Before They Serve as Rewards",
-      "url": "/research-forge-protein-biotech-site/papers/2612-35195/",
-      "topics": [
-        "single-cell-analysis",
-        "genomics"
-      ],
-      "abstract": "LLM-guided program search, such as FunSearch and AlphaEvolve, automates the search for new methods: it queries an automated evaluator thousands of times and reports gains over expert methods on scientific benchmarks. A benchmark score designed as a measure for comparing a few human-designed methods thereby becomes the optimization target; being fixed, public and computed on held-out data, it is tr",
-      "score": 0.372116,
-      "citations": 0
-    },
-    {
       "id": "10-64898-2026-05-13-725009",
       "title": "MIMoSA: A Tool for Model-Independent Comparison of Transcription Factor Binding Motifs",
       "url": "/research-forge-protein-biotech-site/papers/10-64898-2026-05-13-725009/",
@@ -1634,6 +1622,17 @@
       ],
       "abstract": "Transcription factors (TFs) can share nucleotide preferences at individual binding site positions yet recognize different nucleotide sequences. Position weight matrices (PWMs) treat each position independently of others. Alternative models capture dependencies between positions, but converting their motifs to PWMs for comparison discards this information. We developed MIMoSA (Model-Independent Mot",
       "score": 0.371183,
+      "citations": 0
+    },
+    {
+      "id": "2612.45002",
+      "title": "SimProgrammer: Simulating Human Behaviors with LLM-generated Programs",
+      "url": "/research-forge-protein-biotech-site/papers/2612-45002/",
+      "topics": [
+        "molecular-dynamics"
+      ],
+      "abstract": "This paper introduces SimProgrammer, a general-purpose framework for simulating human decision-making using programs generated by large language models (LLMs). Given a task description, our framework uses an LLM to generate both a simulation environment and an optimized program that models how human participants make decisions within that environment. It then runs the simulation and evaluates the ",
+      "score": 0.369075,
       "citations": 0
     },
     {
@@ -1726,17 +1725,6 @@
       "citations": 0
     },
     {
-      "id": "2612.47173",
-      "title": "Which Interventions Leave the Training Set? Guidance and Composition in Exact Conditional Flow Matching",
-      "url": "/research-forge-protein-biotech-site/papers/2612-47173/",
-      "topics": [
-        "lab-automation"
-      ],
-      "abstract": "For a finite training set, the exact field of conditional flow matching, which networks approximate, memorises: its deterministic flow returns training examples almost surely. Which modifications of this field, by label noise, classifier-free guidance or compositional generation, move its endpoints off the training set? If every combined field gives all training examples positive weight, as under ",
-      "score": 0.371677,
-      "citations": 0
-    },
-    {
       "id": "2612.40842",
       "title": "Predicting Anomaly Scores, Not Signals: Anomaly Future Score for Multivariate Time Series Anomaly Prediction",
       "url": "/research-forge-protein-biotech-site/papers/2612-40842/",
@@ -1745,6 +1733,18 @@
       ],
       "abstract": "Time series anomaly prediction estimates, from the recent history of a multivariate signal, how likely each future step is to be anomalous. Most unsupervised methods forecast the future values of the signal and derive the risk from them, without measuring whether the system is already behaving abnormally. However, in the benchmarks used to compare them, most anomalous steps belong to an anomaly th",
       "score": 0.369595,
+      "citations": 0
+    },
+    {
+      "id": "2612.35195",
+      "title": "Program Search Optimizes the Evaluator: Benchmark Scores Must Be Proper Before They Serve as Rewards",
+      "url": "/research-forge-protein-biotech-site/papers/2612-35195/",
+      "topics": [
+        "single-cell-analysis",
+        "genomics"
+      ],
+      "abstract": "LLM-guided program search, such as FunSearch and AlphaEvolve, automates the search for new methods: it queries an automated evaluator thousands of times and reports gains over expert methods on scientific benchmarks. A benchmark score designed as a measure for comparing a few human-designed methods thereby becomes the optimization target; being fixed, public and computed on held-out data, it is tr",
+      "score": 0.368891,
       "citations": 0
     },
     {
@@ -1863,6 +1863,19 @@
       "citations": 0
     },
     {
+      "id": "2612.37254",
+      "title": "AlphaSurf: On-the-Fly Surface Computations for Protein Representation Learning",
+      "url": "/research-forge-protein-biotech-site/papers/2612-37254/",
+      "topics": [
+        "molecular-dynamics",
+        "protein-language-models",
+        "structure-prediction"
+      ],
+      "abstract": "Learning from protein surfaces is a powerful paradigm comprising two stages: constructing a geometric representation and learning from it. Triangulated molecular surfaces have played a central role in the former, enabling strong predictive performance at the cost of computationally demanding preprocessing. To remove this bottleneck, we introduce AlphaSurf, a simplicial complex proxy for molecular ",
+      "score": 0.36818,
+      "citations": 0
+    },
+    {
       "id": "2612.35527",
       "title": "StrideKV: Accelerating Batched Long-Context Decoding via Periodic Reuse of Retrieved KV Cache",
       "url": "/research-forge-protein-biotech-site/papers/2612-35527/",
@@ -1953,19 +1966,6 @@
       "citations": 0
     },
     {
-      "id": "2612.37254",
-      "title": "AlphaSurf: On-the-Fly Surface Computations for Protein Representation Learning",
-      "url": "/research-forge-protein-biotech-site/papers/2612-37254/",
-      "topics": [
-        "molecular-dynamics",
-        "protein-language-models",
-        "structure-prediction"
-      ],
-      "abstract": "Learning from protein surfaces is a powerful paradigm comprising two stages: constructing a geometric representation and learning from it. Triangulated molecular surfaces have played a central role in the former, enabling strong predictive performance at the cost of computationally demanding preprocessing. To remove this bottleneck, we introduce AlphaSurf, a simplicial complex proxy for molecular ",
-      "score": 0.371456,
-      "citations": 0
-    },
-    {
       "id": "2612.39741",
       "title": "DESA: Delivered-Energy Spectral Allocation for Merging Reinforced Experts",
       "url": "/research-forge-protein-biotech-site/papers/2612-39741/",
@@ -1986,6 +1986,17 @@
       ],
       "abstract": "Optimal Transport (OT) distances between probability distributions depend critically on the ground metric, which defines the cost of moving mass between observations. In high-dimensional settings, fixed ground metrics like the Euclidean distance can make OT distances reflect task-irrelevant variation rather than low-dimensional class structure, limiting OT in tasks such as classification and clust",
       "score": 0.368053,
+      "citations": 0
+    },
+    {
+      "id": "2612.47173",
+      "title": "Which Interventions Leave the Training Set? Guidance and Composition in Exact Conditional Flow Matching",
+      "url": "/research-forge-protein-biotech-site/papers/2612-47173/",
+      "topics": [
+        "lab-automation"
+      ],
+      "abstract": "For a finite training set, the exact field of conditional flow matching, which networks approximate, memorises: its deterministic flow returns training examples almost surely. Which modifications of this field, by label noise, classifier-free guidance or compositional generation, move its endpoints off the training set? If every combined field gives all training examples positive weight, as under ",
+      "score": 0.368028,
       "citations": 0
     },
     {
@@ -2306,6 +2317,15 @@
       "citations": 1
     },
     {
+      "id": "10-1101-2025-11-16-688726",
+      "title": "Shared neural geometries for bilingual semantic representations in human hippocampal neurons",
+      "url": "/research-forge-protein-biotech-site/papers/10-1101-2025-11-16-688726/",
+      "topics": [],
+      "abstract": "The human brain has the remarkable ability to comprehend and express similar concepts in multiple languages. To understand how it does so, we examined responses of hippocampal neurons during passive listening, directed speaking, and spontaneous conversation, in both English and Spanish, in a small group of balanced bilinguals. We find a small number of putative cross-language neurons, whose respon",
+      "score": 0.0,
+      "citations": 8
+    },
+    {
       "id": "10-1101-2025-11-24-690257",
       "title": "Mapping spatial gradients in spatial transcriptomics data with score matching",
       "url": "/research-forge-protein-biotech-site/papers/10-1101-2025-11-24-690257/",
@@ -2358,6 +2378,15 @@
       "abstract": "REM sleep constitutes a critical window for memory consolidation, yet the brain circuits orchestrating this process remain incompletely defined. Here, we identify a lateral supramammillary nucleus (SuM)-medial septum (MS) projection as a REM sleep-specialized pathway essential for hippocampal memory consolidation. Fiber photometry and optrode recordings revealed that the lateral SuM-MS projecting ",
       "score": 0.0,
       "citations": 0
+    },
+    {
+      "id": "10-64898-2026-01-14-699455",
+      "title": "Wheat diversity reveals new genomic loci and candidate genes for vegetation indices using genome-wide association analysis",
+      "url": "/research-forge-protein-biotech-site/papers/10-64898-2026-01-14-699455/",
+      "topics": [],
+      "abstract": "Wheat (Triticum aestivum L.), a globally essential crop, exhibits high vulnerability to drought stress, particularly within rainfed agricultural systems. Enhancing resilience requires a deeper understanding of the genetic architecture underlying key physiological traits. Spectral vegetation indices provide a high-throughput, non-invasive approach to quantify these traits, but their genetic basis i",
+      "score": 0.0,
+      "citations": 1
     },
     {
       "id": "10-64898-2026-01-24-701499",
@@ -2538,6 +2567,15 @@
       "abstract": "Superresolution imaging of RNAs in their native cellular context is crucial for investigating RNA biology. Here, we develop RNA Ultrastructure Expansion microscopy (RNA U-ExM), an expansion microscopy approach, that retains cellular RNAs and RNP granule condensates. We demonstrate that RNA U-ExM retains the highly ordered core-shell architecture of Neat1 RNA in the paraspeckles, confirming RNA ult",
       "score": 0.0,
       "citations": 0
+    },
+    {
+      "id": "10-64898-2026-06-05-729520",
+      "title": "Zero-shot perturbation forecasting with a biophysical virtual regulatory network",
+      "url": "/research-forge-protein-biotech-site/papers/10-64898-2026-06-05-729520/",
+      "topics": [],
+      "abstract": "Forecasting transcriptional responses to untested genetic perturbations is central to virtual cells. Yet data-inferred gene regulatory networks (GRNs) depend on co-expression or matched multi-omics, whereas GRN-free deep models compress intracellular cascades into opaque black-box endpoints that extrapolate poorly. Here we introduce PerturboCast, embedding an interpretable virtual GRN directly int",
+      "score": 0.0,
+      "citations": 1
     },
     {
       "id": "10-64898-2026-06-11-731703",
@@ -2855,6 +2893,15 @@
       "citations": 0
     },
     {
+      "id": "10-64898-2026-10-14-754143",
+      "title": "ASD-FER: An Annotated Multi-Class Benchmark and Comparative Study for Facial Emotion Recognition in Children with Autism Spectrum Disorder",
+      "url": "/research-forge-protein-biotech-site/papers/10-64898-2026-10-14-754143/",
+      "topics": [],
+      "abstract": "Autism Spectrum Disorder (ASD) affects social interaction and communication, and automatically recognizing emotions from the facial expressions of children with ASD remains challenging. A key barrier to facial emotion recognition (FER) in children with ASD is the absence of ASD-specific datasets with proper emotion-level annotations. To address this, we present ASD-FER, a benchmark of 2,779 facial",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
       "id": "10-64898-2026-10-19-760217",
       "title": "Hydrogel confinement of the secreted nascent matrix imposes solid stress and mediates phenotype of chondrocytes",
       "url": "/research-forge-protein-biotech-site/papers/10-64898-2026-10-19-760217/",
@@ -2887,6 +2934,15 @@
       "url": "/research-forge-protein-biotech-site/papers/10-64898-2026-11-03-763890/",
       "topics": [],
       "abstract": "Cryogenic electron microscopy (cryo-EM) is emerging as a tool for large-scale ligand screening and fragment-based drug discovery, generating extensive collections of reconstructions. At the same time, the systematic inspection of local density variations remains challenging, particularly when identifying weak or partially occupied features. Here, we present Astex-Faro, a statistical framework that",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "10-64898-2026-11-08-765110",
+      "title": "Alveolar and airway progenitors converge on an epigenetically encoded profibrotic KRT5-/KRT17+ fate",
+      "url": "/research-forge-protein-biotech-site/papers/10-64898-2026-11-08-765110/",
+      "topics": [],
+      "abstract": "During epithelial regeneration, progenitors transiently adopt transitional states before differentiating into mature cells; these states accumulate in organ fibrosis. The transitional or KRT5-/KRT17+ (aberrant basaloid) state that accumulates in lung fibrosis has been defined as an intermediate of either alveolar epithelial type (AT)2-to-AT1 or AT2-to-basal cell differentiation. However, its proge",
       "score": 0.0,
       "citations": 0
     },
@@ -2986,6 +3042,15 @@
       "url": "/research-forge-protein-biotech-site/papers/10-64898-2026-12-07-771142/",
       "topics": [],
       "abstract": "Accurately predicting the three-dimensional structure of RNA molecules remains a grand challenge despite the parallel deep learning revolution in protein structure prediction. Here we present Nucleo, a co-folding model for RNA and its complexes that builds on AlphaFold 3 and its open-weights reproduction Protenix, with design decisions tailored to RNA: RNA-specific sequence alignments and template",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "10-64898-2026-12-07-772110",
+      "title": "An SPP1-enriched microglial state and reduced astrocytic synaptic gene expression in schizophrenia",
+      "url": "/research-forge-protein-biotech-site/papers/10-64898-2026-12-07-772110/",
+      "topics": [],
+      "abstract": "In schizophrenia, astrocytes show reduced expression of genes involved in synaptic support. Which microglial states accompany this change remains unclear. I developed a hierarchical model to separate donor variation from nuclear sampling error. It achieved the lowest covariance estimation error among six methods in all nine simulation settings. Screening 19 cell classes across 2,008,830 prefrontal",
       "score": 0.0,
       "citations": 0
     },
@@ -3746,6 +3811,15 @@
       "citations": 0
     },
     {
+      "id": "10-64898-2026-12-18-775069",
+      "title": "Simultaneous characterization of enzyme binding and activity on cellulose and polyethylene terephthalate thin films",
+      "url": "/research-forge-protein-biotech-site/papers/10-64898-2026-12-18-775069/",
+      "topics": [],
+      "abstract": "The rapid growth of the clothing industry has led to a significant environmental challenge, with millions of tons of textile waste generated annually. A major hurdle in textile recycling is the prevalence of blended fabrics, particularly cotton-PET blends, which are difficult to separate using traditional mechanical or chemical methods. Enzymatic degradation offers a promising, specific alternativ",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
       "id": "10-64898-2026-12-18-775070",
       "title": "NLRP3 links mitochondrial metabolic adaptation to endometrial decidualization and is dysregulated in recurrent implantation failure",
       "url": "/research-forge-protein-biotech-site/papers/10-64898-2026-12-18-775070/",
@@ -3850,6 +3924,15 @@
       "url": "/research-forge-protein-biotech-site/papers/10-64898-2026-12-18-775198/",
       "topics": [],
       "abstract": "Relational memory may be organized as a graph, capturing only patterns of connectivity; or as a map, embedding items in a continuous and low-dimensional Euclidean space. Because these formats support distinct inferences and predict different forms of generalization and error, we ask whether they coexist in human memory and whether spatial structure shapes non-spatial, graph-based reasoning implici",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "10-64898-2026-12-18-775224",
+      "title": "Ranking determinants of tolerance to central hypovolemia with a lumped-parameter model",
+      "url": "/research-forge-protein-biotech-site/papers/10-64898-2026-12-18-775224/",
+      "topics": [],
+      "abstract": "People differ substantially in tolerance to central hypovolemia, yet the contributions of circulating volume and baroreflex compensation remain difficult to separate because they covary. We quantified their influence in a lumped-parameter cardiovascular model and determined the scale of mechanism needed to reproduce differences between highand low-tolerance humans. We simulated a 512-subject virtu",
       "score": 0.0,
       "citations": 0
     },
@@ -3971,6 +4054,15 @@
       "citations": 0
     },
     {
+      "id": "10-64898-2026-12-20-775671",
+      "title": "Inferring multi-target neuronal projection patterns from spatial transcriptomics with CoProjNet",
+      "url": "/research-forge-protein-biotech-site/papers/10-64898-2026-12-20-775671/",
+      "topics": [],
+      "abstract": "Individual neurons often innervate multiple distant brain regions, yet their joint projection patterns remain difficult to resolve from spatial molecular profiles. Existing prediction approaches primarily focus on individual targets without explicitly exploiting shared relationships among them. Here, we introduce CoProjNet, which integrates population-level co-projection relationships with the mol",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
       "id": "10-64898-2026-12-20-775686",
       "title": "Distinct roles of qE and PGR5 in protecting the photosynthetic machinery under submergence in Arabidopsis thaliana",
       "url": "/research-forge-protein-biotech-site/papers/10-64898-2026-12-20-775686/",
@@ -4007,6 +4099,15 @@
       "citations": 0
     },
     {
+      "id": "10-64898-2026-12-21-775700",
+      "title": "iSOV: an out-of-core format and viewer for cross-platform inspection of cell segmentation in high-resolution spatial transcriptomics",
+      "url": "/research-forge-protein-biotech-site/papers/10-64898-2026-12-21-775700/",
+      "topics": [],
+      "abstract": "Cell segmentation assigns transcripts to individual cells, so errors at this stage propagate into downstream analyses of cell state. Direct inspection of native-resolution expression alongside stain images and cell outlines is a straightforward way to spot these artefacts, yet remains difficult in practice because platforms use incompatible file formats, individual chips can contain hundreds of mi",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
       "id": "10-64898-2026-12-21-775705",
       "title": "Bimodularity of M18BP1/Knl2 enables evolutionary uncoupling of centromere inheritance and chromosome condensation",
       "url": "/research-forge-protein-biotech-site/papers/10-64898-2026-12-21-775705/",
@@ -4021,6 +4122,15 @@
       "url": "/research-forge-protein-biotech-site/papers/10-64898-2026-12-21-775719/",
       "topics": [],
       "abstract": "In many species, females experience repeated courtship without mating, but whether and how such encounters influence subsequent mating decisions remain poorly understood. Here, we used Drosophila males that court females but cannot copulate to isolate the effects of courtship experience from those of mating. We found that repeated futile courtship progressively reduces female receptivity, and this",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "10-64898-2026-12-21-775736",
+      "title": "OmegaRNA: An RNA Language Model for MicroRNA Precursor Recognition Across Species and Families",
+      "url": "/research-forge-protein-biotech-site/papers/10-64898-2026-12-21-775736/",
+      "topics": [],
+      "abstract": "A microRNA precursor screen of a newly sequenced genome returns far more candidate hairpins than any laboratory can test, so what matters is not how many annotated loci a predictor recovers but how many distinct microRNA families reach its shortlist. Benchmarks score recall over loci, which a system can inflate by recognising a few very large families. We present OmegaRNA, an RNA language model pr",
       "score": 0.0,
       "citations": 0
     },
@@ -4727,6 +4837,51 @@
       "citations": 0
     },
     {
+      "id": "10-64898-2026-12-24-776621",
+      "title": "Binding affinities inform whole-brain drug distribution profiles in antipsychotics",
+      "url": "/research-forge-protein-biotech-site/papers/10-64898-2026-12-24-776621/",
+      "topics": [],
+      "abstract": "Antipsychotics are effective drugs in treating psychotic symptoms in schizophrenia, but their mechanism of action on a neurobiological level is still incompletely understood. Here, we combined the multidimensional molecular affinity profiles of 26 efficacious antipsychotics with the distribution of neurotransmitter receptors and transporters in the human brain to predict regional drug binding stre",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "10-64898-2026-12-24-776643",
+      "title": "Boundary Strength and Domain Scale Shape Enhancer-Promoter Communication in Three-Dimensional Genome",
+      "url": "/research-forge-protein-biotech-site/papers/10-64898-2026-12-24-776643/",
+      "topics": [],
+      "abstract": "The functional relationship between three-dimensional chromatin architecture and transcriptional regulation remains poorly understood, as structural disruptions of topologically associating domains (TADs) often result in divergent regulatory outcomes. Here, we propose a biophysical framework to explain this variability by defining the chromatin search space through the coupling of boundary insulat",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "10-64898-2026-12-24-776658",
+      "title": "Design of biomolecular condensates to partition enzymes and metabolites for acetoin bioproduction",
+      "url": "/research-forge-protein-biotech-site/papers/10-64898-2026-12-24-776658/",
+      "topics": [],
+      "abstract": "Living cells use organelles to organize metabolic reactions in space. Membraneless organelles (biomolecular condensates that enhance reaction rates of native pathways such as the purinosome for purine synthesis) have inspired metabolic engineers to control reaction dynamics of biosynthetic pathways in synthetic membraneless organelles. However, efforts so far have primarily focused on recruiting m",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "10-64898-2026-12-24-776664",
+      "title": "Environmental gradients and phylogenetic history shape variation in blue spot flank coloration in lacertid lizards",
+      "url": "/research-forge-protein-biotech-site/papers/10-64898-2026-12-24-776664/",
+      "topics": [],
+      "abstract": "Understanding how environmental gradients shape phenotypic traits across large spatial scales is central to evolutionary biology, yet the relative contributions of ecology and shared ancestry remain unclear. Here, we tested how broad environmental and organismal predictors are associated with variation in blue coloration in lacertid lizards. Using 5223 georeferenced observations of 109 species fro",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "10-64898-2026-12-24-776682",
+      "title": "Reusable Biosampler Cartridge for Open-Filter and Closed-Cartridge Environmental DNA Extraction",
+      "url": "/research-forge-protein-biotech-site/papers/10-64898-2026-12-24-776682/",
+      "topics": [],
+      "abstract": "Aquatic environmental DNA (eDNA) monitoring depends on reliable filtration, handling, and extraction. Existing workflows involve a trade-off: removable filters permit selection of filter material and pore size but require manual transfer, whereas sealed cartridges reduce handling but usually use fixed filters. We developed a reusable, openable Biosampler cartridge that accommodates replaceable fil",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
       "id": "10-64898-2026-12-24-776683",
       "title": "Convergent sleep spindle signatures in bipolar disorder and Akap11 mutant mice",
       "url": "/research-forge-protein-biotech-site/papers/10-64898-2026-12-24-776683/",
@@ -4736,11 +4891,65 @@
       "citations": 0
     },
     {
+      "id": "10-64898-2026-12-24-776689",
+      "title": "Healing Periodontal Lesions Using Regeneration Drugs Delivered in Novel Drug-loaded Ligatures via Tooth Ligation with Specific Changes in the Microbiome",
+      "url": "/research-forge-protein-biotech-site/papers/10-64898-2026-12-24-776689/",
+      "topics": [],
+      "abstract": "In studies presented here, we have shown that a PHD inhibitor drug-coated ligature can elicit regenerative healing of alveolar bone and gingival tissue lost to periodontal disease in mice. We earlier showed a drug coated suture used in a conventional way to close an incisional wound leads to scarless healing with normal hair growth. It occurred to us that perhaps a similar drug-loaded silk suture ",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "10-64898-2026-12-24-776692",
+      "title": "Antibody language models enable sequence-guided prioritization of antibody candidates from B-cell repertoires",
+      "url": "/research-forge-protein-biotech-site/papers/10-64898-2026-12-24-776692/",
+      "topics": [],
+      "abstract": "High-throughput B-cell receptor sequencing enables the identification of thousands of paired antibody sequences, translating these repertoires into experimentally validated antibody candidates remains a major challenge. Here, we developed an antibody language model-based framework to prioritize candidate antibodies from large-scale B-cell repertoires. Using a dataset of 6,907 paired antibody seque",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "10-64898-2026-12-24-776695",
+      "title": "Structural basis of photoconversion and multimerization of plant phytochrome B",
+      "url": "/research-forge-protein-biotech-site/papers/10-64898-2026-12-24-776695/",
+      "topics": [],
+      "abstract": "Phytochrome B (phyB) is a red/far-red photoreceptor/thermosensor that regulates plant light responses, including gene expression. Red light irradiation induces phyB photoconversion from the inactive Pr form to the active Pfr form, which translocates into the nucleus and forms liquid-like condensates called photobodies. Here we show that, upon photoconversion from Pr to Pfr, phyB autonomously assem",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "10-64898-2026-12-24-776697",
+      "title": "Learning conformation-sensitive MSA representations for protein ensemble prediction",
+      "url": "/research-forge-protein-biotech-site/papers/10-64898-2026-12-24-776697/",
+      "topics": [],
+      "abstract": "Protein structure predictors typically favor one or a few conformations, limiting their ability to capture functionally relevant alternative states. Subsampling multiple sequence alignments (MSAs) can diversify AlphaFold2 predictions, but the number of possible subMSAs makes exhaustive evaluation infeasible. Here we introduce MSACLR, a contrastive learning framework that learns representations of ",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "10-64898-2026-12-24-776698",
+      "title": "Two-Node Negative Feedback of ERK Signaling Facilitates Oscillatory Coding for Vertebrate Embryo Segmentation",
+      "url": "/research-forge-protein-biotech-site/papers/10-64898-2026-12-24-776698/",
+      "topics": [],
+      "abstract": "Sequential segmentation of vertebrate embryos is a tightly conserved process across species. Dynamics of an FGF/ERK signal gradient sourced from tail bud is central for cells to commit into segmentation. A conserved transcription factor family drives rhythmic segmentation of somites from the presomitic mesoderm (PSM) by coupling its oscillatory dynamics to FGF/ERK signal gradient via ERK phosphata",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
       "id": "10-64898-2026-12-24-776703",
       "title": "Community-Driven Programming to Strengthen Scientific Conference Experiences: A First Look at Black In Neuro and Black In Micro Event Outcomes",
       "url": "/research-forge-protein-biotech-site/papers/10-64898-2026-12-24-776703/",
       "topics": [],
       "abstract": "This study establishes a program evaluation design for Black scientist-led community-driven programming. Black In Neuro and Black In Micro collaborated to develop an assessment to benefit future BlackInX programming and measure their outcomes. Black scientist-led events, including BlackInX conferences, broadly aim to address persistent marginalization in STEM conferences and foster professional de",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "10-64898-2026-12-24-776706",
+      "title": "LMM-eGene: A unified and efficient linear mixed model framework for eGene identification",
+      "url": "/research-forge-protein-biotech-site/papers/10-64898-2026-12-24-776706/",
+      "topics": [],
+      "abstract": "Identifying genes whose expression is associated with local genetic variation (eGenes) is challenging when observations are correlated. Here we present LMM-eGene, a unified linear mixed model framework for genome-wide eGene identification. LMM-eGene estimates variance components once per gene and uses covariance weighted partial correlations to test cis-SNP associations. To accelerate computation,",
       "score": 0.0,
       "citations": 0
     },
@@ -4763,6 +4972,15 @@
       "citations": 0
     },
     {
+      "id": "10-64898-2026-12-25-776787",
+      "title": "Cryo-EM maps steer AlphaFold 3 towards accurate models of large assemblies",
+      "url": "/research-forge-protein-biotech-site/papers/10-64898-2026-12-25-776787/",
+      "topics": [],
+      "abstract": "Most cellular processes are carried out by large assemblies of proteins and other molecules, whose arrangement determines their function. Cryo-electron microscopy (cryo-EM) images such assemblies as three-dimensional density maps, however turning a map into an atomic model remains slow, especially for large assemblies and low-resolution maps. AlphaFold 3 predicts single protein chains accurately, ",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
       "id": "10-64898-2026-12-26-776831",
       "title": "DOT1L Maintains the Adult Cardiomyocyte Maturation Phenotype and Its Loss Improves Remodeling After Myocardial Infarction",
       "url": "/research-forge-protein-biotech-site/papers/10-64898-2026-12-26-776831/",
@@ -4777,6 +4995,33 @@
       "url": "/research-forge-protein-biotech-site/papers/10-64898-2026-12-26-776855/",
       "topics": [],
       "abstract": "During brain development, microglia engulf dying neurons at their branches or cell body (soma). When branch engulfments decrease and soma engulfments increase, how many individual cells must show both changes? In this exploratory reanalysis, we compared six cell records per hour in each of three developing zebrafish before and during photoactivation of PST-1, a microtubule destabilizer. Across fis",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "10-64898-2026-12-26-776874",
+      "title": "Pathway reconstitution in Salvia officinalis and Nicotiana benthamiana shows host-dependent partitioning of abietane diterpenes",
+      "url": "/research-forge-protein-biotech-site/papers/10-64898-2026-12-26-776874/",
+      "topics": [],
+      "abstract": "Salvia officinalis (sage) is an aromatic herb of Mediterranean origin, cultivated worldwide for culinary and medicinal use. Sage leaves accumulate abietane diterpenes, mainly carnosic acid (CA) and its oxidation product, carnosol (CO), which are strong antioxidants and have been reported to have anticancer and neuroprotective activities. CA and CO are permitted as natural food preservatives, and c",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "10-64898-2026-12-28-774136",
+      "title": "Training-free augmentation for 100% physical validity",
+      "url": "/research-forge-protein-biotech-site/papers/10-64898-2026-12-28-774136/",
+      "topics": [],
+      "abstract": "Co-folding models now place biomolecular complexes close to their experimental structures, and leave the local physics unresolved: atoms of different chains occupy the same space, stereocentres are built inverted, and ligand geometry is distorted. Such a structure has to be repaired before it can be minimised into a molecular dynamics run or entered into a free-energy calculation, and its interfac",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "10-64898-2026-12-28-777135",
+      "title": "Lipid Membrane Disruption by Amyloid-β (1-42) and Antimicrobial Peptide LL-37 Revealed by High-Speed AFM and BLM Electrophysiology",
+      "url": "/research-forge-protein-biotech-site/papers/10-64898-2026-12-28-777135/",
+      "topics": [],
+      "abstract": "Amyloid-{beta} (A{beta}) is most well-known for its toxicity against neuronal cells and proposed role in Alzheimer's disease. After the discovery of amyloid-{beta}'s antimicrobial activity, this peptide has been hypothesized to play a role in brain immunity, but the link between the mechanism of A{beta}'s interactions with membranes and its toxicity it is not well understood. We hypothesized that,",
       "score": 0.0,
       "citations": 0
     },
@@ -8358,15 +8603,15 @@
       "status": "not_attempted"
     },
     {
-      "slug": "10-64898-2026-03-26-714643",
-      "title": "CCIDeconv: Hierarchical model for deconvolution of subcellular cell-cell interactions in single-cell data",
-      "url": "/research-forge-protein-biotech-site/prototypes/10-64898-2026-03-26-714643/",
-      "status": "not_attempted"
-    },
-    {
       "slug": "2612-37254",
       "title": "AlphaSurf: On-the-Fly Surface Computations for Protein Representation Learning",
       "url": "/research-forge-protein-biotech-site/prototypes/2612-37254/",
+      "status": "not_attempted"
+    },
+    {
+      "slug": "10-64898-2026-03-26-714643",
+      "title": "CCIDeconv: Hierarchical model for deconvolution of subcellular cell-cell interactions in single-cell data",
+      "url": "/research-forge-protein-biotech-site/prototypes/10-64898-2026-03-26-714643/",
       "status": "not_attempted"
     },
     {

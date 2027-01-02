@@ -4,7 +4,7 @@
 - Authors: Renwei Deng, Yang He, Linyi Li
 - Published: 2026-12-30 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #4 · Score: 0.4326
+- Rank: #4 · Score: 0.4289
 - Topics: Structure Prediction
 
 ## Abstract

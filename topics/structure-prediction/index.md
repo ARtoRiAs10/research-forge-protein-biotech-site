@@ -22,13 +22,13 @@ Protein/RNA structure prediction, folding, complex modelling.
 - [Decentralized Free-Support Wasserstein Barycenter](/research-forge-protein-biotech-site/papers/2612-35021/index.md) — score 0.291
 - [Tunnel-Taught: Mirroring Frontier Rankings in a Wind Tunnel, Then Matching Them for $5.82](/research-forge-protein-biotech-site/papers/2612-35076/index.md) — score 0.365
 - [Exploring Simple Emergent Intelligence through Organic Learning](/research-forge-protein-biotech-site/papers/2612-37237/index.md) — score 0.365
-- [AlphaSurf: On-the-Fly Surface Computations for Protein Representation Learning](/research-forge-protein-biotech-site/papers/2612-37254/index.md) — score 0.371
+- [AlphaSurf: On-the-Fly Surface Computations for Protein Representation Learning](/research-forge-protein-biotech-site/papers/2612-37254/index.md) — score 0.368
 - [Sequential Data Assimilation using Rolling Diffusion Models with Editable History](/research-forge-protein-biotech-site/papers/2612-37501/index.md) — score 0.366
-- [What Does Domain Knowledge Add to a Small Protein Language Model?](/research-forge-protein-biotech-site/papers/2612-39698/index.md) — score 0.395
+- [What Does Domain Knowledge Add to a Small Protein Language Model?](/research-forge-protein-biotech-site/papers/2612-39698/index.md) — score 0.392
 - [Axisymmetry-informed Neural Operators](/research-forge-protein-biotech-site/papers/2612-39725/index.md) — score 0.363
 - [Which Repairs Would Have Failed? Partial Identification of Watermark Effects in Coding Agents](/research-forge-protein-biotech-site/papers/2612-41014/index.md) — score 0.366
-- [Beyond Full Rank: Jacobian Volume Inversion in Gaussianized JEPAs](/research-forge-protein-biotech-site/papers/2612-41268/index.md) — score 0.408
-- [TickSSM 4: Bounded-Drive Oscillatory State Space Models for Full Limit Order Book Microstructure Forecasting](/research-forge-protein-biotech-site/papers/2612-47039/index.md) — score 0.376
-- [Beyond AI structure prediction: Resolving ambiguity with an adaptive Bayesian loop of NMR experiments](/research-forge-protein-biotech-site/papers/2612-48764/index.md) — score 0.400
-- [FocusBranch 2: Fast Few-Pixel Robustness Verification on GPUs](/research-forge-protein-biotech-site/papers/2612-49125/index.md) — score 0.433
-- [Circular Topological Transforms: Geometric Chirality with Completeness](/research-forge-protein-biotech-site/papers/2612-51048/index.md) — score 0.392
+- [Beyond Full Rank: Jacobian Volume Inversion in Gaussianized JEPAs](/research-forge-protein-biotech-site/papers/2612-41268/index.md) — score 0.404
+- [TickSSM 4: Bounded-Drive Oscillatory State Space Models for Full Limit Order Book Microstructure Forecasting](/research-forge-protein-biotech-site/papers/2612-47039/index.md) — score 0.373
+- [Beyond AI structure prediction: Resolving ambiguity with an adaptive Bayesian loop of NMR experiments](/research-forge-protein-biotech-site/papers/2612-48764/index.md) — score 0.396
+- [FocusBranch 2: Fast Few-Pixel Robustness Verification on GPUs](/research-forge-protein-biotech-site/papers/2612-49125/index.md) — score 0.429
+- [Circular Topological Transforms: Geometric Chirality with Completeness](/research-forge-protein-biotech-site/papers/2612-51048/index.md) — score 0.388

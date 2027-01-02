@@ -4,7 +4,7 @@
 - Authors: Yintao Tai, Weixian Waylon Li, Antonio Vergari, Frank Keller
 - Published: 2026-12-31 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #15 · Score: 0.4041
+- Rank: #15 · Score: 0.4004
 - Topics: Docking & Drug Discovery
 
 ## Abstract

@@ -4,7 +4,7 @@
 - Authors: Yusuf Sezer Car, Çağrı Diner, Barathan Aslan, Batuhan Kalem, Erdem Ata
 - Published: 2026-12-31 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #33 · Score: 0.3839
+- Rank: #34 · Score: 0.3802
 - Topics: Genomics, Protein Language Models
 
 ## Abstract

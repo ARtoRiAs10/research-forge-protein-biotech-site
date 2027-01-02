@@ -1,7 +1,7 @@
 # Topics — Protein & Biotech
 
 - [Structure Prediction](/research-forge-protein-biotech-site/topics/structure-prediction/index.md) — 30 papers. Protein/RNA structure prediction, folding, complex modelling.
-- [Protein Language Models](/research-forge-protein-biotech-site/topics/protein-language-models/index.md) — 34 papers. PLMs, sequence embeddings, mutation effect prediction.
+- [Protein Language Models](/research-forge-protein-biotech-site/topics/protein-language-models/index.md) — 35 papers. PLMs, sequence embeddings, mutation effect prediction.
 - [Protein Design](/research-forge-protein-biotech-site/topics/protein-design/index.md) — 4 papers. De novo design, optimization, binder and enzyme design.
 - [Docking & Drug Discovery](/research-forge-protein-biotech-site/topics/docking-drug-discovery/index.md) — 20 papers. Molecular docking, virtual screening, ADMET, ligand properties.
 - [Genomics](/research-forge-protein-biotech-site/topics/genomics/index.md) — 71 papers. Sequence analysis, variant calling, gene regulation, omics.

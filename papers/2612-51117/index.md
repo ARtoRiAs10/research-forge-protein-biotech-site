@@ -4,7 +4,7 @@
 - Authors: Zixiang Xu, Yuyang Peng, Chenxiao Yu, Jiate Li, Yue Zhao
 - Published: 2026-12-31 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #42 · Score: 0.3773
+- Rank: #43 · Score: 0.3735
 - Topics: Docking & Drug Discovery
 
 ## Abstract

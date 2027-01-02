@@ -43,9 +43,10 @@
       "id": "protein-language-models",
       "name": "Protein Language Models",
       "description": "PLMs, sequence embeddings, mutation effect prediction.",
-      "count": 34,
+      "count": 35,
       "paper_ids": [
         "10-64898-2026-01-29-702677",
+        "10-64898-2026-12-20-775403",
         "2612.30909",
         "2612.30914",
         "2612.30929",

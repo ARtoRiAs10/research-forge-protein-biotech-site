@@ -2,15 +2,15 @@
 
 > Protein science and biotechnology: structure prediction, protein language models, protein design, docking and drug discovery, genomics, molecular dynamics, synthetic biology, single-cell analysis and lab automation.
 
-Week: 2026-W53 · Papers: 867 · Prototypes: 15 · Topics: 9
+Week: 2026-W53 · Papers: 894 · Prototypes: 15 · Topics: 9
 
 ## Top picks
 
-- [1. OmniPlex-RL: Context Compaction for Native Omni-Modal Agentic Reinforcement Learning](/research-forge-protein-biotech-site/papers/2612-50992/index.md) — score 0.486
-- [2. Modeling Unseen Data with Structural Curvature Decomposition Generates Accurate Predictions of Gene Expression in Diverse Contexts](/research-forge-protein-biotech-site/papers/2612-31348/index.md) — score 0.452
-- [3. ARM-FAT: Adaptive veRtex Mixup Federated Adversarial Training Against Adversarial Attacks](/research-forge-protein-biotech-site/papers/2612-51060/index.md) — score 0.439
-- [4. FocusBranch 2: Fast Few-Pixel Robustness Verification on GPUs](/research-forge-protein-biotech-site/papers/2612-49125/index.md) — score 0.433
-- [5. Fuzzy Prototype Network for Unsupervised Discovery of Compact Prototypes for Minimal-Supervision Classification](/research-forge-protein-biotech-site/papers/2612-45161/index.md) — score 0.430
+- [1. OmniPlex-RL: Context Compaction for Native Omni-Modal Agentic Reinforcement Learning](/research-forge-protein-biotech-site/papers/2612-50992/index.md) — score 0.483
+- [2. Modeling Unseen Data with Structural Curvature Decomposition Generates Accurate Predictions of Gene Expression in Diverse Contexts](/research-forge-protein-biotech-site/papers/2612-31348/index.md) — score 0.449
+- [3. ARM-FAT: Adaptive veRtex Mixup Federated Adversarial Training Against Adversarial Attacks](/research-forge-protein-biotech-site/papers/2612-51060/index.md) — score 0.435
+- [4. FocusBranch 2: Fast Few-Pixel Robustness Verification on GPUs](/research-forge-protein-biotech-site/papers/2612-49125/index.md) — score 0.429
+- [5. Fuzzy Prototype Network for Unsupervised Discovery of Compact Prototypes for Minimal-Supervision Classification](/research-forge-protein-biotech-site/papers/2612-45161/index.md) — score 0.427
 
 ## Pages
 

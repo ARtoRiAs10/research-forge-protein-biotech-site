@@ -4,16 +4,16 @@
 
 Weekly screened research for the Protein & Biotech domain. Every page has a Markdown twin (append `index.md` to the route). JSON for everything: `/research-forge-protein-biotech-site/api/v1/index.json`.
 
-Counts: 867 papers, 9 topics, 15 prototypes, 103 repositories, 2 issue(s).
+Counts: 894 papers, 9 topics, 15 prototypes, 104 repositories, 2 issue(s).
 
 ## This week
 
-- [Weekly Letter — 2026-W53](/research-forge-protein-biotech-site/issues/2026-W53/index.md): Weekly Letter 2026-W53: 50 papers ranked. Top picks: #1 OmniPlex-RL: Context Compaction for Native Omni-Modal Agentic Reinforcement Learning; #2 Modeling Unseen Data with Structural Curvature Decomposition Generates Accurate Predictions of Gene Expression in Diverse Contexts; #3 ARM-FAT: Adaptive veRtex Mixup Federated Adversarial Training Against Adversarial Attacks. Active topics: genomics (14), molecular-dynamics (13), protein-language-models (10), single-cell-analysis (8), lab-automation (8).
+- [Weekly Letter — 2026-W53](/research-forge-protein-biotech-site/issues/2026-W53/index.md): Weekly Letter 2026-W53: 50 papers ranked. Top picks: #1 OmniPlex-RL: Context Compaction for Native Omni-Modal Agentic Reinforcement Learning; #2 Modeling Unseen Data with Structural Curvature Decomposition Generates Accurate Predictions of Gene Expression in Diverse Contexts; #3 ARM-FAT: Adaptive veRtex Mixup Federated Adversarial Training Against Adversarial Attacks. Active topics: genomics (14), molecular-dynamics (12), protein-language-models (11), single-cell-analysis (8), lab-automation (8).
 
 ## Topics
 
 - [Structure Prediction](/research-forge-protein-biotech-site/topics/structure-prediction/index.md): 30 papers. Protein/RNA structure prediction, folding, complex modelling.
-- [Protein Language Models](/research-forge-protein-biotech-site/topics/protein-language-models/index.md): 34 papers. PLMs, sequence embeddings, mutation effect prediction.
+- [Protein Language Models](/research-forge-protein-biotech-site/topics/protein-language-models/index.md): 35 papers. PLMs, sequence embeddings, mutation effect prediction.
 - [Protein Design](/research-forge-protein-biotech-site/topics/protein-design/index.md): 4 papers. De novo design, optimization, binder and enzyme design.
 - [Docking & Drug Discovery](/research-forge-protein-biotech-site/topics/docking-drug-discovery/index.md): 20 papers. Molecular docking, virtual screening, ADMET, ligand properties.
 - [Genomics](/research-forge-protein-biotech-site/topics/genomics/index.md): 71 papers. Sequence analysis, variant calling, gene regulation, omics.
@@ -24,11 +24,11 @@ Counts: 867 papers, 9 topics, 15 prototypes, 103 repositories, 2 issue(s).
 
 ## Top papers
 
-- [OmniPlex-RL: Context Compaction for Native Omni-Modal Agentic Reinforcement Learning](/research-forge-protein-biotech-site/papers/2612-50992/index.md) — score 0.486, 0 citations
-- [Modeling Unseen Data with Structural Curvature Decomposition Generates Accurate Predictions of Gene Expression in Diverse Contexts](/research-forge-protein-biotech-site/papers/2612-31348/index.md) — score 0.452, 0 citations
-- [ARM-FAT: Adaptive veRtex Mixup Federated Adversarial Training Against Adversarial Attacks](/research-forge-protein-biotech-site/papers/2612-51060/index.md) — score 0.439, 0 citations
-- [FocusBranch 2: Fast Few-Pixel Robustness Verification on GPUs](/research-forge-protein-biotech-site/papers/2612-49125/index.md) — score 0.433, 0 citations
-- [Fuzzy Prototype Network for Unsupervised Discovery of Compact Prototypes for Minimal-Supervision Classification](/research-forge-protein-biotech-site/papers/2612-45161/index.md) — score 0.430, 0 citations
+- [OmniPlex-RL: Context Compaction for Native Omni-Modal Agentic Reinforcement Learning](/research-forge-protein-biotech-site/papers/2612-50992/index.md) — score 0.483, 0 citations
+- [Modeling Unseen Data with Structural Curvature Decomposition Generates Accurate Predictions of Gene Expression in Diverse Contexts](/research-forge-protein-biotech-site/papers/2612-31348/index.md) — score 0.449, 0 citations
+- [ARM-FAT: Adaptive veRtex Mixup Federated Adversarial Training Against Adversarial Attacks](/research-forge-protein-biotech-site/papers/2612-51060/index.md) — score 0.435, 0 citations
+- [FocusBranch 2: Fast Few-Pixel Robustness Verification on GPUs](/research-forge-protein-biotech-site/papers/2612-49125/index.md) — score 0.429, 0 citations
+- [Fuzzy Prototype Network for Unsupervised Discovery of Compact Prototypes for Minimal-Supervision Classification](/research-forge-protein-biotech-site/papers/2612-45161/index.md) — score 0.427, 0 citations
 
 ## Prototypes
 
@@ -44,8 +44,8 @@ Counts: 867 papers, 9 topics, 15 prototypes, 103 repositories, 2 issue(s).
 - [Deriving communication, navigation, and surveillance requirements from a loss-of-separation target: mixed-variable level-set estimation for decentralised UAV separation assurance](/research-forge-protein-biotech-site/prototypes/2612-39707/index.md): template `md_toy`, status not_attempted
 - [RFviewJS: an all-in-one library for RNA secondary structure interactive drawing with chemical probing and covariation annotations](/research-forge-protein-biotech-site/prototypes/10-64898-2026-12-15-773945/index.md): template `secondary_structure`, status not_attempted
 - [Program Search Optimizes the Evaluator: Benchmark Scores Must Be Proper Before They Serve as Rewards](/research-forge-protein-biotech-site/prototypes/2612-35195/index.md): template `scrna_clustering`, status not_attempted
-- [CCIDeconv: Hierarchical model for deconvolution of subcellular cell-cell interactions in single-cell data](/research-forge-protein-biotech-site/prototypes/10-64898-2026-03-26-714643/index.md): template `scrna_clustering`, status not_attempted
 - [AlphaSurf: On-the-Fly Surface Computations for Protein Representation Learning](/research-forge-protein-biotech-site/prototypes/2612-37254/index.md): template `md_toy`, status not_attempted
+- [CCIDeconv: Hierarchical model for deconvolution of subcellular cell-cell interactions in single-cell data](/research-forge-protein-biotech-site/prototypes/10-64898-2026-03-26-714643/index.md): template `scrna_clustering`, status not_attempted
 - [Scalable Supervised Optimal Transport of Gaussian Mixture Models](/research-forge-protein-biotech-site/prototypes/2612-37146/index.md): template `scrna_clustering`, status not_attempted
 
 ## Pages

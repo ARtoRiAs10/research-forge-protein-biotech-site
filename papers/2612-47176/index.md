@@ -4,7 +4,7 @@
 - Authors: Mohamad Amin Mohamadi, Kaiyue Wen, Tianhao Wang, Zhiyuan Li
 - Published: 2026-12-29 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #37 · Score: 0.3811
+- Rank: #38 · Score: 0.3774
 - Topics: Docking & Drug Discovery
 
 ## Abstract

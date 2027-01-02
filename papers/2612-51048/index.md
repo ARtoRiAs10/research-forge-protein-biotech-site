@@ -4,7 +4,7 @@
 - Authors: Jorge Luiz Franco, Mattie Ji, Indradyumna Roy, Vikas Garg
 - Published: 2026-12-31 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #25 · Score: 0.3922
+- Rank: #26 · Score: 0.3884
 - Topics: Genomics, Protein Language Models, Structure Prediction
 
 ## Abstract

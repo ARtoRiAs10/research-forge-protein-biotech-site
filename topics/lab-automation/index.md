@@ -21,12 +21,12 @@ Robotic labs, high-throughput screening, protocols.
 - [Correlation structures in English through the lens of large language models](/research-forge-protein-biotech-site/papers/2612-37392/index.md) — score 0.323
 - [Basil 1B: Building a Reasoning Diffusion Language Model with Resource-Efficient Training](/research-forge-protein-biotech-site/papers/2612-37545/index.md) — score 0.327
 - [M2E: Lightweight Motion-to-Emotion Inference for Edge-Oriented Micro-Expression Recognition](/research-forge-protein-biotech-site/papers/2612-39371/index.md) — score 0.366
-- [RL Can Be Unscrambled: LLM Checkpoints Show What Was Really Rewarded](/research-forge-protein-biotech-site/papers/2612-45376/index.md) — score 0.425
-- [Neural Network Programming Across Architectures and Modalities](/research-forge-protein-biotech-site/papers/2612-46933/index.md) — score 0.383
-- [Which Interventions Leave the Training Set? Guidance and Composition in Exact Conditional Flow Matching](/research-forge-protein-biotech-site/papers/2612-47173/index.md) — score 0.372
-- [Applications and Extensions of Heuristic Learning: Joint Optimization and Incremental Module Replacement in Robotics and Computer Vision](/research-forge-protein-biotech-site/papers/2612-48653/index.md) — score 0.396
-- [A generative language-model route from compositions to DFT-tested magnetic candidates in the Ce-Co-Fe-Cu system](/research-forge-protein-biotech-site/papers/2612-48995/index.md) — score 0.383
+- [RL Can Be Unscrambled: LLM Checkpoints Show What Was Really Rewarded](/research-forge-protein-biotech-site/papers/2612-45376/index.md) — score 0.421
+- [Neural Network Programming Across Architectures and Modalities](/research-forge-protein-biotech-site/papers/2612-46933/index.md) — score 0.379
+- [Which Interventions Leave the Training Set? Guidance and Composition in Exact Conditional Flow Matching](/research-forge-protein-biotech-site/papers/2612-47173/index.md) — score 0.368
+- [Applications and Extensions of Heuristic Learning: Joint Optimization and Incremental Module Replacement in Robotics and Computer Vision](/research-forge-protein-biotech-site/papers/2612-48653/index.md) — score 0.392
+- [A generative language-model route from compositions to DFT-tested magnetic candidates in the Ce-Co-Fe-Cu system](/research-forge-protein-biotech-site/papers/2612-48995/index.md) — score 0.380
 - [Causality-Inspired Learning for Synthetic Lethality Prediction in Human Cancers via Functional Perturbation Responses](/research-forge-protein-biotech-site/papers/2612-49010/index.md) — score 0.372
-- [Loocas: a skillful small looped neural network for global weather forecasting](/research-forge-protein-biotech-site/papers/2612-49145/index.md) — score 0.388
-- [Reversed Action Effects in Driving World Models](/research-forge-protein-biotech-site/papers/2612-50937/index.md) — score 0.389
-- [Tangra: Adaptive Bidirectional Activation Compression for Attention-FFN Disaggregated MoE Serving](/research-forge-protein-biotech-site/papers/2612-50965/index.md) — score 0.392
+- [Loocas: a skillful small looped neural network for global weather forecasting](/research-forge-protein-biotech-site/papers/2612-49145/index.md) — score 0.385
+- [Reversed Action Effects in Driving World Models](/research-forge-protein-biotech-site/papers/2612-50937/index.md) — score 0.385
+- [Tangra: Adaptive Bidirectional Activation Compression for Attention-FFN Disaggregated MoE Serving](/research-forge-protein-biotech-site/papers/2612-50965/index.md) — score 0.388
